@@ -1,8 +1,8 @@
 # Contributing
 
-[繁體中文版](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/.github/CONTRIBUTING.md)
+[繁體中文版](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/CONTRIBUTING.md)
 
-Thank you for helping improve the Examination System! This is a client-side self-study tool maintained by one person. Bug reports, question fixes, accessibility improvements and code contributions are all welcome. By participating, you agree to follow the [Code of Conduct](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/.github/CODE_OF_CONDUCT_en.md).
+Thank you for helping improve DrillMiao! This is a client-side self-study tool maintained by one person. Bug reports, question fixes, accessibility improvements and code contributions are all welcome. By participating, you agree to follow the [Code of Conduct](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/CODE_OF_CONDUCT_en.md).
 
 ---
 
@@ -23,14 +23,14 @@ Thank you for helping improve the Examination System! This is a client-side self
 
 | What you want to do | Where to go |
 |---------------------|-------------|
-| Report a bug | [Bug report](https://github.com/Scorpio-meow/Examination-System/issues/new?template=bug_report.yml) |
-| Report a wrong question, answer or explanation | [Question error](https://github.com/Scorpio-meow/Examination-System/issues/new?template=question_error.yml) |
-| Report an accessibility barrier | [Accessibility issue](https://github.com/Scorpio-meow/Examination-System/issues/new?template=accessibility.yml), see also the [Accessibility statement](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/.github/ACCESSIBILITY_en.md) |
-| Suggest a feature or a new bank | [Feature request](https://github.com/Scorpio-meow/Examination-System/issues/new?template=feature_request.yml) |
-| Report a security vulnerability | **Do not open a public issue.** Report it privately as described in the [Security policy](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/.github/SECURITY_en.md) |
+| Report a bug | [Bug report](https://github.com/Scorpio-meow/DrillMiao/issues/new?template=bug_report.yml) |
+| Report a wrong question, answer or explanation | [Question error](https://github.com/Scorpio-meow/DrillMiao/issues/new?template=question_error.yml) |
+| Report an accessibility barrier | [Accessibility issue](https://github.com/Scorpio-meow/DrillMiao/issues/new?template=accessibility.yml), see also the [Accessibility statement](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/ACCESSIBILITY_en.md) |
+| Suggest a feature or a new bank | [Feature request](https://github.com/Scorpio-meow/DrillMiao/issues/new?template=feature_request.yml) |
+| Report a security vulnerability | **Do not open a public issue.** Report it privately as described in the [Security policy](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/SECURITY_en.md) |
 | Fix code or documentation | Follow the [Pull Request process](#pull-request-process) below |
 
-Please search [existing issues](https://github.com/Scorpio-meow/Examination-System/issues?q=is%3Aissue) before opening a new one. For larger changes such as new features, architectural changes or new question banks, open an issue first so we can agree on the direction before you start.
+Please search [existing issues](https://github.com/Scorpio-meow/DrillMiao/issues?q=is%3Aissue) before opening a new one. For larger changes such as new features, architectural changes or new question banks, open an issue first so we can agree on the direction before you start.
 
 ---
 
@@ -39,7 +39,7 @@ Please search [existing issues](https://github.com/Scorpio-meow/Examination-Syst
 The site has no build step and no dependencies to install. You only need:
 
 - [Bun](https://bun.sh/) to run the unit tests and the bank statistics script.
-- Any static web server. Browsers do not load ES modules or bank JSON over `file://`; see [Quick Start in the README](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/README_en.md#quick-start).
+- Any static web server. Browsers do not load ES modules or bank JSON over `file://`; see [Quick Start in the README](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README_en.md#quick-start).
 
 Make sure these commands pass before you submit:
 
@@ -55,7 +55,7 @@ bun run check:banks
 
 ## Coding Conventions
 
-See [ADR-001](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/docs/adr/ADR-001-local-security-validation_en.md) and [ADR-002](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/docs/adr/ADR-002-frontend-architecture_en.md) for the full design decisions.
+See [ADR-001](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-001-local-security-validation_en.md) and [ADR-002](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-002-frontend-architecture_en.md) for the full design decisions.
 
 ### Architecture
 
@@ -73,7 +73,7 @@ See [ADR-001](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/docs/
 
 - Use the color tokens in `style.css`, define both light and dark values, and keep WCAG AA contrast.
 - Keep touch targets at least 44px, and put animations inside `@media (prefers-reduced-motion: no-preference)`.
-- Every interactive control must work with the keyboard alone and show a visible focus indicator. New single-key shortcuts must be switchable off in the advanced settings. See the [Accessibility statement](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/.github/ACCESSIBILITY_en.md).
+- Every interactive control must work with the keyboard alone and show a visible focus indicator. New single-key shortcuts must be switchable off in the advanced settings. See the [Accessibility statement](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/ACCESSIBILITY_en.md).
 
 ### Style
 
@@ -85,7 +85,7 @@ Follow the surrounding code: 4-space indentation, single quotes and semicolons a
 
 ### Adding a Bank
 
-1. Put the bank JSON in `json/`, following the [Data Schema in the README](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/README_en.md#data-schema--standards). The file name must match `^[A-Za-z0-9][A-Za-z0-9 _.-]*\.json$`.
+1. Put the bank JSON in `json/`, following the [Data Schema in the README](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README_en.md#data-schema--standards). The file name must match `^[A-Za-z0-9][A-Za-z0-9 _.-]*\.json$`.
 2. Add an entry to `banks` in `json/banks.json` (`file`, `group`, `title`, `shortTitle` and an optional `subtitle`).
 3. Run `bun run build:banks` to generate the statistics and make sure it prints no warnings.
 
@@ -110,7 +110,7 @@ bun run build:banks
 ## Documentation
 
 - **Bilingual docs**: the README, CHANGELOG, ADRs and the community docs in `.github/` each have a Traditional Chinese version and an `_en` English version (for example `README_en.md` and `.github/CONTRIBUTING_en.md`). Update both when you change one. If you cannot write the other language, say so in the pull request and the maintainer will fill it in.
-- **Changelog**: record user-facing changes under `[Unreleased]` in [CHANGELOG_en.md](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/CHANGELOG_en.md), following [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+- **Changelog**: record user-facing changes under `[Unreleased]` in [CHANGELOG_en.md](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/CHANGELOG_en.md), following [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **Architecture decisions**: add an ADR in `docs/adr/` for decisions that affect the overall architecture, using the same Status, Context, Decision and Consequences structure as the existing ADRs.
 
 ---
@@ -148,4 +148,4 @@ Keep each pull request focused on one change. Small pull requests are easier to 
 
 ## License
 
-Code and content you write yourself, such as explanations and documentation, are released under the project's [MIT License](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/LICENSE). Questions taken from official announcements remain the property of their original rights holders, so cite the source in the pull request. The [Code of Conduct](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/.github/CODE_OF_CONDUCT_en.md) is adapted from the Contributor Covenant and licensed separately under CC BY-SA 4.0.
+Code and content you write yourself, such as explanations and documentation, are released under the project's [MIT License](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/LICENSE). Questions taken from official announcements remain the property of their original rights holders, so cite the source in the pull request. The [Code of Conduct](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/CODE_OF_CONDUCT_en.md) is adapted from the Contributor Covenant and licensed separately under CC BY-SA 4.0.

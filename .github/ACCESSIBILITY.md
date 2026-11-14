@@ -1,8 +1,8 @@
 # 無障礙聲明 (Accessibility Statement)
 
-[English Version](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/.github/ACCESSIBILITY_en.md)
+[English Version](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/ACCESSIBILITY_en.md)
 
-我們希望每個人都能使用考試系統練習與模擬考，包括只使用鍵盤、使用螢幕閱讀器、放大畫面、高對比模式或減少動態效果的使用者。本文說明我們的目標、目前的支援情況、已知限制，以及回報障礙的方式。
+我們希望每個人都能使用刷題喵練習與模擬考，包括只使用鍵盤、使用螢幕閱讀器、放大畫面、高對比模式或減少動態效果的使用者。本文說明我們的目標、目前的支援情況、已知限制，以及回報障礙的方式。
 
 ---
 
@@ -35,7 +35,7 @@
 
 ### 驗收方式
 
-v4.0.0 以 axe（WCAG 2.2 A／AA 與 best-practice 規則）掃描各畫面，結果為 0 違規；另以 E2E 測試與 Lighthouse 檢查主要流程，版面以 375px 寬的手機畫面驗收。詳見 [ADR-002](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/docs/adr/ADR-002-frontend-architecture.md)。
+v4.0.0 以 axe（WCAG 2.2 A／AA 與 best-practice 規則）掃描各畫面，結果為 0 違規；另以 E2E 測試與 Lighthouse 檢查主要流程，版面以 375px 寬的手機畫面驗收。詳見 [ADR-002](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-002-frontend-architecture.md)。
 
 ---
 
@@ -61,7 +61,7 @@ v4.0.0 以 axe（WCAG 2.2 A／AA 與 best-practice 規則）掃描各畫面，�
 
 ## 回報無障礙問題
 
-請使用[無障礙問題回報](https://github.com/Scorpio-meow/Examination-System/issues/new?template=accessibility.yml)範本開 Issue。若不方便使用 GitHub，也可以寄信至 [yao921024@gmail.com](mailto:yao921024@gmail.com)，主旨以 `[Accessibility]` 開頭。
+請使用[無障礙問題回報](https://github.com/Scorpio-meow/DrillMiao/issues/new?template=accessibility.yml)範本開 Issue。若不方便使用 GitHub，也可以寄信至 [yao921024@gmail.com](mailto:yao921024@gmail.com)，主旨以 `[Accessibility]` 開頭。
 
 回報時請盡量提供：
 
@@ -82,13 +82,13 @@ v4.0.0 以 axe（WCAG 2.2 A／AA 與 best-practice 規則）掃描各畫面，�
 
 - 維護者會盡快回覆，說明是否能重現、可行的暫時替代方式，以及後續處理方向。
 - 依嚴重程度排定處理順序，「嚴重」等級的問題優先修正。
-- 修正後會在 [CHANGELOG.md](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/CHANGELOG.md) 記錄，並在 Issue 中通知。
+- 修正後會在 [CHANGELOG.md](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/CHANGELOG.md) 記錄，並在 Issue 中通知。
 
 ---
 
 ## 維護與責任
 
-本專案由維護者 [@Scorpio-meow](https://github.com/Scorpio-meow) 負責無障礙問題的分類、追蹤與本文的更新。新的介面變更都應符合[貢獻指南](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/.github/CONTRIBUTING.md#樣式與無障礙)中的無障礙要求。
+本專案由維護者 [@Scorpio-meow](https://github.com/Scorpio-meow) 負責無障礙問題的分類、追蹤與本文的更新。新的介面變更都應符合[貢獻指南](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/CONTRIBUTING.md#樣式與無障礙)中的無障礙要求。
 
 ---
 

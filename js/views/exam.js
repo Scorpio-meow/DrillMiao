@@ -305,7 +305,7 @@ export function createExamView(ctx) {
         $$('[data-next-label]', root).forEach(label => {
             label.textContent = index === lastIndex() ? '檢查並交卷' : '下一題';
         });
-        document.title = `第 ${index + 1} 題 · ${session.bankTitle} · 考試系統`;
+        document.title = `第 ${index + 1} 題 · ${session.bankTitle} · 刷題喵`;
         if (focus) heading.focus();
     }
     function renderStatus() {

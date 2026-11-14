@@ -8,8 +8,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
     <script src="js/color-scheme.js"></script>
-    <title>考試系統</title>
+    <title>刷題喵 DrillMiao</title>
     <meta name="description" content="免安裝的線上練習與模擬考工具，收錄 ERP 規劃師、iPAS AI 應用規劃師、專案管理與理財規劃題庫，支援練習模式、錯題重練與本機進度保存。">
+    <meta name="google-site-verification" content="jjQRA2mVrlVkjlSTMgxrNE9bMVfG6cNSKgpwz3CQm6Y" />
     <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#172328" media="(prefers-color-scheme: dark)">
     <link rel="stylesheet" href="style.css">
@@ -26,7 +27,7 @@
         <div class="container app-bar__inner">
             <a class="brand" href="#/">
                 <img class="brand__logo" src="assets/logo-64.png" alt="" width="32" height="32">
-                <span>考試系統</span>
+                <span>刷題喵</span>
             </a>
             <nav class="app-nav" aria-label="主要">
                 <a class="app-nav__link" href="#/history" data-nav="history">
@@ -135,7 +136,7 @@
                         <div class="custom-count" data-custom-count hidden>
                             <label for="custom-count-input">自訂題數</label>
                             <input class="input" id="custom-count-input" type="number" inputmode="numeric" min="1"
-                                step="1" aria-describedby="custom-count-error">
+                                step="1" required>
                         </div>
                         <p class="field__error" id="custom-count-error" data-custom-count-error hidden></p>
                     </fieldset>
@@ -174,7 +175,7 @@
                             <div class="number-field">
                                 <label for="passing-score-input">及格分數</label>
                                 <input class="input" id="passing-score-input" type="number" inputmode="numeric" min="0"
-                                    max="100" step="1" aria-describedby="passing-score-error">
+                                    max="100" step="1" required>
                                 <span>分</span>
                             </div>
                             <p class="field__error" id="passing-score-error" data-passing-error hidden></p>
@@ -395,9 +396,9 @@
         <div class="container app-footer__inner">
             <p>本系統為個人練習工具：題目與答案公開於瀏覽器端的 JSON 檔，不適用於需要防弊的正式考試。</p>
             <div class="app-footer__links">
-                <span>考試系統 v4.0.0</span>
-                <a href="https://github.com/Scorpio-meow/Examination-System" rel="noopener">GitHub</a>
-                <a href="https://github.com/Scorpio-meow/Examination-System/issues" rel="noopener">問題回報</a>
+                <span>刷題喵 v4.1.0</span>
+                <a href="https://github.com/Scorpio-meow/DrillMiao" rel="noopener">GitHub</a>
+                <a href="https://github.com/Scorpio-meow/DrillMiao/issues" rel="noopener">問題回報</a>
                 <button class="link-button" type="button" data-open-privacy>資料與隱私</button>
             </div>
         </div>

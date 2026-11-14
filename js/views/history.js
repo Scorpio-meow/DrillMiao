@@ -153,7 +153,7 @@ export function createHistoryView(ctx) {
         name: 'history',
         focusTarget: () => $('#history-title', root),
         show() {
-            document.title = '歷史紀錄 · 考試系統';
+            document.title = '歷史紀錄 · 刷題喵';
             charts.clear();
             resizeObserver.disconnect();
             const groups = groupRecordsByBank(ctx.records);

@@ -11,11 +11,19 @@
 
 ## [Unreleased]
 
+---
+
+## [4.1.0] - 2026-11-14
+
 ### 新增 (Added)
 - **社群文件**：新增貢獻指南 [CONTRIBUTING.md](.github/CONTRIBUTING.md)、改編自 Contributor Covenant 3.0 的行為準則 [CODE_OF_CONDUCT.md](.github/CODE_OF_CONDUCT.md)、安全政策 [SECURITY.md](.github/SECURITY.md) 與無障礙聲明 [ACCESSIBILITY.md](.github/ACCESSIBILITY.md)（中英文）。
 - **Issue 與 Pull Request 範本**：新增錯誤回報、題目錯誤回報、功能建議與無障礙問題回報四種 Issue 表單，以及 Pull Request 範本。
+- **GitHub Actions 部署**：改用 workflow 部署 GitHub Pages，部署前先跑單元測試與題庫統計檢查，只發布網站需要的檔案，並自動產生 `sitemap.xml`。
 
 ### 改進 (Changed)
+- **專案更名為刷題喵（DrillMiao）**：頁面標題、頁首與頁尾改用新名稱，GitHub 儲存庫改為 `Scorpio-meow/DrillMiao`，線上版網址改為 <https://scorpio-meow.github.io/DrillMiao/>，舊網址不會自動轉址。網域沒變，瀏覽器裡的作答進度、設定與歷史紀錄都會保留。
+- **欄位錯誤在輸入完成後才顯示**：自訂題數與及格分數打字時不再即時跳出錯誤，離開欄位後才顯示，並由螢幕閱讀器朗讀一次；不是使用者輸入造成的錯誤（例如換到題數較少的題庫）仍會立即顯示。
+- **螢幕閱讀器公告**：支援 `ariaNotify()` 的瀏覽器改用它朗讀作答回饋，其他瀏覽器沿用原本的 live region。
 - **整理根目錄**：社群文件集中到 `.github/`；網站圖示 `favicon-32.png`、`favicon-512.png`、`apple-touch-icon.png` 與原始檔 `favicon.png` 移到 `assets/icons/`，`index.html` 同步更新路徑。
 - **練習模式先選再核對**：單選題選好答案後按「核對答案」或 <kbd>Enter</kbd> 才顯示對錯與解析，核對前可以更換答案；與簡答題共用同一個核對流程，題號地圖的「已作答未核對」圖例也適用於單選題。
 - **翻譯檔改用 `_en` 命名**：`README.en.md`、`CHANGELOG.en.md` 與兩份 ADR 的英文版改為 `_en.md`，`.github/en/` 的英文社群文件改放 `.github/` 並加上 `_en`（例如 `.github/CONTRIBUTING_en.md`），站內連結一併更新。
@@ -23,6 +31,7 @@
 ### 修正 (Fixed)
 - **練習模式的鍵盤作答**：用上下方向鍵瀏覽選項時，會直接核對並鎖定第一個移到的選項，鍵盤與螢幕閱讀器使用者無法先聽完所有選項；改為先選再核對後，符合 WCAG 3.3.4 作答前可更改的要求。
 - **社群文件的站內連結**：GitHub 首頁的行為準則、貢獻指南、安全政策與無障礙分頁會把 `.github/` 內的相對連結解析錯誤，改用絕對網址。
+- **對話框開啟時背景跟著捲動**：在對話框或背景遮罩上捲動，不再帶動後方頁面（Safari 在對話框內容不需捲動時仍可能帶動）。
 
 ---
 

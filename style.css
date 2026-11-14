@@ -965,8 +965,15 @@
     width: min(100% - 32px, 560px);
   }
 
+  .dialog:modal,
+  .sheet:modal {
+    overscroll-behavior: contain;
+  }
+
   .dialog::backdrop,
   .sheet::backdrop {
+    overflow: hidden;
+    overscroll-behavior: contain;
     background: var(--backdrop);
   }
 

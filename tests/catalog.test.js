@@ -2,7 +2,7 @@ import { describe, expect, test } from 'bun:test';
 import { readFileSync } from 'node:fs';
 import { isSafeBankFile, resolveBankUrl, validateCatalog } from '../js/catalog.js';
 const catalogJson = JSON.parse(readFileSync(new URL('../json/banks.json', import.meta.url), 'utf8'));
-const catalogUrl = 'https://example.github.io/Examination-System/json/banks.json';
+const catalogUrl = 'https://example.github.io/DrillMiao/json/banks.json';
 function cloneCatalog() {
     return structuredClone(catalogJson);
 }
@@ -32,7 +32,7 @@ describe('isSafeBankFile', () => {
 describe('resolveBankUrl', () => {
     test('網址留在 json 資料夾內並編碼空白', () => {
         expect(resolveBankUrl('ERP Planner_Reference Question Types_202509_V06.json', catalogUrl))
-            .toBe('https://example.github.io/Examination-System/json/ERP%20Planner_Reference%20Question%20Types_202509_V06.json');
+            .toBe('https://example.github.io/DrillMiao/json/ERP%20Planner_Reference%20Question%20Types_202509_V06.json');
     });
     test('不安全的檔名直接拒絕', () => {
         expect(() => resolveBankUrl('../app.js', catalogUrl)).toThrow('不允許的題庫檔名');

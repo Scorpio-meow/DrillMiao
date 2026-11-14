@@ -1,8 +1,9 @@
-import { $, $$, h, icon, formatDateTime } from '../dom.js';
+import { $, $$, h, icon, announce, formatDateTime } from '../dom.js';
 import { COUNT_CHOICES } from '../storage.js';
 import { resolveCount, summarize } from '../session.js';
 import { bankStats } from '../history.js';
 const MODE_LABELS = Object.freeze({ exam: '模擬考', practice: '練習' });
+const ERROR_ANNOUNCE_DELAY_MS = 500;
 const MODE_HINTS = Object.freeze({
     exam: '交卷後才顯示對錯與解析，交卷前都能修改答案。',
     practice: '選好答案後按「核對答案」顯示對錯與解析，核對前都能更換答案。'
@@ -34,6 +35,10 @@ export function createHomeView(ctx) {
     const resumeCard = $('[data-resume]', root);
     let bankState = { file: null, status: 'idle', message: '' };
     let startVisible = true;
+    const editing = new WeakSet();
+    const announced = new WeakSet();
+    let errorAnnounceTimer = 0;
+    let pendingErrorInput = null;
     function selectedBank() {
         return ctx.catalog.byFile.get(ctx.config.bank);
     }
@@ -78,35 +83,42 @@ export function createHomeView(ctx) {
         customWrap.hidden = ctx.config.count !== 'custom';
         validateCustomCount();
     }
-    function validateCustomCount() {
-        if (ctx.config.count !== 'custom') {
-            customError.hidden = true;
-            customInput.removeAttribute('aria-invalid');
-            return true;
-        }
-        const total = availableCount();
-        const value = Number(customInput.value);
-        const valid = Number.isInteger(value) && value >= 1 && value <= total;
-        customError.hidden = valid;
-        customError.textContent = valid ? '' : `請輸入 1 到 ${total} 的整數`;
-        if (valid) {
-            customInput.removeAttribute('aria-invalid');
+    function syncFieldError(input, error, valid, message) {
+        const shown = !valid && (input.matches(':user-invalid') || !editing.has(input));
+        error.textContent = shown ? message : '';
+        error.hidden = !shown;
+        input.setAttribute('aria-invalid', String(shown));
+        if (shown) {
+            input.setAttribute('aria-describedby', error.id);
         } else {
-            customInput.setAttribute('aria-invalid', 'true');
+            input.removeAttribute('aria-describedby');
+        }
+        if (!shown) announced.delete(input);
+        if (!shown && pendingErrorInput === input) {
+            clearTimeout(errorAnnounceTimer);
+            pendingErrorInput = null;
         }
         return valid;
     }
+    function validateCustomCount() {
+        const valid = ctx.config.count !== 'custom' || customInput.validity.valid;
+        return syncFieldError(customInput, customError, valid, `請輸入 1 到 ${availableCount()} 的整數`);
+    }
     function validatePassingScore() {
-        const value = Number(passingInput.value);
-        const valid = passingInput.value.trim() !== '' && Number.isInteger(value) && value >= 0 && value <= 100;
-        passingError.hidden = valid;
-        passingError.textContent = valid ? '' : '及格分數必須是 0 到 100 的整數';
-        if (valid) {
-            passingInput.removeAttribute('aria-invalid');
-        } else {
-            passingInput.setAttribute('aria-invalid', 'true');
-        }
-        return valid;
+        return syncFieldError(passingInput, passingError, passingInput.validity.valid, '及格分數必須是 0 到 100 的整數');
+    }
+    function commitField(input, error, validate) {
+        editing.delete(input);
+        validate();
+        if (error.hidden || announced.has(input) || root.hidden) return;
+        clearTimeout(errorAnnounceTimer);
+        pendingErrorInput = input;
+        const message = `${input.labels[0].textContent}：${error.textContent}`;
+        errorAnnounceTimer = setTimeout(() => {
+            pendingErrorInput = null;
+            announced.add(input);
+            announce(message);
+        }, ERROR_ANNOUNCE_DELAY_MS);
     }
     function questionCountForStart() {
         return resolveCount(ctx.config, availableCount());
@@ -194,6 +206,7 @@ export function createHomeView(ctx) {
         renderStart();
     });
     customInput.addEventListener('input', () => {
+        editing.add(customInput);
         if (validateCustomCount()) {
             ctx.config.customCount = Number(customInput.value);
             ctx.saveConfig();
@@ -201,11 +214,16 @@ export function createHomeView(ctx) {
         renderStart();
     });
     passingInput.addEventListener('input', () => {
+        editing.add(passingInput);
         if (validatePassingScore()) {
             ctx.config.passingScore = Number(passingInput.value);
             ctx.saveConfig();
         }
         renderStart();
+    });
+    [[customInput, customError, validateCustomCount], [passingInput, passingError, validatePassingScore]].forEach(([input, error, validate]) => {
+        input.addEventListener('change', () => commitField(input, error, validate));
+        input.addEventListener('blur', () => commitField(input, error, validate));
     });
     $('[data-bank-retry]', root).addEventListener('click', loadSelectedBank);
     startButton.addEventListener('click', start);
@@ -219,7 +237,7 @@ export function createHomeView(ctx) {
     matchMedia('(min-width: 1024px)').addEventListener('change', updateFloating);
     return {
         name: 'home',
-        title: '考試系統',
+        title: '刷題喵 DrillMiao',
         focusTarget: () => $('#home-title', root),
         show() {
             renderBankGroups();
@@ -233,6 +251,8 @@ export function createHomeView(ctx) {
         },
         hide() {
             floating.hidden = true;
+            clearTimeout(errorAnnounceTimer);
+            pendingErrorInput = null;
         },
         refresh() {
             renderBankGroups();

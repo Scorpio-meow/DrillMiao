@@ -1,17 +1,17 @@
-# Examination System
+# DrillMiao
 
 [繁體中文版](README.md)
 
 > A client-side practice and mock exam platform with zero runtime dependencies: start from a bank card in one click, choose between exam and practice modes, retry wrong answers, self-grade short answers, keep progress automatically, track score trends, switch between light and dark themes, and export results defensively.
 
-[![Version](https://img.shields.io/badge/Version-4.0.0-brightgreen?style=flat-square)](CHANGELOG_en.md)
+[![Version](https://img.shields.io/badge/Version-4.1.0-brightgreen?style=flat-square)](CHANGELOG_en.md)
 [![License](https://img.shields.io/badge/License-MIT-orange?style=flat-square)](LICENSE)
 [![Tech Stack](https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20ES%20Modules-blue?style=flat-square)](https://developer.mozilla.org/en-US/)
 [![Dependencies](https://img.shields.io/badge/Runtime%20Dependencies-Zero%20Dependency-success?style=flat-square)](package.json)
 [![Accessibility](https://img.shields.io/badge/Accessibility-axe%20WCAG%202.2%20AA%200%20violations-purple?style=flat-square)](docs/adr/ADR-002-frontend-architecture_en.md)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-brightgreen?style=flat-square&logo=github)](https://scorpio-meow.github.io/Examination-System/)
-[![Issues](https://img.shields.io/github/issues/Scorpio-meow/Examination-System?style=flat-square&logo=github)](https://github.com/Scorpio-meow/Examination-System/issues)
-[![Pull Requests](https://img.shields.io/github/issues-pr/Scorpio-meow/Examination-System?style=flat-square&logo=github)](https://github.com/Scorpio-meow/Examination-System/pulls)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-brightgreen?style=flat-square&logo=github)](https://scorpio-meow.github.io/DrillMiao/)
+[![Issues](https://img.shields.io/github/issues/Scorpio-meow/DrillMiao?style=flat-square&logo=github)](https://github.com/Scorpio-meow/DrillMiao/issues)
+[![Pull Requests](https://img.shields.io/github/issues-pr/Scorpio-meow/DrillMiao?style=flat-square&logo=github)](https://github.com/Scorpio-meow/DrillMiao/pulls)
 
 ---
 
@@ -42,14 +42,14 @@
 
 ### Online Execution (Recommended)
 
-Open [https://scorpio-meow.github.io/Examination-System/](https://scorpio-meow.github.io/Examination-System/) directly; nothing needs to be installed.
+Open [https://scorpio-meow.github.io/DrillMiao/](https://scorpio-meow.github.io/DrillMiao/) directly; nothing needs to be installed.
 
 ### Local Execution
 
 1. Clone or download the repository:
    ```bash
-   git clone https://github.com/Scorpio-meow/Examination-System.git
-   cd Examination-System
+   git clone https://github.com/Scorpio-meow/DrillMiao.git
+   cd DrillMiao
    ```
 
 2. Start a local static file server (required: browsers do not load ES modules or the question bank JSON over `file://`):
@@ -81,9 +81,9 @@ Open [https://scorpio-meow.github.io/Examination-System/](https://scorpio-meow.g
 
 The application is deployed on GitHub Pages over HTTPS, with a responsive layout for desktops, tablets and phones:
 
-**[https://scorpio-meow.github.io/Examination-System/](https://scorpio-meow.github.io/Examination-System/)**
+**[https://scorpio-meow.github.io/DrillMiao/](https://scorpio-meow.github.io/DrillMiao/)**
 
-Use the `?bank=` parameter to preselect a bank, for example [`?bank=IPAS-AI-L12-A.json`](https://scorpio-meow.github.io/Examination-System/?bank=IPAS-AI-L12-A.json).
+Use the `?bank=` parameter to preselect a bank, for example [`?bank=IPAS-AI-L12-A.json`](https://scorpio-meow.github.io/DrillMiao/?bank=IPAS-AI-L12-A.json).
 
 ---
 
@@ -311,7 +311,7 @@ Shortcuts are ignored while typing in a short-answer box, and combinations with 
 ## File Structure
 
 ```
-Examination-System/
+DrillMiao/
 ├── index.html                  # Page skeleton: top bar, four views, dialogs and SVG icons
 ├── app.js                      # Entry point: startup, hash routing and cross-view flows
 ├── style.css                   # Stylesheet (@layer cascade, light / dark tokens)
@@ -479,12 +479,13 @@ A: Follow three steps:
 
 Detailed release notes are tracked in [CHANGELOG_en.md](CHANGELOG_en.md).
 
-- **Current Version**: `v4.0.0` (2026-10-09)
-  - New interface and design system: bank cards, start panel, light and dark themes
-  - Practice mode, wrong-answer retry, flags, question map, submission dialog and a mobile bottom bar
-  - Result review tabs, short-answer self-grading and history trend charts
-  - ES modules, hash routing, the `json/banks.json` bank catalog and unit tests
+- **Current Version**: `v4.1.0` (2026-11-14)
+  - Renamed to DrillMiao (刷題喵); the live site moves to <https://scorpio-meow.github.io/DrillMiao/>
+  - Practice mode now lets you select an answer, then check it, and change it until then
+  - The custom question count and passing score show errors once input is finished, and screen readers use `ariaNotify()` where supported
+  - Deployed with GitHub Actions, which runs the tests first and generates `sitemap.xml`
 - **Milestone Releases**:
+  - `v4.0.0`: New interface and design system, practice mode and wrong-answer retry, result review and history trends, ES modules and unit tests
   - `v3.5.2`: Completed explanations for ERP Planner reference questions and unified bank paths under `json/`
   - `v3.5.1`: Introduced bank whitelisting, defensive schema verification, CSP hardening, and safe file dispatching
   - `v3.5.0`: Added random question extraction, multi-bank ERP additions, and UI aesthetic refactoring
@@ -513,9 +514,9 @@ We welcome contributions to question banks, architecture and features. See [CONT
 | **Email** | [![Email](https://img.shields.io/badge/Email-yao921024%40gmail.com-blue?style=flat-square&logo=gmail&logoColor=white)](mailto:yao921024@gmail.com) |
 | **Instagram** | [![Instagram](https://img.shields.io/badge/Instagram-%40scorpio__meow__1024-E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/scorpio_meow_1024) |
 | **Threads** | [![Threads](https://img.shields.io/badge/Threads-%40scorpio__meow__1024-000000?style=flat-square&logo=Threads&logoColor=white)](https://www.threads.com/@scorpio_meow_1024) |
-| **Issue Tracker** | [![GitHub Issues](https://img.shields.io/github/issues/Scorpio-meow/Examination-System?style=flat-square&logo=github)](https://github.com/Scorpio-meow/Examination-System/issues) |
-| **Pull Requests** | [![GitHub PRs](https://img.shields.io/github/issues-pr/Scorpio-meow/Examination-System?style=flat-square&logo=github)](https://github.com/Scorpio-meow/Examination-System/pulls) |
-| **Repository** | [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Scorpio-meow/Examination-System) |
+| **Issue Tracker** | [![GitHub Issues](https://img.shields.io/github/issues/Scorpio-meow/DrillMiao?style=flat-square&logo=github)](https://github.com/Scorpio-meow/DrillMiao/issues) |
+| **Pull Requests** | [![GitHub PRs](https://img.shields.io/github/issues-pr/Scorpio-meow/DrillMiao?style=flat-square&logo=github)](https://github.com/Scorpio-meow/DrillMiao/pulls) |
+| **Repository** | [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Scorpio-meow/DrillMiao) |
 
 ---
 

@@ -110,7 +110,7 @@ export function createResultView(ctx) {
         drill.disabled = summary.wrong === 0;
         $('[data-drill-label]', root).textContent = summary.wrong === 0 ? '沒有錯題' : `重練錯題（${summary.wrong}）`;
         $('[data-retake]', root).textContent = session.label === undefined ? '重新考試' : '再練一次';
-        document.title = `${summary.score} 分 · ${session.bankTitle} · 考試系統`;
+        document.title = `${summary.score} 分 · ${session.bankTitle} · 刷題喵`;
     }
     function renderFilters() {
         if (!availableFilters().some(item => item.value === filter)) filter = 'all';

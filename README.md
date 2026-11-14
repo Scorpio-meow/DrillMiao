@@ -1,17 +1,17 @@
-# 考試系統 (Examination System)
+# 刷題喵 (DrillMiao)
 
 [English Version](README_en.md)
 
 > 純前端、零執行期依賴的線上練習與模擬考平台：題庫卡片一鍵開始，支援模擬考與練習兩種模式、錯題重練、簡答題自評、進度自動保存、歷史趨勢、深淺色主題與防禦性資料匯出。
 
-[![版本](https://img.shields.io/badge/版本-4.0.0-brightgreen?style=flat-square)](CHANGELOG.md)
+[![版本](https://img.shields.io/badge/版本-4.1.0-brightgreen?style=flat-square)](CHANGELOG.md)
 [![授權](https://img.shields.io/badge/授權-MIT-orange?style=flat-square)](LICENSE)
 [![技術棧](https://img.shields.io/badge/技術棧-HTML5%20%7C%20CSS3%20%7C%20ES%20Modules-blue?style=flat-square)](https://developer.mozilla.org/zh-TW/)
 [![依賴項](https://img.shields.io/badge/執行期依賴-零依賴%20(Zero%20Dependency)-success?style=flat-square)](package.json)
 [![無障礙檢測](https://img.shields.io/badge/無障礙-axe%20WCAG%202.2%20AA%200%20違規-purple?style=flat-square)](docs/adr/ADR-002-frontend-architecture.md)
-[![線上試用](https://img.shields.io/badge/線上試用-GitHub%20Pages-brightgreen?style=flat-square&logo=github)](https://scorpio-meow.github.io/Examination-System/)
-[![問題回報](https://img.shields.io/github/issues/Scorpio-meow/Examination-System?style=flat-square&logo=github)](https://github.com/Scorpio-meow/Examination-System/issues)
-[![協作開發](https://img.shields.io/github/issues-pr/Scorpio-meow/Examination-System?style=flat-square&logo=github)](https://github.com/Scorpio-meow/Examination-System/pulls)
+[![線上試用](https://img.shields.io/badge/線上試用-GitHub%20Pages-brightgreen?style=flat-square&logo=github)](https://scorpio-meow.github.io/DrillMiao/)
+[![問題回報](https://img.shields.io/github/issues/Scorpio-meow/DrillMiao?style=flat-square&logo=github)](https://github.com/Scorpio-meow/DrillMiao/issues)
+[![協作開發](https://img.shields.io/github/issues-pr/Scorpio-meow/DrillMiao?style=flat-square&logo=github)](https://github.com/Scorpio-meow/DrillMiao/pulls)
 
 ---
 
@@ -42,14 +42,14 @@
 
 ### 線上使用（推薦）
 
-直接造訪 [https://scorpio-meow.github.io/Examination-System/](https://scorpio-meow.github.io/Examination-System/)，無需安裝任何伺服器或依賴套件。
+直接造訪 [https://scorpio-meow.github.io/DrillMiao/](https://scorpio-meow.github.io/DrillMiao/)，無需安裝任何伺服器或依賴套件。
 
 ### 本機執行
 
 1. 複製或下載專案原始碼：
    ```bash
-   git clone https://github.com/Scorpio-meow/Examination-System.git
-   cd Examination-System
+   git clone https://github.com/Scorpio-meow/DrillMiao.git
+   cd DrillMiao
    ```
 
 2. 啟動本機靜態網頁伺服器（必要步驟：瀏覽器不允許在 `file://` 協定下載入 ES modules 與題庫 JSON）：
@@ -81,9 +81,9 @@
 
 本系統部署於 GitHub Pages，支援 HTTPS 加密傳輸與桌機、平板、手機的響應式介面：
 
-**[https://scorpio-meow.github.io/Examination-System/](https://scorpio-meow.github.io/Examination-System/)**
+**[https://scorpio-meow.github.io/DrillMiao/](https://scorpio-meow.github.io/DrillMiao/)**
 
-可用 `?bank=` 參數直接選定題庫，例如 [`?bank=IPAS-AI-L12-A.json`](https://scorpio-meow.github.io/Examination-System/?bank=IPAS-AI-L12-A.json)。
+可用 `?bank=` 參數直接選定題庫，例如 [`?bank=IPAS-AI-L12-A.json`](https://scorpio-meow.github.io/DrillMiao/?bank=IPAS-AI-L12-A.json)。
 
 ---
 
@@ -309,7 +309,7 @@ flowchart TD
 ## 檔案目錄結構
 
 ```
-Examination-System/
+DrillMiao/
 ├── index.html                  # 頁面骨架：頂部列、四個畫面、對話框與 SVG 圖示
 ├── app.js                      # 進入點：啟動、hash 路由與跨畫面流程
 ├── style.css                   # 樣式表（@layer 分層、淺色／深色 token）
@@ -475,12 +475,13 @@ A：請完成三個步驟：
 
 完整版本更新資訊請參閱 [CHANGELOG.md](CHANGELOG.md)。
 
-- **最新版本**：`v4.0.0` (2026-10-09)
-  - 全新介面與設計系統：題庫卡片、開始設定、淺色／深色主題
-  - 練習模式、錯題重練、標記、題號地圖、交卷確認與手機底部操作列
-  - 結果頁回顧分頁、簡答題自評與歷史趨勢圖
-  - ES modules 架構、hash 路由、`json/banks.json` 題庫目錄與單元測試
+- **最新版本**：`v4.1.0` (2026-11-14)
+  - 專案更名為刷題喵（DrillMiao），線上版網址改為 <https://scorpio-meow.github.io/DrillMiao/>
+  - 練習模式改為先選再核對，核對前可以更換答案
+  - 自訂題數與及格分數在輸入完成後才顯示錯誤，螢幕閱讀器支援 `ariaNotify()`
+  - 改用 GitHub Actions 部署，部署前先跑測試並自動產生 `sitemap.xml`
 - **主要歷程**：
+  - `v4.0.0`：全新介面與設計系統、練習模式與錯題重練、結果頁回顧與歷史趨勢圖、ES modules 架構與單元測試
   - `v3.5.2`：補全 ERP 規劃師參考題型解析、統一題庫路徑至 `json/`
   - `v3.5.1`：引入題庫白名單機制、LocalStorage Schema 防禦審查、CSP 收緊與安全下載觸發
   - `v3.5.0`：新增隨機抽題設定、多套 ERP 題庫支援、UI 現代化與精簡重構
@@ -509,9 +510,9 @@ A：請完成三個步驟：
 | **電子郵件** | [![Email](https://img.shields.io/badge/Email-yao921024%40gmail.com-blue?style=flat-square&logo=gmail&logoColor=white)](mailto:yao921024@gmail.com) |
 | **Instagram** | [![Instagram](https://img.shields.io/badge/Instagram-%40scorpio__meow__1024-E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/scorpio_meow_1024) |
 | **Threads** | [![Threads](https://img.shields.io/badge/Threads-%40scorpio__meow__1024-000000?style=flat-square&logo=Threads&logoColor=white)](https://www.threads.com/@scorpio_meow_1024) |
-| **問題回報** | [![GitHub Issues](https://img.shields.io/github/issues/Scorpio-meow/Examination-System?style=flat-square&logo=github)](https://github.com/Scorpio-meow/Examination-System/issues) |
-| **協作開發** | [![GitHub PRs](https://img.shields.io/github/issues-pr/Scorpio-meow/Examination-System?style=flat-square&logo=github)](https://github.com/Scorpio-meow/Examination-System/pulls) |
-| **專案首頁** | [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Scorpio-meow/Examination-System) |
+| **問題回報** | [![GitHub Issues](https://img.shields.io/github/issues/Scorpio-meow/DrillMiao?style=flat-square&logo=github)](https://github.com/Scorpio-meow/DrillMiao/issues) |
+| **協作開發** | [![GitHub PRs](https://img.shields.io/github/issues-pr/Scorpio-meow/DrillMiao?style=flat-square&logo=github)](https://github.com/Scorpio-meow/DrillMiao/pulls) |
+| **專案首頁** | [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Scorpio-meow/DrillMiao) |
 
 ---
 

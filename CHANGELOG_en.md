@@ -11,11 +11,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+---
+
+## [4.1.0] - 2026-11-14
+
 ### Added
 - **Community docs**: added the contributing guide [CONTRIBUTING_en.md](.github/CONTRIBUTING_en.md), a code of conduct adapted from Contributor Covenant 3.0 [CODE_OF_CONDUCT_en.md](.github/CODE_OF_CONDUCT_en.md), the security policy [SECURITY_en.md](.github/SECURITY_en.md) and the accessibility statement [ACCESSIBILITY_en.md](.github/ACCESSIBILITY_en.md), each in Chinese and English.
 - **Issue and pull request templates**: added four issue forms (bug report, question error, feature request and accessibility issue) and a pull request template.
+- **GitHub Actions deployment**: GitHub Pages is now deployed by a workflow that runs the unit tests and the bank statistics check first, publishes only the files the site needs and generates `sitemap.xml`.
 
 ### Changed
+- **Renamed to DrillMiao (刷題喵)**: the page title, header and footer use the new name, the GitHub repository is now `Scorpio-meow/DrillMiao`, and the live site moves to <https://scorpio-meow.github.io/DrillMiao/>. The old URL does not redirect. The domain is unchanged, so saved progress, settings and history in the browser are kept.
+- **Field errors after input is finished**: the custom question count and passing score no longer show an error while typing. The error appears once the field is left and is read out once by screen readers. Errors the user did not type, such as after switching to a bank with fewer questions, still show right away.
+- **Screen reader announcements**: browsers that support `ariaNotify()` now use it to announce answer feedback; other browsers keep using the existing live region.
 - **Tidier root folder**: community docs now live in `.github/`, and the site icons `favicon-32.png`, `favicon-512.png`, `apple-touch-icon.png` and the source `favicon.png` moved to `assets/icons/`, with the paths in `index.html` updated.
 - **Practice mode: select, then check**: single-choice answers now show right or wrong and the explanation only after pressing 「核對答案」 ("Check answer") or <kbd>Enter</kbd>, and can be changed until then. Single-choice and short-answer questions share the same check flow, and the question map's "answered, not checked" legend now applies to single-choice questions too.
 - **`_en` naming for translations**: `README.en.md`, `CHANGELOG.en.md` and the two English ADRs are renamed to `_en.md`, and the English community docs move from `.github/en/` to `.github/` with an `_en` suffix (for example `.github/CONTRIBUTING_en.md`), with all links updated.
@@ -23,6 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - **Keyboard answering in practice mode**: moving through options with the up and down arrow keys checked and locked the first option reached, so keyboard and screen reader users could not hear all options first. The select-then-check flow fixes this and meets the WCAG 3.3.4 requirement that answers can be changed before they are submitted.
 - **In-repo links in community docs**: the code of conduct, contributing, security and accessibility tabs on the GitHub repository page resolved relative links inside `.github/` incorrectly, so these links are now absolute URLs.
+- **Page scrolling behind dialogs**: scrolling on a dialog or its backdrop no longer scrolls the page behind it (in Safari the page can still scroll when the dialog content does not overflow).
 
 ---
 

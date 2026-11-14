@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        感謝回報！題目、答案或解析有誤請改用「題目錯誤回報」；安全性漏洞請勿公開，依 [SECURITY.md](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/.github/SECURITY.md) 私下回報。
-        Thanks for reporting! Use the "Question error" template for wrong questions, answers or explanations. Do not report security vulnerabilities publicly; follow [SECURITY_en.md](https://github.com/Scorpio-meow/Examination-System/blob/HEAD/.github/SECURITY_en.md) instead.
+        感謝回報！題目、答案或解析有誤請改用「題目錯誤回報」；安全性漏洞請勿公開，依 [SECURITY.md](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/SECURITY.md) 私下回報。
+        Thanks for reporting! Use the "Question error" template for wrong questions, answers or explanations. Do not report security vulnerabilities publicly; follow [SECURITY_en.md](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/SECURITY_en.md) instead.
   - type: textarea
     id: description
     attributes:
@@ -52,7 +52,7 @@ body:
     attributes:
       label: 版本 / Version
       description: 頁尾顯示的版本號 / The version shown in the page footer
-      placeholder: 考試系統 v4.0.0
+      placeholder: 刷題喵 v4.1.0
     validations:
       required: true
   - type: input

@@ -37,6 +37,10 @@ export function icon(name, className = 'icon') {
     return element;
 }
 export function announce(message) {
+    if ('ariaNotify' in document) {
+        document.ariaNotify(message);
+        return;
+    }
     const region = $('[data-announcer]');
     region.textContent = '';
     requestAnimationFrame(() => {
