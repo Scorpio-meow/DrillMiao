@@ -142,7 +142,7 @@ Mark breaking changes with `!` after the type, for example `feat!: change the ba
 4. For interface changes, attach screenshots in light theme, dark theme and at a 375px mobile width, and confirm keyboard operation still works.
 5. The maintainer may ask for changes after review. Push them to the same branch; there is no need to open a new pull request.
 
-Keep each pull request focused on one change. Small pull requests are easier to review and merge sooner.
+Keep each pull request focused on one change. Small pull requests are easier to review and merge sooner. Once merged into `version_4`, GitHub Actions runs `bun test` and `bun run check:banks` again and, if both pass, deploys the live site automatically; see [Deployment in the README](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README_en.md#deployment).
 
 ---
 

@@ -142,7 +142,7 @@ bun run build:banks
 4. 介面變更請附上淺色、深色與 375px 寬手機畫面的截圖，並說明鍵盤操作是否正常。
 5. 維護者審查後可能要求修改，請直接推送到同一個分支，不需要另開 Pull Request。
 
-一個 Pull Request 只處理一件事，較容易審查，也較快合併。
+一個 Pull Request 只處理一件事，較容易審查，也較快合併。合併到 `version_4` 後，GitHub Actions 會再執行一次 `bun test` 與 `bun run check:banks`，通過後自動部署到線上版，流程見 [README 部署](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README.md#部署)。
 
 ---
 

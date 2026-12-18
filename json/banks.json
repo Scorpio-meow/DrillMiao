@@ -155,6 +155,19 @@
         "saq": 13
       },
       "explanationCount": 0
+    },
+    {
+      "file": "ESG_Green_Finance_2026.json",
+      "group": "management",
+      "title": "ESG 永續投資與綠色金融創新 2026 測驗題庫",
+      "shortTitle": "ESG 永續投資",
+      "subtitle": "綠色金融創新 2026",
+      "questionCount": 110,
+      "typeCounts": {
+        "single": 110,
+        "saq": 0
+      },
+      "explanationCount": 107
     }
   ]
 }

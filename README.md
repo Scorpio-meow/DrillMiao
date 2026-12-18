@@ -132,7 +132,7 @@ flowchart TD
 
 | 功能模組 | 說明 |
 |----------|------|
-| 題庫卡片 | 11 套題庫依「ERP／iPAS AI／專業管理與理財」分組，卡片顯示短名、題數、題型、是否含解析與上次／最佳成績 |
+| 題庫卡片 | 12 套題庫依「ERP／iPAS AI／專業管理與理財」分組，卡片顯示短名、題數、題型、是否含解析與上次／最佳成績 |
 | 兩種作答模式 | 「模擬考」交卷後才看答案；「練習」選好答案後按「核對答案」或 <kbd>Enter</kbd> 立即顯示對錯與解析，核對前可更換答案，核對後鎖定 |
 | 彈性抽題 | 10／20／50／全部／自訂題數；題數超過題庫時自動隱藏，按鈕會寫明「開始 20 題模擬考」 |
 | 隨機題序與選項 | 可隨機打亂題目與選項，選項打亂後自動重新對應正確答案 |
@@ -185,7 +185,7 @@ flowchart TD
 
 ## 題庫規格與資料統計
 
-系統內建 11 套題庫，全部存放於 `./json/` 目錄，並由 [`json/banks.json`](json/banks.json) 統一管理分組、名稱與題數統計：
+系統內建 12 套題庫，全部存放於 `./json/` 目錄，並由 [`json/banks.json`](json/banks.json) 統一管理分組、名稱與題數統計：
 
 | 題庫名稱 | 檔案路徑 | 題數 | 領域範疇與重點摘要 |
 |----------|----------|------|-------------------|
@@ -200,8 +200,9 @@ flowchart TD
 | iPAS AI 應用規劃師 L12 (D卷) | `json/IPAS-AI-L12-D.json` | 35 | 企業生成式 AI 落地架構、安全性驗證、成本優化與維運實務 |
 | 專案管理 | `json/Project_Management.json` | 50 | PMI PMBOK 12 項原則、8 大專案績效領域與敏捷交付實務 |
 | 理財規劃 | `json/Basic_Financial_Planning.json` | 151 | 家庭財務收支、投資理財策略、稅務規劃、保險與退休資產配置（單選 138 題、簡答 13 題） |
+| ESG 永續投資與綠色金融創新 2026 | `json/ESG_Green_Finance_2026.json` | 110 | 淨零轉型與《氣候變遷因應法》、碳費與碳權交易、永續揭露（IFRS／ISSB）、綠色金融與永續投資實務；台灣永續金融與企業影響力協會 2026 測驗題庫（三選一 7 題；解析由本專案撰寫，非協會提供，3 題查無可靠依據而留空，2 題標註答案有爭議） |
 
-除 ERP 基礎檢定與理財規劃外，其餘 9 套題庫都附有逐題解析。
+除 ERP 基礎檢定與理財規劃外，其餘 10 套題庫都附有解析。ESG 永續投資的解析由本專案撰寫，並非協會提供，110 題中有 3 題查無可靠依據而留空；另有 2 題的協會答案查不到出處或與查到的規定不符，解析中標註為有爭議。
 
 ---
 
@@ -328,7 +329,7 @@ DrillMiao/
 │   └── views/                  # home.js、exam.js、result.js、history.js
 ├── json/
 │   ├── banks.json              # 題庫目錄（白名單與統計）
-│   └── *.json                  # 11 套題庫
+│   └── *.json                  # 12 套題庫
 ├── assets/
 │   ├── logo-64.png             # 頂部列 logo
 │   └── icons/
@@ -346,6 +347,7 @@ DrillMiao/
 ├── .github/
 │   ├── ISSUE_TEMPLATE/         # Issue 表單：錯誤、題目錯誤、功能建議、無障礙
 │   ├── pull_request_template.md # Pull Request 範本
+│   ├── workflows/deploy-pages.yml # 測試後部署到 GitHub Pages，並產生 sitemap.xml
 │   ├── CONTRIBUTING.md / CONTRIBUTING_en.md
 │   ├── CODE_OF_CONDUCT.md / CODE_OF_CONDUCT_en.md
 │   ├── SECURITY.md / SECURITY_en.md
@@ -432,6 +434,17 @@ bun run check:banks
 - `bun test`：執行 `tests/` 內的單元測試（題庫正規化、目錄白名單、儲存驗證與舊版轉換、抽題與批改、歷史紀錄、CSV 防護）。
 - `bun run build:banks`：依 `json/` 內容重新計算 `json/banks.json` 的題數統計，並列出尚未加入目錄的題庫檔。
 - `bun run check:banks`：只檢查統計是否過期，過期時以非零狀態結束，適合在提交前執行。
+
+### 部署
+
+線上版由 GitHub Actions 部署到 GitHub Pages，設定檔是 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)。推送到 `version_4` 分支，或在 Actions 頁面手動執行時：
+
+1. 執行 `bun test` 與 `bun run check:banks`，任一項失敗就停止，不會部署。
+2. 只複製網站需要的檔案：`index.html`、`app.js`、`style.css`、`llms.txt`、`js/`、`json/`、`assets/`。測試、文件與開發腳本不會公開。
+3. 產生 `sitemap.xml`，`lastmod` 取上述檔案最後一次提交的時間。
+4. 上傳並發布到 GitHub Pages。
+
+網站新增需要公開的檔案或資料夾時，要一併加進 workflow 的 `SITE_FILES`。
 
 ---
 

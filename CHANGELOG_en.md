@@ -11,6 +11,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **ESG Sustainable Investing and Green Finance bank**: added `json/ESG_Green_Finance_2026.json` with the 2026 question bank of the Taiwan Sustainable Finance and Enterprise Impact Association, 110 single-choice questions (7 with three options), in the Management & Finance group. 107 questions have explanations written by this project, not provided by the association; 2 of them mark their answers as disputed because the association's key could not be traced to a source or conflicts with the rules found, and the other 3 are left blank for lack of a reliable source. The app now ships 12 banks.
+- **Deployment docs**: the README's "Development & Testing" section gains a "Deployment" subsection on the GitHub Actions steps and what gets published, the file structure lists `.github/workflows/deploy-pages.yml`, and the contributing guide notes that merges deploy automatically.
+
+### Changed
+- **Faster home page load**: the bank catalog `json/banks.json` is now preloaded from the HTML and downloads alongside the code, instead of waiting until every module has run.
+
 ---
 
 ## [4.1.0] - 2026-11-14

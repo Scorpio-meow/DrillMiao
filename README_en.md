@@ -132,7 +132,7 @@ flowchart TD
 
 | Feature | Description |
 |---------|-------------|
-| Bank Cards | 11 banks grouped into ERP, iPAS AI and Management & Finance; each card shows a short name, question count, question types, whether explanations are included, and the last and best scores |
+| Bank Cards | 12 banks grouped into ERP, iPAS AI and Management & Finance; each card shows a short name, question count, question types, whether explanations are included, and the last and best scores |
 | Two Modes | "Exam" reveals answers after submission; "Practice" shows right or wrong and the explanation as soon as you press 「核對答案」 ("Check answer") or <kbd>Enter</kbd>. The answer can be changed until it is checked and is locked afterwards |
 | Flexible Drawing | 10 / 20 / 50 / all / custom question counts; choices larger than the bank are hidden, and the start button states the count (「開始 20 題模擬考」) |
 | Shuffled Questions & Options | Questions and options can be shuffled; the correct answer is re-mapped after shuffling options |
@@ -187,7 +187,7 @@ The exported column names are in Traditional Chinese; the English meaning is sho
 
 ## Available Question Banks
 
-The repository ships 11 banks in the `./json/` directory. [`json/banks.json`](json/banks.json) manages their groups, names and question statistics:
+The repository ships 12 banks in the `./json/` directory. [`json/banks.json`](json/banks.json) manages their groups, names and question statistics:
 
 | Bank Name | File Path | Questions | Focus Area & Description |
 |-----------|-----------|-----------|--------------------------|
@@ -202,8 +202,9 @@ The repository ships 11 banks in the `./json/` directory. [`json/banks.json`](js
 | iPAS AI Application Planner L12 (D) | `json/IPAS-AI-L12-D.json` | 35 | Enterprise generative AI architecture, security validation, cost optimization and operations |
 | Project Management | `json/Project_Management.json` | 50 | PMI PMBOK 12 principles, 8 performance domains and agile delivery |
 | Financial Planning | `json/Basic_Financial_Planning.json` | 151 | Household budgeting, investment strategy, taxation, insurance and retirement (138 single choice, 13 short answer) |
+| ESG Sustainable Investing and Green Finance 2026 | `json/ESG_Green_Finance_2026.json` | 110 | Net-zero transition and Taiwan's Climate Change Response Act, carbon fees and carbon credit trading, sustainability disclosure (IFRS / ISSB), green finance and sustainable investing; 2026 question bank of the Taiwan Sustainable Finance and Enterprise Impact Association (7 questions have three options; explanations written by this project, not by the association, with 3 left blank for lack of a reliable source and 2 marked as having a disputed answer) |
 
-Every bank except ERP Basic Certification and Financial Planning includes an explanation for each question.
+Every bank except ERP Basic Certification and Financial Planning includes explanations. The ESG Sustainable Investing explanations were written by this project, not provided by the association, and 3 of its 110 questions are left blank for lack of a reliable source. Two more have answer keys that could not be traced to a source or conflict with the rules found, and their explanations mark the answers as disputed.
 
 ---
 
@@ -330,7 +331,7 @@ DrillMiao/
 │   └── views/                  # home.js, exam.js, result.js, history.js
 ├── json/
 │   ├── banks.json              # Bank catalog (whitelist and statistics)
-│   └── *.json                  # 11 question banks
+│   └── *.json                  # 12 question banks
 ├── assets/
 │   ├── logo-64.png             # Top bar logo
 │   └── icons/
@@ -348,6 +349,7 @@ DrillMiao/
 ├── .github/
 │   ├── ISSUE_TEMPLATE/         # Issue forms: bug, question error, feature, accessibility
 │   ├── pull_request_template.md # Pull request template
+│   ├── workflows/deploy-pages.yml # Tests, then deploys to GitHub Pages and generates sitemap.xml
 │   ├── CONTRIBUTING.md / CONTRIBUTING_en.md
 │   ├── CODE_OF_CONDUCT.md / CODE_OF_CONDUCT_en.md
 │   ├── SECURITY.md / SECURITY_en.md
@@ -436,6 +438,17 @@ bun run check:banks
 - `bun test`: runs the unit tests in `tests/` (bank normalization, catalog whitelist, storage validation and legacy migration, drawing and grading, history, CSV protection).
 - `bun run build:banks`: recalculates the statistics in `json/banks.json` from the `json/` contents and lists bank files that are not in the catalog yet.
 - `bun run check:banks`: only checks whether the statistics are stale and exits with a non-zero status if they are; run it before committing.
+
+### Deployment
+
+The live site is deployed to GitHub Pages by GitHub Actions, configured in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml). On every push to the `version_4` branch, or when run manually from the Actions tab, it:
+
+1. Runs `bun test` and `bun run check:banks`, and stops without deploying if either fails.
+2. Copies only the files the site needs: `index.html`, `app.js`, `style.css`, `llms.txt`, `js/`, `json/` and `assets/`. Tests, docs and development scripts are not published.
+3. Generates `sitemap.xml`, with `lastmod` set to the last commit that touched those files.
+4. Uploads and publishes the result to GitHub Pages.
+
+When the site gains a file or folder that must be published, add it to `SITE_FILES` in the workflow as well.
 
 ---
 

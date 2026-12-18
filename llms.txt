@@ -1,6 +1,6 @@
 # 刷題喵 (DrillMiao)
 
-> 純前端、零執行期依賴的線上練習與模擬考平台（繁體中文介面），內建 11 套 ERP、iPAS AI、專案管理與理財規劃題庫，支援模擬考與練習模式、錯題重練、簡答題自評、進度自動保存、歷史趨勢與 JSON／CSV 匯出。A client-side practice and mock exam platform with zero runtime dependencies (Traditional Chinese UI) that ships 11 question banks and supports exam and practice modes, wrong-answer retry, short-answer self-grading, auto-saved progress, score trends and JSON / CSV export.
+> 純前端、零執行期依賴的線上練習與模擬考平台（繁體中文介面），內建 12 套 ERP、iPAS AI、專案管理、理財規劃與 ESG 永續金融題庫，支援模擬考與練習模式、錯題重練、簡答題自評、進度自動保存、歷史趨勢與 JSON／CSV 匯出。A client-side practice and mock exam platform with zero runtime dependencies (Traditional Chinese UI) that ships 12 question banks and supports exam and practice modes, wrong-answer retry, short-answer self-grading, auto-saved progress, score trends and JSON / CSV export.
 
 - 線上版 Live site：https://scorpio-meow.github.io/DrillMiao/ ，可用 `?bank=<檔名>` 預選題庫 / preselect a bank with `?bank=<file name>`.
 - 架構 Architecture：靜態檔案 + ES modules + hash 路由（`#/`、`#/exam`、`#/result`、`#/history`），資料只存在瀏覽器 localStorage，最後更新後保留 7 天 / Static files, ES modules and hash routes; data stays in browser localStorage for 7 days after its last update.
@@ -55,6 +55,7 @@
 - [iPAS AI L12 D 卷 生成式 AI 應用與規劃](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/IPAS-AI-L12-D.json): 35 題單選，含解析 / 35 single-choice questions with explanations
 - [專案管理](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/Project_Management.json): 50 題單選，含解析 / 50 single-choice questions with explanations
 - [理財規劃](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/Basic_Financial_Planning.json): 151 題（單選 138、簡答 13），無解析 / 151 questions (138 single choice, 13 short answer) without explanations
+- [ESG 永續投資與綠色金融創新 2026](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/ESG_Green_Finance_2026.json): 110 題單選（其中 7 題三選一），107 題附本專案撰寫的解析（其中 2 題標註答案有爭議） / 110 single-choice questions (7 with three options), 107 with explanations written by this project (2 mark their answers as disputed)
 
 ## Optional
 
@@ -65,3 +66,4 @@
 - [ADR-001 Client-side data security](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/docs/adr/ADR-001-local-security-validation_en.md): English version of ADR-001
 - [scripts/build-banks.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/scripts/build-banks.js): 產生與檢查題庫目錄統計 / Generates and checks catalog statistics
 - [package.json](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/package.json): 開發腳本，沒有任何依賴 / Development scripts with no dependencies
+- [.github/workflows/deploy-pages.yml](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/.github/workflows/deploy-pages.yml): 測試後部署到 GitHub Pages 並產生 sitemap.xml / Runs the tests, then deploys to GitHub Pages and generates sitemap.xml

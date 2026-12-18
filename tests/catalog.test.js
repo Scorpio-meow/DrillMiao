@@ -8,7 +8,7 @@ function cloneCatalog() {
 }
 test('實際的 json/banks.json 通過驗證', () => {
     const catalog = validateCatalog(catalogJson);
-    expect(catalog.banks).toHaveLength(11);
+    expect(catalog.banks).toHaveLength(12);
     expect(catalog.byFile.get(catalog.defaultBank).group).toBe('erp');
 });
 describe('isSafeBankFile', () => {
