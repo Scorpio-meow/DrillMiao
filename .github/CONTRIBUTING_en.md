@@ -65,7 +65,7 @@ See [ADR-001](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-0
 
 ### Security
 
-- Always build DOM nodes with `h()` and `svg()` from `js/dom.js`, passing text through the `text` property (`textContent`). Never use `innerHTML`.
+- Always build DOM nodes with `h()` and `svg()` from `js/dom.js`, passing text through the `text` property (`textContent`). Never use `innerHTML`. The CSP enforces Trusted Types, so supporting browsers throw a `TypeError` on writes such as `innerHTML`.
 - Validate the structure of anything read from localStorage, URL parameters or question banks. When the data does not match, skip or discard it and explain why in the console. Do not generate substitute content or guessed defaults.
 - Reuse the CSV formula escaping in `js/export.js` when adding export fields.
 

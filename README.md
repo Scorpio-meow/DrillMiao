@@ -159,7 +159,7 @@ flowchart TD
 | 繼續上次進度 | 首頁頂端顯示未完成進度（題庫、已答題數、開始時間），可繼續作答或放棄並重新開始 |
 | 資料生命週期 (TTL) | 進度、最近結果、設定與歷史紀錄在最後一次更新後保留 7 天，逾期自動清除 |
 | 深淺色主題 | 預設跟隨系統，頂部列可切換；所有顏色以 token 定義並通過 WCAG AA 對比 |
-| 資料與隱私 | 頁尾「資料與隱私」說明保留規則，可在確認後清除所有本機資料並重置畫面 |
+| 資料與隱私 | 頁尾「資料與隱私」說明保留規則，可在確認後清除所有本機資料並重置畫面；其他開啟中的分頁會一併重新載入，不會把舊資料寫回 |
 | 舊版資料轉換 | 升級時自動轉換 v3 的作答進度、設定與歷史紀錄 |
 
 ### 結果匯出欄位
@@ -178,7 +178,7 @@ flowchart TD
 | 題庫標籤 | 題庫名稱 | `專案管理` |
 | 匯出時間 | 匯出時間戳記 | `2026-10-09T10:15:30.000Z` |
 
-- **CSV 防禦性編碼**：採用 `UTF-8 with BOM`，讓 Microsoft Excel 正確辨識中文；以 `=`, `+`, `-`, `@` 開頭的欄位自動前置單引號，阻擋 CSV 公式注入。
+- **CSV 防禦性編碼**：採用 `UTF-8 with BOM`，讓 Microsoft Excel 正確辨識中文；所有欄位都加上雙引號，以 `=`, `+`, `-`, `@`（含全形）、Tab、換行或空字元開頭的欄位自動前置單引號，阻擋 CSV 公式注入。
 - **安全觸發下載**：以 `dispatchEvent(new MouseEvent(...))` 觸發 Blob 下載，不把暫時的 `<a>` 節點掛進文件；檔名使用題庫檔名，例如 `exam_result_ipas-ai-l12-a_20261009_221530.csv`。
 
 ---
@@ -348,6 +348,7 @@ DrillMiao/
 │   ├── ISSUE_TEMPLATE/         # Issue 表單：錯誤、題目錯誤、功能建議、無障礙
 │   ├── pull_request_template.md # Pull Request 範本
 │   ├── workflows/deploy-pages.yml # 測試後部署到 GitHub Pages，並產生 sitemap.xml
+│   ├── dependabot.yml          # 每週檢查 workflow 使用的 actions 更新
 │   ├── CONTRIBUTING.md / CONTRIBUTING_en.md
 │   ├── CODE_OF_CONDUCT.md / CODE_OF_CONDUCT_en.md
 │   ├── SECURITY.md / SECURITY_en.md
@@ -368,7 +369,7 @@ graph LR
     subgraph Defenses [安全控制層]
         D1[json/banks.json 白名單 + 檔名規則 + 網址資料夾檢查] --> S1[防止路徑注入]
         D2[全面使用 textContent 與 DOM API] --> S2[杜絕 XSS]
-        D3[嚴格 CSP：僅允許 self、無內嵌腳本與樣式] --> S3[阻止未授權資源與資料外洩]
+        D3[嚴格 CSP：僅允許 self、無內嵌腳本與樣式、強制 Trusted Types] --> S3[阻止未授權資源與資料外洩]
         D4[sanitizeConfig 逐欄清理] --> S4[防範原型污染與設定覆蓋]
         D5[validateSession / sanitizeRecords 結構驗證] --> S5[損毀或竄改資料不會讓畫面崩潰]
         D6[UTF-8 BOM + 公式字元轉義] --> S6[防範 CSV 公式注入]
@@ -439,12 +440,14 @@ bun run check:banks
 
 線上版由 GitHub Actions 部署到 GitHub Pages，設定檔是 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)。推送到 `version_4` 分支，或在 Actions 頁面手動執行時：
 
-1. 執行 `bun test` 與 `bun run check:banks`，任一項失敗就停止，不會部署。
+1. `test` 工作執行 `bun test` 與 `bun run check:banks`，任一項失敗就停止，不會部署。這個工作沒有部署權限，後續步驟由獨立的 `deploy` 工作執行。
 2. 只複製網站需要的檔案：`index.html`、`app.js`、`style.css`、`llms.txt`、`js/`、`json/`、`assets/`。測試、文件與開發腳本不會公開。
 3. 產生 `sitemap.xml`，`lastmod` 取上述檔案最後一次提交的時間。
 4. 上傳並發布到 GitHub Pages。
 
 網站新增需要公開的檔案或資料夾時，要一併加進 workflow 的 `SITE_FILES`。
+
+workflow 使用的 actions 都鎖定 commit SHA，由 [`.github/dependabot.yml`](.github/dependabot.yml) 每週檢查更新並開 Pull Request。Bun 版本寫在 workflow 的 `bun-version`，要手動更新。
 
 ---
 

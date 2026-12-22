@@ -159,7 +159,7 @@ flowchart TD
 | Resume Progress | The top of the home page shows unfinished progress (bank, answered count, start time) with continue and discard-and-restart actions |
 | Data Lifetime (TTL) | Progress, the last result, settings and history are kept for 7 days after their last update and then removed |
 | Light & Dark Themes | Follows the system by default with a toggle in the top bar; every color is a token checked against WCAG AA contrast |
-| Data & Privacy | The 「資料與隱私」 (Data & Privacy) footer link explains retention and can clear all local data after confirmation |
+| Data & Privacy | The 「資料與隱私」 (Data & Privacy) footer link explains retention and can clear all local data after confirmation; other open tabs reload as well, so they cannot write old data back |
 | Legacy Migration | v3 progress, settings and history are converted automatically on upgrade |
 
 ### Exported Fields
@@ -180,7 +180,7 @@ The exported column names are in Traditional Chinese; the English meaning is sho
 | 題庫標籤 (Bank Label) | Bank name | `專案管理` |
 | 匯出時間 (Export Time) | Export timestamp | `2026-10-09T10:15:30.000Z` |
 
-- **CSV Formula Injection Mitigation**: CSV files use `UTF-8 with BOM` so Microsoft Excel detects Chinese text, and cells beginning with `=`, `+`, `-` or `@` get a leading single quote to block formula injection.
+- **CSV Formula Injection Mitigation**: CSV files use `UTF-8 with BOM` so Microsoft Excel detects Chinese text, every field is wrapped in double quotes, and cells beginning with `=`, `+`, `-` or `@` (including the full-width forms), a tab, a line break or a null character get a leading single quote to block formula injection.
 - **Safe Download Dispatch**: Blob downloads are triggered with `dispatchEvent(new MouseEvent(...))` without attaching a temporary `<a>` element to the document; the file name includes the bank file name, for example `exam_result_ipas-ai-l12-a_20261009_221530.csv`.
 
 ---
@@ -350,6 +350,7 @@ DrillMiao/
 │   ├── ISSUE_TEMPLATE/         # Issue forms: bug, question error, feature, accessibility
 │   ├── pull_request_template.md # Pull request template
 │   ├── workflows/deploy-pages.yml # Tests, then deploys to GitHub Pages and generates sitemap.xml
+│   ├── dependabot.yml          # Weekly update check for the actions used in the workflow
 │   ├── CONTRIBUTING.md / CONTRIBUTING_en.md
 │   ├── CODE_OF_CONDUCT.md / CODE_OF_CONDUCT_en.md
 │   ├── SECURITY.md / SECURITY_en.md
@@ -370,7 +371,7 @@ graph LR
     subgraph Defenses [Security Layer]
         D1[json/banks.json whitelist + filename rule + folder check] --> S1[Blocks path injection]
         D2[textContent and DOM APIs everywhere] --> S2[Prevents XSS]
-        D3[Strict CSP: self only, no inline scripts or styles] --> S3[Blocks unauthorized resources and exfiltration]
+        D3[Strict CSP: self only, no inline scripts or styles, Trusted Types enforced] --> S3[Blocks unauthorized resources and exfiltration]
         D4[sanitizeConfig per-field sanitizing] --> S4[Prevents prototype pollution and overrides]
         D5[validateSession / sanitizeRecords schema checks] --> S5[Corrupted or tampered data never crashes the UI]
         D6[UTF-8 BOM + formula escaping] --> S6[Prevents CSV formula injection]
@@ -443,12 +444,14 @@ bun run check:banks
 
 The live site is deployed to GitHub Pages by GitHub Actions, configured in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml). On every push to the `version_4` branch, or when run manually from the Actions tab, it:
 
-1. Runs `bun test` and `bun run check:banks`, and stops without deploying if either fails.
+1. Runs `bun test` and `bun run check:banks` in the `test` job, and stops without deploying if either fails. This job has no deploy permissions; the remaining steps run in a separate `deploy` job.
 2. Copies only the files the site needs: `index.html`, `app.js`, `style.css`, `llms.txt`, `js/`, `json/` and `assets/`. Tests, docs and development scripts are not published.
 3. Generates `sitemap.xml`, with `lastmod` set to the last commit that touched those files.
 4. Uploads and publishes the result to GitHub Pages.
 
 When the site gains a file or folder that must be published, add it to `SITE_FILES` in the workflow as well.
+
+Every action in the workflow is pinned to a commit SHA, and [`.github/dependabot.yml`](.github/dependabot.yml) checks for updates weekly and opens pull requests. The Bun version is set by `bun-version` in the workflow and is updated by hand.
 
 ---
 

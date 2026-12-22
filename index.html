@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="Content-Security-Policy"
-        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'">
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+    <meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
     <script src="js/color-scheme.js"></script>
@@ -509,7 +510,7 @@
                 </ul>
                 <div class="danger-zone">
                     <h3 class="danger-zone__title">清除本機資料</h3>
-                    <p>刪除作答進度、最近一次結果、設定、歷史紀錄與外觀偏好，無法復原。</p>
+                    <p>刪除作答進度、最近一次結果、設定、歷史紀錄與外觀偏好，無法復原。其他開啟中的刷題喵分頁也會重新載入。</p>
                     <button class="btn btn--danger" type="button" data-clear-data>
                         <svg class="icon" aria-hidden="true">
                             <use href="#i-trash"></use>

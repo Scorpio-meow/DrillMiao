@@ -63,6 +63,7 @@ export function createExamView(ctx) {
     function persistNow() {
         clearTimeout(saveTimer);
         saveTimer = 0;
+        if (ctx.session !== session) return;
         commitTime();
         ctx.saveProgress(session);
     }

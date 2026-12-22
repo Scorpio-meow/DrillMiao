@@ -67,7 +67,7 @@ export function setupMenu(root, { onSelect }) {
         if (panel.hidden) {
             open();
         } else {
-            close({ restoreFocus: false });
+            close({ restoreFocus: true });
         }
     });
     panel.addEventListener('click', event => {
@@ -90,6 +90,7 @@ export function setupMenu(root, { onSelect }) {
         const step = event.key === 'ArrowDown' ? 1 : -1;
         list[(current + step + list.length) % list.length].focus();
     });
+    root.addEventListener('mousedown', event => event.preventDefault());
     root.addEventListener('focusout', event => {
         if (!root.contains(event.relatedTarget)) close({ restoreFocus: false });
     });

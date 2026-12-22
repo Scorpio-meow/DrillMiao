@@ -19,15 +19,14 @@ export function buildExportRows(session, exportedAt) {
 }
 export function csvSanitize(value) {
     const text = String(value);
-    return /^\s*[=+\-@]/.test(text) ? `'${text}` : text;
+    return /^(?:[\s\p{Cc}\p{Cf}]*[=+\-@＝＋－＠]|[\t\r\n\0])/u.test(text) ? `'${text}` : text;
 }
 export function csvEscape(value) {
-    const text = String(value);
-    return /[",\r\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+    return `"${String(value).replace(/"/g, '""')}"`;
 }
 export function toCsv(rows) {
     const lines = [
-        EXPORT_COLUMNS.join(','),
+        EXPORT_COLUMNS.map(csvEscape).join(','),
         ...rows.map(row => EXPORT_COLUMNS.map(column => csvEscape(csvSanitize(row[column]))).join(','))
     ];
     return `﻿${lines.join('\r\n')}`;

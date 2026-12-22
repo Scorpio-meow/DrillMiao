@@ -65,7 +65,7 @@ bun run check:banks
 
 ### 安全
 
-- 建立 DOM 一律使用 `js/dom.js` 的 `h()`、`svg()`，文字以 `text` 屬性（`textContent`）帶入，不使用 `innerHTML`。
+- 建立 DOM 一律使用 `js/dom.js` 的 `h()`、`svg()`，文字以 `text` 屬性（`textContent`）帶入，不使用 `innerHTML`。CSP 已強制 Trusted Types，支援的瀏覽器遇到 `innerHTML` 等寫法會直接拋出 `TypeError`。
 - 從 localStorage、網址參數或題庫讀入的資料一律先驗證結構。格式不符時略過或捨棄並在 console 說明原因，不產生替代內容或猜測的預設值。
 - 新增匯出欄位時沿用 `js/export.js` 的 CSV 公式字元轉義。
 

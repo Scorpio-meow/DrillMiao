@@ -13,6 +13,7 @@ import { createResultView } from './js/views/result.js';
 import { createHistoryView } from './js/views/history.js';
 const CATALOG_URL = new URL('json/banks.json', document.baseURI).href;
 const DRILL_LABEL = '錯題練習';
+const clearChannel = new BroadcastChannel('drillmiao-data-cleared');
 const store = createStore({
     getItem: key => localStorage.getItem(key),
     setItem: (key, value) => localStorage.setItem(key, value),
@@ -32,7 +33,8 @@ const ctx = {
     result: null,
     bankCache: new Map(),
     storageWarned: false,
-    unsaved: false
+    unsaved: false,
+    recordsUnsaved: false
 };
 function createId() {
     return Array.from(crypto.getRandomValues(new Uint8Array(12)), byte => byte.toString(16).padStart(2, '0')).join('');
@@ -50,9 +52,12 @@ function clearProgress() {
 ctx.saveConfig = () => {
     if (!store.write(STORAGE_KEYS.config, ctx.config)) warnStorage();
 };
-ctx.saveRecords = () => {
-    if (!store.write(STORAGE_KEYS.records, ctx.records)) warnStorage();
-};
+function saveRecord(session) {
+    const saved = ctx.recordsUnsaved ? ctx.records : sanitizeRecords(store.read(STORAGE_KEYS.records));
+    ctx.records = upsertRecord(saved, recordFromSession(session, summarize(session)));
+    ctx.recordsUnsaved = !store.write(STORAGE_KEYS.records, ctx.records);
+    if (ctx.recordsUnsaved) warnStorage();
+}
 ctx.saveProgress = session => {
     let saved = store.write(STORAGE_KEYS.progress, session);
     if (!saved && store.read(STORAGE_KEYS.lastResult) !== null) {
@@ -162,8 +167,7 @@ ctx.leaveExam = () => router.back('/');
 ctx.notifyLeft = () => toast('進度已保存，可以從首頁繼續作答。');
 ctx.finishSession = session => {
     session.finishedAt = new Date().toISOString();
-    ctx.records = upsertRecord(ctx.records, recordFromSession(session, summarize(session)));
-    ctx.saveRecords();
+    saveRecord(session);
     ctx.result = session;
     if (!store.write(STORAGE_KEYS.lastResult, session)) warnStorage();
     clearProgress();
@@ -171,8 +175,7 @@ ctx.finishSession = session => {
     router.navigate('/result', { replace: true, state: history.state });
 };
 ctx.updateResult = session => {
-    ctx.records = upsertRecord(ctx.records, recordFromSession(session, summarize(session)));
-    ctx.saveRecords();
+    saveRecord(session);
     if (!store.write(STORAGE_KEYS.lastResult, session)) warnStorage();
 };
 function resolveInitialBank() {
@@ -247,15 +250,16 @@ async function clearAllData() {
     $('#privacy-dialog').close();
     const confirmed = await confirmDialog({
         title: '清除所有本機資料？',
-        body: ['作答進度、最近一次結果、設定、歷史紀錄與外觀偏好都會被刪除，無法復原。'],
+        body: ['作答進度、最近一次結果、設定、歷史紀錄與外觀偏好都會被刪除，無法復原。', '其他開啟中的刷題喵分頁也會重新載入，正在作答的內容不會保留。'],
         confirmLabel: '清除所有資料',
         cancelLabel: '取消',
         tone: 'danger'
     });
     if (!confirmed) return;
     Object.values(STORAGE_KEYS).forEach(key => store.remove(key));
+    clearChannel.postMessage(null);
     resetColorScheme();
-    Object.assign(ctx, { config: sanitizeConfig(null), records: [], progress: null, result: null, session: null, unsaved: false });
+    Object.assign(ctx, { config: sanitizeConfig(null), records: [], progress: null, result: null, session: null, unsaved: false, recordsUnsaved: false });
     resolveInitialBank();
     if (router.path === '/') {
         views['/'].refresh();
@@ -263,6 +267,10 @@ async function clearAllData() {
         router.navigate('/', { replace: true, state: null });
     }
     toast('已清除所有本機資料');
+}
+function reloadFromStorage() {
+    ctx.session = null;
+    location.reload();
 }
 async function boot() {
     $('[data-boot-loading]').hidden = false;
@@ -298,6 +306,10 @@ $('[data-skip-link]').addEventListener('click', event => {
 $('[data-open-privacy]').addEventListener('click', () => showModal($('#privacy-dialog')));
 $('[data-clear-data]').addEventListener('click', clearAllData);
 $('[data-boot-retry]').addEventListener('click', boot);
+clearChannel.addEventListener('message', reloadFromStorage);
+window.addEventListener('pageshow', event => {
+    if (event.persisted && !ctx.storageWarned) reloadFromStorage();
+});
 window.addEventListener('beforeunload', event => {
     if (ctx.session && ctx.unsaved) event.preventDefault();
 });

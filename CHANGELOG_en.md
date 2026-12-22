@@ -17,6 +17,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - **Faster home page load**: the bank catalog `json/banks.json` is now preloaded from the HTML and downloads alongside the code, instead of waiting until every module has run.
+- **CSV export format**: every field, including the header row, is wrapped in double quotes. The content is unchanged.
+
+### Fixed
+- **Cleared data coming back**: clearing local data now reloads other open tabs, and returning to the site with the Back button uses the stored data, so neither writes the history and progress held in memory back to storage.
+- **Tabs overwriting each other's history**: records are re-read before saving, so submitting in two tabs keeps both attempts.
+- **Export not working in Safari**: clicking "匯出 CSV" or "匯出 JSON" with a mouse in Safari closed the menu without exporting; both now work.
+
+### Security
+- **Content Security Policy**: added `form-action 'none'`, enforced Trusted Types and tightened `base-uri` to `'none'`; a `no-referrer` policy stops sending the page address to other sites.
+- **CSV formula injection**: the leading single quote now also covers full-width `＝＋－＠`, formula characters preceded by zero-width or control characters, and content starting with a tab, line break or null character.
+- **Deployment**: testing and deployment are now separate jobs and the test job has no deploy permissions; every action is pinned to a commit SHA, the Bun version is pinned, and Dependabot checks for action updates weekly.
 
 ---
 
