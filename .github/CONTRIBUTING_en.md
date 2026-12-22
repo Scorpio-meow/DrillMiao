@@ -55,11 +55,11 @@ bun run check:banks
 
 ## Coding Conventions
 
-See [ADR-001](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-001-local-security-validation_en.md) and [ADR-002](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-002-frontend-architecture_en.md) for the full design decisions.
+See [ADR-001](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-001-local-security-validation_en.md), [ADR-002](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-002-frontend-architecture_en.md) and [ADR-003](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-003-exam-paper-interface_en.md) for the full design decisions.
 
 ### Architecture
 
-- **Zero runtime dependencies**: do not add npm packages, CDN resources or external fonts. The CSP in `index.html` only allows `'self'`, so browsers block external resources.
+- **Zero runtime dependencies**: do not add npm packages, CDN resources or external font services. The CSP in `index.html` only allows `'self'`, so browsers block external resources. Fonts may only be added as subset files in `assets/fonts/`, under a license that allows redistribution; see [Updating the Font Subsets](#updating-the-font-subsets).
 - **No inline code or styles**: do not write inline `<script>`, `<style>`, `style` attributes or inline handlers such as `onclick` in HTML. The CSP blocks all of them.
 - **Module boundaries**: pure logic lives in the shared `js/` modules, never touches the DOM and gets `bun test` coverage in `tests/`. View code lives in `js/views/`. `app.js` only handles startup, routing and cross-view flows.
 
@@ -71,9 +71,9 @@ See [ADR-001](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-0
 
 ### Styling and Accessibility
 
-- Use the color tokens in `style.css`, define both light and dark values, and keep WCAG AA contrast.
+- Use the color, spacing and type-size tokens in `style.css`, define both light and dark values for colors, and keep WCAG AA contrast.
 - Keep touch targets at least 44px, and put animations inside `@media (prefers-reduced-motion: no-preference)`.
-- Every interactive control must work with the keyboard alone and show a visible focus indicator. New single-key shortcuts must be switchable off in the advanced settings. See the [Accessibility statement](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/ACCESSIBILITY_en.md).
+- Every interactive control must work with the keyboard alone and show a visible focus indicator. New single-key shortcuts must be switchable off under 「其他」 (Other) on the home page admission ticket. See the [Accessibility statement](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/ACCESSIBILITY_en.md).
 
 ### Style
 
@@ -86,12 +86,39 @@ Follow the surrounding code: 4-space indentation, single quotes and semicolons a
 ### Adding a Bank
 
 1. Put the bank JSON in `json/`, following the [Data Schema in the README](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README_en.md#data-schema--standards). The file name must match `^[A-Za-z0-9][A-Za-z0-9 _.-]*\.json$`.
-2. Add an entry to `banks` in `json/banks.json` (`file`, `group`, `title`, `shortTitle` and an optional `subtitle`).
-3. Run `bun run build:banks` to generate the statistics and make sure it prints no warnings.
+2. If a question or its options use images, put the WebP files in `json/images/` and write a text description that does not give away the answer.
+3. Add an entry to `banks` in `json/banks.json` (`file`, `group`, `title`, `shortTitle` and an optional `subtitle`).
+4. Run `bun run build:banks` to generate the statistics and check the content. A new bank must have no errors (`錯誤`). Review every question listed in a warning (`警告`); you may keep the ones you have confirmed are fine, and explain them in the pull request.
 
 ```bash
 bun run build:banks
 ```
+
+5. Run `bun test`. If the short name uses characters missing from the font subsets, the test lists them; update the subsets as described in the next section.
+
+### Updating the Font Subsets
+
+Book titles, headings and the subject on the admission ticket use self-hosted font subsets that contain only the characters in use. Questions, options and explanations use system fonts and need no update.
+
+1. Add the missing characters listed by the test to `scripts/font-chars/titles.txt` (bank short names and group names) or `headings.txt` (interface headings).
+2. Get `NotoSerifTC[wght].ttf` and `Iansui-Regular.ttf` from `ofl/notoseriftc` and `ofl/iansui` in [google/fonts](https://github.com/google/fonts) and put them in the project root. Do not commit these source files.
+3. Install [uv](https://docs.astral.sh/uv/), then run these commands in order from the project root:
+
+```bash
+uvx --from "fonttools[woff]" fonttools varLib.instancer "NotoSerifTC[wght].ttf" wght=800 --output=NotoSerifTC-800.ttf
+```
+
+```bash
+uvx --from "fonttools[woff]" pyftsubset NotoSerifTC-800.ttf --text-file=scripts/font-chars/titles.txt --text-file=scripts/font-chars/headings.txt --flavor=woff2 --no-hinting --layout-features=kern,vert,vrt2 --name-IDs=0,1,2,3,4,5,6,7,13,14 --output-file=assets/fonts/noto-serif-tc-800.woff2
+```
+
+```bash
+uvx --from "fonttools[woff]" pyftsubset Iansui-Regular.ttf --text-file=scripts/font-chars/titles.txt --flavor=woff2 --no-hinting --layout-features=kern,vert,vrt2 --name-IDs=0,1,2,3,4,5,6,7,13,14 --output-file=assets/fonts/iansui.woff2
+```
+
+4. Run `bun test` again to confirm that no characters are missing.
+
+`barlow-600.woff2` already contains every ASCII character and rarely needs an update.
 
 ### Fixing Questions, Answers or Explanations
 
@@ -103,7 +130,7 @@ bun run build:banks
 
 - Only submit content you have the right to publish. Cite the source and year of questions taken from official announcements.
 - Photographed or copied material from paid textbooks or question banks without permission will not be accepted.
-- If you have no reliable source for an explanation, leave it empty instead of writing a guess.
+- If you have no reliable source for an explanation, leave it empty instead of writing a guess. Use `bun run explain` to add new explanations with their sources; see [Writing Explanations in the README](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README_en.md#writing-explanations).
 
 ---
 
@@ -137,12 +164,12 @@ Mark breaking changes with `!` after the type, for example `feat!: change the ba
 ## Pull Request Process
 
 1. Fork the repository and create a branch from the default branch, for example `feature/practice-timer`, `fix/csv-export` or `docs/contributing`.
-2. Run `bun test` and `bun run check:banks` after your changes.
+2. Run `bun test` and `bun run check:banks` after your changes. If you changed the interface or the answering flow, also run the [browser tests](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README_en.md#browser-tests).
 3. Open a pull request and fill in the template: what changed, related issues and how you tested it.
 4. For interface changes, attach screenshots in light theme, dark theme and at a 375px mobile width, and confirm keyboard operation still works.
 5. The maintainer may ask for changes after review. Push them to the same branch; there is no need to open a new pull request.
 
-Keep each pull request focused on one change. Small pull requests are easier to review and merge sooner. Once merged into `version_4`, GitHub Actions runs `bun test` and `bun run check:banks` again and, if both pass, deploys the live site automatically; see [Deployment in the README](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README_en.md#deployment).
+Keep each pull request focused on one change. Small pull requests are easier to review and merge sooner. Once merged into `version_5`, GitHub Actions runs `bun test` and `bun run check:banks` again and, if both pass, deploys the live site automatically; see [Deployment in the README](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README_en.md#deployment).
 
 ---
 

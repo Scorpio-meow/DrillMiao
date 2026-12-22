@@ -8,7 +8,7 @@ function cloneCatalog() {
 }
 test('實際的 json/banks.json 通過驗證', () => {
     const catalog = validateCatalog(catalogJson);
-    expect(catalog.banks).toHaveLength(12);
+    expect(catalog.banks).toHaveLength(23);
     expect(catalog.byFile.get(catalog.defaultBank).group).toBe('erp');
 });
 describe('isSafeBankFile', () => {
@@ -53,6 +53,11 @@ describe('validateCatalog 拒絕不一致的目錄', () => {
         const catalog = cloneCatalog();
         catalog.banks[0].typeCounts.single -= 1;
         expect(() => validateCatalog(catalog)).toThrow('題型統計與題數不符');
+    });
+    test('缺少複選題統計', () => {
+        const catalog = cloneCatalog();
+        delete catalog.banks[0].typeCounts.multiple;
+        expect(() => validateCatalog(catalog)).toThrow('build:banks');
     });
     test('分組不存在', () => {
         const catalog = cloneCatalog();

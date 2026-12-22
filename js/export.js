@@ -1,4 +1,4 @@
-import { optionLetter } from './bank.js';
+import { TYPE_LABELS, optionLetter } from './bank.js';
 import { questionStatus } from './session.js';
 const RESULT_TEXT = Object.freeze({ correct: '是', wrong: '否', unanswered: '否', pending: '待自評' });
 export const EXPORT_COLUMNS = Object.freeze(['編號', 'ID', '類型', '題目', '選項', '作答', '解答', '是否正確', '解釋', '題庫標籤', '匯出時間']);
@@ -6,8 +6,8 @@ export function buildExportRows(session, exportedAt) {
     return session.questions.map((question, index) => ({
         '編號': index + 1,
         'ID': question.id ?? '',
-        '類型': question.type === 'saq' ? '簡答題' : '單選題',
-        '題目': question.question,
+        '類型': `${TYPE_LABELS[question.type]}題`,
+        '題目': question.image ? `${question.question}\n[圖：${question.image.alt}]` : question.question,
         '選項': question.options.map((option, optionIndex) => `${optionLetter(optionIndex)}. ${option}`).join('\n'),
         '作答': session.answers[question.key] ?? '',
         '解答': question.answer,

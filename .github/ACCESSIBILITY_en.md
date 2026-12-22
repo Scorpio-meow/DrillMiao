@@ -19,14 +19,14 @@ We want everyone to be able to practice and take mock exams with DrillMiao, incl
 
 | Area | Implementation |
 |------|----------------|
-| Keyboard | Every button, option, dialog and the question map can be operated with the keyboard. On the exam page, <kbd>←</kbd> <kbd>→</kbd> move between questions and <kbd>?</kbd> opens the shortcut help |
-| Single-key shortcuts | Number keys, <kbd>F</kbd> and <kbd>?</kbd> can be turned off in the advanced settings (WCAG 2.1.4). They never fire while typing in a text field or composing with an input method |
+| Keyboard | Every button, option, dialog and the answer card can be operated with the keyboard. On the exam page, <kbd>←</kbd> <kbd>→</kbd> move between questions and <kbd>?</kbd> opens the shortcut help |
+| Single-key shortcuts | Number keys, <kbd>F</kbd> and <kbd>?</kbd> can be turned off under 「其他」 (Other) on the home page admission ticket (WCAG 2.1.4). They never fire while typing in a text field or composing with an input method |
 | Skip link | A 「跳到主要內容」 (skip to main content) link is provided at the top of the page |
-| Semantics | Options are native radio buttons inside a `fieldset` named by the question stem. The attempt history table has a caption |
+| Semantics | Options are native radio buttons (single choice) or native checkboxes (multiple choice) inside a `fieldset` named by the question stem. The attempt history table has a caption |
 | Focus management | Focus moves to the page heading after each view change. Dialogs use the native `<dialog>` element and return focus to the triggering button when closed |
 | Answer confirmation | In practice mode, arrow keys, number keys and mouse clicks only select an answer; the result appears after pressing 「核對答案」 ("Check answer") or <kbd>Enter</kbd>. In mock exam mode, answers can be changed until submission, and submitting always opens a confirmation dialog (WCAG 3.3.4) |
 | Announcements | Question changes, practice-mode results, flagging and toast messages are announced through `aria-live` regions |
-| Question map | Each number is named "Question N, answered / unanswered / correct / wrong, flagged", and the current question is marked with `aria-current`. Correct and wrong answers also show check and cross icons, so color is not the only cue |
+| Answer card | Each number has a name such as "Question N, answered B, correct / wrong, flagged", and the current question is marked with `aria-current`. Correct and wrong answers also show check and cross icons, so color is not the only cue |
 | Chart alternative | The score trend chart can be explored with a mouse or the arrow keys, and the same data is also shown in a table |
 | Touch targets | Touch targets are at least 44px on mobile, with a fixed bottom action bar on phones |
 | Reduced motion | Animations only play under `prefers-reduced-motion: no-preference` |
@@ -47,7 +47,7 @@ The site relies on widely available web features such as `:has()`, `<dialog>` an
 |------|-------------|
 | Desktop browsers | Latest Chrome, Edge, Firefox and Safari |
 | Mobile browsers | Latest iOS / iPadOS Safari and Android Chrome |
-| High contrast | Windows forced colors mode: switches and segmented options have dedicated styles, and other components use the browser's forced colors |
+| High contrast | Windows forced colors mode: book spines, answer bubbles, the answer card, switches and tabs have dedicated styles, and other components use the browser's forced colors |
 
 ---
 

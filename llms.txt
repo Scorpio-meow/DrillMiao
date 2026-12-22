@@ -1,13 +1,13 @@
 # 刷題喵 (DrillMiao)
 
-> 純前端、零執行期依賴的線上練習與模擬考平台（繁體中文介面），內建 12 套 ERP、iPAS AI、專案管理、理財規劃與 ESG 永續金融題庫，支援模擬考與練習模式、錯題重練、簡答題自評、進度自動保存、歷史趨勢與 JSON／CSV 匯出。A client-side practice and mock exam platform with zero runtime dependencies (Traditional Chinese UI) that ships 12 question banks and supports exam and practice modes, wrong-answer retry, short-answer self-grading, auto-saved progress, score trends and JSON / CSV export.
+> 純前端、零執行期依賴的線上練習與模擬考平台（繁體中文介面），內建 23 套 ERP、iPAS AI、專案管理、理財規劃、ESG 永續金融與技術士技能檢定題庫，支援模擬考與練習模式、錯題重練、簡答題自評、進度自動保存、歷史趨勢與 JSON／CSV 匯出。A client-side practice and mock exam platform with zero runtime dependencies (Traditional Chinese UI) that ships 23 question banks and supports exam and practice modes, wrong-answer retry, short-answer self-grading, auto-saved progress, score trends and JSON / CSV export.
 
 - 線上版 Live site：https://scorpio-meow.github.io/DrillMiao/ ，可用 `?bank=<檔名>` 預選題庫 / preselect a bank with `?bank=<file name>`.
 - 架構 Architecture：靜態檔案 + ES modules + hash 路由（`#/`、`#/exam`、`#/result`、`#/history`），資料只存在瀏覽器 localStorage，最後更新後保留 7 天 / Static files, ES modules and hash routes; data stays in browser localStorage for 7 days after its last update.
 - 題庫白名單 Bank whitelist：只載入列在 `json/banks.json`、檔名符合 `^[A-Za-z0-9][A-Za-z0-9 _.-]*\.json$` 且位於 `json/` 資料夾內的檔案 / Only files listed in `json/banks.json`, matching that pattern and inside `json/` are loaded.
-- 題目格式 Question format：單選 single choice `{ "id", "question", "options": ["A. …", "B. …"], "answer": "A", "explanation" }`；簡答 short answer `{ "id", "type": "SAQ", "question", "answer", "explanation" }`。
+- 題目格式 Question format：單選 single choice `{ "id", "question", "options": ["A. …", "B. …"], "answer": "A", "explanation" }`；複選 multiple choice `{ "id", "type": "multiple", "question", "options", "answer": "ACD", "explanation" }`（全對才給分 all correct options required）；簡答 short answer `{ "id", "type": "SAQ", "question", "answer", "explanation" }`。附圖 images：`"image": { "file", "alt" }` 或 or `"optionImages": ["….webp", …]`，圖檔放在 files go in `json/images/`。
 - 新增題庫 Adding a bank：放入 `json/`、在 `json/banks.json` 加一筆 `file`／`group`／`title`／`shortTitle`，再執行 `bun run build:banks` / put the file in `json/`, add an entry to `json/banks.json`, then run `bun run build:banks`.
-- 開發 Development：`bun test` 執行單元測試，`bun run check:banks` 檢查題庫統計是否過期 / `bun test` runs the unit tests and `bun run check:banks` reports stale bank statistics.
+- 開發 Development：`bun test` 執行單元測試，`bun run check:banks` 檢查題庫統計是否過期與題庫內容 / `bun test` runs the unit tests and `bun run check:banks` reports stale bank statistics and bank content problems.
 - 定位 Scope：題目與答案公開於瀏覽器端，僅供自學練習，不適用於需要防弊的正式考試 / Questions and answers are public in the browser, so this is a self-study tool and not suitable for proctored exams.
 
 ## 文件 Docs
@@ -16,6 +16,8 @@
 - [README (English)](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/README_en.md): Features, settings, shortcuts, bank schema, file structure, troubleshooting and FAQ
 - [ADR-002 前端重構](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/docs/adr/ADR-002-frontend-architecture.md): 模組劃分、題庫目錄、hash 路由、作答 session v2、原生對話框與無障礙互動模型的決策與取捨
 - [ADR-002 Front-end rewrite](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/docs/adr/ADR-002-frontend-architecture_en.md): Decisions and trade-offs for modules, the bank catalog, hash routing, session v2, native dialogs and the accessible interaction model
+- [ADR-003 紙本考試介面](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/docs/adr/ADR-003-exam-paper-interface.md): 書架、准考證、答案卡與紅筆批改的介面決策、自行託管字型子集，以及改版前後的數據 / Interface decisions, self-hosted font subsets and before-and-after figures
+- [ADR-003 Exam-paper interface](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/docs/adr/ADR-003-exam-paper-interface_en.md): English version of ADR-003
 - [ADR-001 用戶端資料安全](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/docs/adr/ADR-001-local-security-validation.md): 結構驗證、設定清理、CSP 與 CSV 防護；第 1 點的白名單已由 ADR-002 取代 / Schema validation, config sanitizing, CSP and CSV protection; its whitelist item is superseded by ADR-002
 - [CONTRIBUTING（繁體中文）](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/.github/CONTRIBUTING.md): 貢獻流程、程式慣例、題庫新增與修正規範、Commit 格式
 - [CONTRIBUTING (English)](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/.github/CONTRIBUTING_en.md): Contribution workflow, coding conventions, bank rules and commit format
@@ -35,8 +37,12 @@
 - [js/theme.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/theme.js): 深淺色切換與網址列顏色同步 / Light and dark toggle with theme-color sync
 - [js/color-scheme.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/color-scheme.js): 頁面載入前套用外觀偏好，防止閃爍 / Applies the saved scheme before render to prevent a flash
 - [js/dom.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/dom.js): 以 textContent 安全建立 DOM、時間與日期格式化 / Safe DOM building with textContent, time and date formatting
-- [js/views/home.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/views/home.js): 首頁：題庫卡片、開始設定、繼續進度 / Home: bank cards, start panel, resume card
-- [js/views/exam.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/views/exam.js): 考試頁：作答、題號地圖、交卷、計時與快捷鍵 / Exam: answering, question map, submission, timer and shortcuts
+- [js/answer-card.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/answer-card.js): 答案卡：每題的畫記狀態、篩選與每 50 題分段 / Answer card: marks per question, filters and ranges of 50
+- [js/choice.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/choice.js): 單選與複選的選取、選項判定與文字 / Single and multiple choice selection, option verdicts and texts
+- [js/question-media.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/question-media.js): 題目附圖與圖片選項 / Question figures and image options
+- [js/spines.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/spines.js): 書脊配色 / Book spine colors
+- [js/views/home.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/views/home.js): 首頁：書架、准考證（題數、模式與設定）、繼續進度 / Home: bank shelf, admission ticket (count, mode and settings), resume card
+- [js/views/exam.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/views/exam.js): 考試頁：單選、複選與簡答作答、答案卡、核對、交卷、計時與快捷鍵 / Exam: single, multiple and short-answer questions, answer card, checking, submission, timer and shortcuts
 - [js/views/result.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/views/result.js): 結果頁：成績摘要、回顧分頁、簡答題自評、匯出 / Result: score summary, review tabs, self-grading, export
 - [js/views/history.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/js/views/history.js): 歷史紀錄頁：分數趨勢圖與紀錄表 / History: score trend chart and records
 - [style.css](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/style.css): `@layer` 分層樣式表與淺色／深色 token / Layered stylesheet with light and dark tokens
@@ -44,7 +50,7 @@
 ## 題庫 Question banks
 
 - [json/banks.json](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/banks.json): 題庫目錄：預設題庫、分組、標題、短名與自動產生的題數統計 / Bank catalog: default bank, groups, titles, short names and generated statistics
-- [ERP 規劃師 參考題型](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/ERP%20Planner_Reference%20Question%20Types_202509_V06.json): 443 題單選，含解析 / 443 single-choice questions with explanations
+- [ERP 規劃師 參考題型](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/ERP%20Planner_Reference%20Question%20Types_202509_V06.json): 441 題單選，含解析 / 441 single-choice questions with explanations
 - [ERP 基礎檢定 學科參考題型](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/PFERP_Reference119_20240201.json): 119 題單選，無解析 / 119 single-choice questions without explanations
 - [iPAS AI L11 A 卷 基礎與治理](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/IPAS-AI-L11-A.json): 45 題單選，含解析 / 45 single-choice questions with explanations
 - [iPAS AI L11 B 卷 基礎與治理](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/IPAS-AI-L11-B.json): 45 題單選，含解析 / 45 single-choice questions with explanations
@@ -56,6 +62,17 @@
 - [專案管理](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/Project_Management.json): 50 題單選，含解析 / 50 single-choice questions with explanations
 - [理財規劃](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/Basic_Financial_Planning.json): 151 題（單選 138、簡答 13），無解析 / 151 questions (138 single choice, 13 short answer) without explanations
 - [ESG 永續投資與綠色金融創新 2026](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/ESG_Green_Finance_2026.json): 110 題單選（其中 7 題三選一），107 題附本專案撰寫的解析（其中 2 題標註答案有爭議） / 110 single-choice questions (7 with three options), 107 with explanations written by this project (2 mark their answers as disputed)
+- [技能檢定 90006 職業安全衛生（共同科目）](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_90006_Occupational_Safety.json): 100 題單選，99 題附解析，116/01/01 起報檢者適用 / 100 single-choice questions, 99 with explanations, for applicants from 2027-01-01
+- [技能檢定 90007 工作倫理與職業道德（共同科目）](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_90007_Work_Ethics.json): 100 題單選，無解析，116/01/01 起報檢者適用 / 100 single-choice questions without explanations, for applicants from 2027-01-01
+- [技能檢定 90008 環境保護（共同科目）](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_90008_Environmental_Protection.json): 100 題單選，無解析，116/01/01 起報檢者適用 / 100 single-choice questions without explanations, for applicants from 2027-01-01
+- [技能檢定 90009 節能減碳（共同科目）](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_90009_Energy_Saving.json): 100 題單選，無解析，116/01/01 起報檢者適用 / 100 single-choice questions without explanations, for applicants from 2027-01-01
+- [技能檢定 90011 資訊相關職類（共同科目）](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_90011_Information_Common.json): 120 題單選，無解析，116/01/01 起報檢者適用 / 120 single-choice questions without explanations, for applicants from 2027-01-01
+- [技能檢定 14900 會計事務丙級](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_14900_Accounting_C.json): 762 題單選，無解析，114/07/01 起報檢者適用 / 762 single-choice questions without explanations, for applicants from 2025-07-01
+- [技能檢定 14900 會計事務乙級](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_14900_Accounting_B.json): 872 題（單選 615、複選 257），無解析，114/07/01 起報檢者適用 / 872 questions (615 single choice, 257 multiple choice) without explanations, for applicants from 2025-07-01
+- [技能檢定 20000 國貿業務丙級](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_20000_International_Trade_C.json): 770 題單選，無解析，114/01/01 起報檢者適用 / 770 single-choice questions without explanations, for applicants from 2025-01-01
+- [技能檢定 20000 國貿業務乙級](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_20000_International_Trade_B.json): 791 題（單選 538、複選 253），無解析，114/01/01 起報檢者適用 / 791 questions (538 single choice, 253 multiple choice) without explanations, for applicants from 2025-01-01
+- [技能檢定 11800 電腦軟體應用丙級](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_11800_Computer_Software_C.json): 748 題單選，無解析，115/01/01 起報檢者適用 / 748 single-choice questions without explanations, for applicants from 2026-01-01
+- [技能檢定 11800 電腦軟體應用乙級](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/json/WDA_11800_Computer_Software_B.json): 776 題（單選 626、複選 150），無解析，115/01/01 起報檢者適用 / 776 questions (626 single choice, 150 multiple choice) without explanations, for applicants from 2026-01-01
 
 ## Optional
 
@@ -65,5 +82,9 @@
 - [ACCESSIBILITY](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/.github/ACCESSIBILITY.md): 無障礙支援、支援環境、已知限制與回報方式 / Accessibility support, environments, known limitations and how to report barriers
 - [ADR-001 Client-side data security](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/docs/adr/ADR-001-local-security-validation_en.md): English version of ADR-001
 - [scripts/build-banks.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/scripts/build-banks.js): 產生與檢查題庫目錄統計 / Generates and checks catalog statistics
+- [scripts/bank-lint.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/scripts/bank-lint.js): 題庫內容檢查規則，分為擋部署的錯誤與只提醒的警告 / Bank content rules, split into errors that block deployment and advisory warnings
+- [scripts/check-official.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/scripts/check-official.js): 技能檢定題庫與官方現行版本逐題比對 / Compares the Skills Certification banks with the current official release
+- [e2e/app.e2e.js](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/e2e/app.e2e.js): 瀏覽器自動化測試與無障礙掃描 / Browser tests and accessibility scans
+- [skills/write-explanations/SKILL.md](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/skills/write-explanations/SKILL.md): 撰寫解析的流程，每題都要附來源，查不到就留空 / Workflow for writing explanations: every one needs a source, otherwise it stays empty
 - [package.json](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/package.json): 開發腳本，沒有任何依賴 / Development scripts with no dependencies
 - [.github/workflows/deploy-pages.yml](https://raw.githubusercontent.com/Scorpio-meow/DrillMiao/HEAD/.github/workflows/deploy-pages.yml): 測試後部署到 GitHub Pages 並產生 sitemap.xml / Runs the tests, then deploys to GitHub Pages and generates sitemap.xml

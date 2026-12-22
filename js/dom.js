@@ -64,13 +64,16 @@ export function formatDuration(ms) {
     if (minutes > 0) return `${minutes} 分 ${seconds} 秒`;
     return `${seconds} 秒`;
 }
-const dateTimeFormat = new Intl.DateTimeFormat('zh-TW', { dateStyle: 'medium', timeStyle: 'short' });
+const dateTimeFormat = new Intl.DateTimeFormat('zh-TW', { year: 'numeric', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
 const shortDateFormat = new Intl.DateTimeFormat('zh-TW', { month: 'numeric', day: 'numeric' });
 export function formatDateTime(iso) {
     return dateTimeFormat.format(new Date(iso));
 }
 export function formatShortDate(iso) {
     return shortDateFormat.format(new Date(iso));
+}
+export function prefersReducedMotion() {
+    return matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 export function isTextEntry(element) {
     if (!(element instanceof Element)) return false;

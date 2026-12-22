@@ -20,6 +20,17 @@ const session = createSession({
 setAnswer(session, session.questions[0], 'A');
 setAnswer(session, session.questions[1], 'C');
 setAnswer(session, session.questions[2], '不同的答案');
+test('匯出題目圖的替代文字', () => {
+    const { questions: withImage } = normalizeQuestions([rawQuestion(1, { image: { file: 'a.webp', alt: '水滴標章' } })]);
+    const [row] = buildExportRows({ ...session, questions: withImage }, '2026-12-22');
+    expect(row['題目']).toBe('題目 1\n[圖：水滴標章]');
+});
+test('匯出複選題的題型與全部答案', () => {
+    const { questions: multiple } = normalizeQuestions([rawQuestion(1, { type: 'multiple', answer: 'ACD' })]);
+    const [row] = buildExportRows({ ...session, questions: multiple, answers: { [multiple[0].key]: 'AC' } }, '2026-12-22');
+    expect(row['類型']).toBe('複選題');
+    expect(Object.values(row)).toEqual(expect.arrayContaining(['AC', 'ACD', '否']));
+});
 describe('CSV 防護', () => {
     test.each([
         '=SUM(A1)', '+1', '-1', '@cmd', ' =1', '\t=1',

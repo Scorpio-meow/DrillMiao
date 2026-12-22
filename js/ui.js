@@ -41,12 +41,33 @@ export function confirmDialog({ title, body, confirmLabel, cancelLabel, tone }) 
         showModal(dialog);
     });
 }
-export function toast(message) {
+function showToast(message, iconName, className) {
     const region = $('[data-toasts]');
-    const item = h('div', { class: 'toast' }, icon('check'), h('span', { text: message }));
+    $$('.toast', region).filter(old => old.textContent === message).forEach(old => old.remove());
+    const item = h('div', { class: className }, icon(iconName), h('span', { text: message }));
     region.append(item);
     $$('.toast', region).slice(0, -MAX_TOASTS).forEach(old => old.remove());
     setTimeout(() => item.remove(), TOAST_MS);
+}
+export function toast(message) {
+    showToast(message, 'check', 'toast');
+}
+export function warn(message) {
+    showToast(message, 'alert', 'toast toast--warn');
+}
+export function dismissToasts() {
+    $$('.toast:not(.toast--warn)').forEach(item => item.remove());
+}
+export function trackHeight(element, property) {
+    const target = document.documentElement;
+    const observer = new ResizeObserver(() => target.style.setProperty(property, `${element.offsetHeight}px`));
+    return {
+        start: () => observer.observe(element),
+        stop() {
+            observer.disconnect();
+            target.style.removeProperty(property);
+        }
+    };
 }
 export function setupMenu(root, { onSelect }) {
     const toggle = $('[aria-controls]', root);

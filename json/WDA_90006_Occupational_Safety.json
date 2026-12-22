@@ -1,0 +1,1575 @@
+[
+  {
+    "id": 1,
+    "question": "依勞動基準法施行細則規定，對於核計勞工所得有無低於最低工資，下列何者錯誤？",
+    "options": [
+      "A. 僅計入在正常工作時間內所得之報酬",
+      "B. 應計入加班費",
+      "C. 不計入休假日出勤加給之工資",
+      "D. 不計入競賽獎金"
+    ],
+    "answer": "B",
+    "explanation": "加班費就是延長工作時間的工資，不能算進去。勞動基準法施行細則第 11 條只看正常工作時間內的報酬，不含加班費與休假日出勤加給；現行最低工資也照這個範圍計算。競賽獎金依同細則第 10 條，不屬於經常性給與。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030002&flno=11",
+      "https://www.mol.gov.tw/1607/28690/2282/2284/2290/7121/",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030028&flno=18",
+      "https://www.mol.gov.tw/1607/1632/1640/63139/",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030002&flno=10"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "依勞動基準法規定，下列何者之工資日數得列入計算平均工資？",
+    "options": [
+      "A. 請事假期間",
+      "B. 職災醫療期間",
+      "C. 事由發生之當日前 6 個月",
+      "D. 放無薪假期間"
+    ],
+    "answer": "C",
+    "explanation": "平均工資是事由發生之當日前 6 個月的工資總額，除以該期間總日數（勞動基準法第 2 條）。職災醫療期間依施行細則第 2 條不計入，無薪假期間依勞動部說明也不計入。事假期間依臺北市勞動局說明仍應計入，但官方答案沒有採用這一項。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=2",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030002&flno=2",
+      "https://www.mol.gov.tw/1607/1632/1640/43465/",
+      "https://bola.gov.taipei/News_Content.aspx?n=FDEDF5DCB0A26A46&sms=87415A8B9CE81B16&s=4E87D99F601FEDA9"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "有關勞動基準法「例假」之敘述，下列何者錯誤？",
+    "options": [
+      "A. 每 7 日應有例假 1 日",
+      "B. 工資照給",
+      "C. 天災出勤時，工資加倍及補休",
+      "D. 須給假，不必給工資"
+    ],
+    "answer": "D",
+    "explanation": "例假的工資應由雇主照給（勞動基準法第 39 條），所以「不必給工資」是錯的。同法第 36 條規定每 7 日應有 1 日例假；第 40 條規定，因天災停止假期時，工資要加倍發給，事後還要補假休息。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=39",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=36",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=40"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "依勞動基準法第 84 條之 1 核定公告之工作者，因工作性質特殊，就其工作時間之敘述，下列何者正確？",
+    "options": [
+      "A. 完全不受限制",
+      "B. 無例假與休假",
+      "C. 不另給予延時工資",
+      "D. 得由勞雇雙方另行約定"
+    ],
+    "answer": "D",
+    "explanation": "勞動基準法第 84 條之 1 規定，經核定公告的工作者，工作時間、例假與休假得由勞雇雙方另行約定，並報請核備。但不是完全不受限制：約定要用書面，且不得損及勞工健康及福祉；規定延時工資的第 24 條也不在排除之列。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=84-1",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=24"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "依勞動基準法規定，雇主應置備勞工工資清冊並應保存幾年？",
+    "options": [
+      "A. 1 年",
+      "B. 2 年",
+      "C. 5 年",
+      "D. 10 年"
+    ],
+    "answer": "C",
+    "explanation": "勞動基準法第 23 條規定，雇主應置備勞工工資清冊，記入發放工資、工資各項目計算方式明細與工資總額等事項，並保存 5 年。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=23"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "依勞動基準法規定，事業單位僱用勞工多少人以上者，應訂立工作規則？",
+    "options": [
+      "A. 30 人",
+      "B. 50 人",
+      "C. 100 人",
+      "D. 200 人"
+    ],
+    "answer": "A",
+    "explanation": "勞動基準法第 70 條規定，雇主僱用勞工人數在 30 人以上，就應依事業性質訂立工作規則，報請主管機關核備後公開揭示。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=70"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "依勞動基準法規定，雇主延長勞工之工作時間連同正常工作時間，每日不得超過多少小時？",
+    "options": [
+      "A. 10 小時",
+      "B. 11 小時",
+      "C. 12 小時",
+      "D. 15 小時"
+    ],
+    "answer": "C",
+    "explanation": "勞動基準法第 32 條規定，延長的工作時間連同正常工作時間，一日不得超過 12 小時。以每日正常工時上限 8 小時計算（第 30 條），一天最多再延長 4 小時。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=32",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=30"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "依勞動基準法規定，下列何者屬不定期契約？",
+    "options": [
+      "A. 臨時性或短期性的工作",
+      "B. 季節性的工作",
+      "C. 特定性的工作",
+      "D. 有繼續性的工作"
+    ],
+    "answer": "D",
+    "explanation": "勞動基準法第 9 條規定，有繼續性的工作應為不定期契約；臨時性、短期性、季節性及特定性工作，才可以訂定期契約。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=9"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "依職業安全衛生法規定，事業單位勞動場所發生死亡職業災害時，雇主應於多少小時內通報勞動檢查機構？",
+    "options": [
+      "A. 8 小時",
+      "B. 12 小時",
+      "C. 24 小時",
+      "D. 48 小時"
+    ],
+    "answer": "A",
+    "explanation": "職業安全衛生法第 37 條規定，勞動場所發生死亡災害，雇主應於 8 小時內通報勞動檢查機構。罹災人數在 3 人以上，或罹災 1 人以上且需住院治療，也是同樣的時限。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=37"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "依勞資會議實施辦法規定，有關事業單位之勞資會議主席，下列何者正確？",
+    "options": [
+      "A. 由企業工會推派之",
+      "B. 由產業工會推派之",
+      "C. 由勞資雙方協議推派之",
+      "D. 由勞資雙方輪流擔任之"
+    ],
+    "answer": "D",
+    "explanation": "勞資會議實施辦法第 16 條規定，主席由勞資雙方代表各推派一人輪流擔任，必要時得共同擔任。條文沒有規定由工會推派，也不是由雙方協議推派一人。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0020008&flno=16"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "職業安全衛生法所稱有母性健康危害之虞之工作，不包括下列何種工作型態？",
+    "options": [
+      "A. 長時間站立姿勢作業",
+      "B. 人力提舉、搬運及推拉重物",
+      "C. 輪班及工作負荷",
+      "D. 駕駛運輸車輛"
+    ],
+    "answer": "D",
+    "explanation": "職業安全衛生法施行細則第 39 條列出的工作型態，包括勞工作業姿勢、人力提舉、搬運、推拉重物、輪班及工作負荷，沒有駕駛運輸車輛。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060002&flno=39"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "依職業安全衛生法施行細則規定，下列何者非屬特別危害健康之作業？",
+    "options": [
+      "A. 噪音作業",
+      "B. 游離輻射作業",
+      "C. 會計作業",
+      "D. 粉塵作業"
+    ],
+    "answer": "C",
+    "explanation": "會計作業不在特別危害健康作業的清單上。這份清單原在職業安全衛生法施行細則第 28 條，該條已刪除，現由勞工健康保護規則第 2 條附表一規定，列的是有物理性或化學性危害的作業，噪音、游離輻射、粉塵作業都在內。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060022&flno=2",
+      "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0060002&lnndate=20200227&lser=001",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060002&flno=28",
+      "https://gazette2.nat.gov.tw/EG_FileManager/eguploadpub/eg027243/ch08/type1/gov82/num29/images/AA.pdf"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "依營造安全衛生設施標準規定，從事於易踏穿材料構築之屋頂修繕作業時，應有何種作業主管在場執行主管業務？",
+    "options": [
+      "A. 施工架組配",
+      "B. 擋土支撐組配",
+      "C. 屋頂",
+      "D. 模板支撐"
+    ],
+    "answer": "C",
+    "explanation": "依營造安全衛生設施標準第 18 條，在易踏穿材料構築的屋頂作業時，雇主應指派屋頂作業主管於現場指揮作業，並監督勞工使用個人防護具。施工架組配作業主管則規定在第 41 條，負責的是施工架的組配與拆除。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=18",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=41"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "依勞動基準法規定，有關「工讀生」之敘述，下列何者正確？",
+    "options": [
+      "A. 工資不得低於最低工資之 80％",
+      "B. 屬短期工作者，加班只能補休",
+      "C. 每日正常工作時間得超過 8 小時",
+      "D. 國定假日出勤，工資加倍發給"
+    ],
+    "answer": "D",
+    "explanation": "依勞動基準法第 39 條，勞工同意在國定假日出勤，工資應加倍發給，工讀生與一般勞工相同。加班換補休須勞工自願選擇並經雇主同意（第 32 條之 1），不是只能補休；依最低工資法第 5 條，工資也不得低於最低工資，不能打八折。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=39",
+      "https://www.mol.gov.tw/1607/28162/28166/28180/81521/81533/",
+      "https://www.mol.gov.tw/1607/1632/1640/52992/post",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=32-1",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030028&flno=5"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "依勞動基準法規定，勞工工作時手部嚴重受傷，住院醫療期間公司應按下列何者給予職業災害補償？",
+    "options": [
+      "A. 前 6 個月平均工資",
+      "B. 前 1 年平均工資",
+      "C. 原領工資數額",
+      "D. 最低工資"
+    ],
+    "answer": "C",
+    "explanation": "依勞動基準法第 59 條，勞工因職業災害在醫療中不能工作時，雇主應按原領工資數額補償。平均工資是前 6 個月工資總額除以該期間總日數（第 2 條），用在同條的失能補償、死亡補償等項目。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=59",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=2"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "依勞動基準法規定，勞工在何種情況下，雇主得不經預告終止勞動契約？",
+    "options": [
+      "A. 確定被法院判刑 6 個月以內並諭知緩刑超過 1 年以上者",
+      "B. 對雇主實施暴行或有重大侮辱之行為者",
+      "C. 經常遲到早退者",
+      "D. 非連續曠工但 1 個月內累計 3 日者"
+    ],
+    "answer": "B",
+    "explanation": "依勞動基準法第 12 條，勞工對雇主實施暴行或有重大侮辱之行為，雇主得不經預告終止契約。曠工須無正當理由連續 3 日，或 1 個月內達 6 日；判刑須是有期徒刑以上宣告確定，且未諭知緩刑或未准易科罰金。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=12"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "依勞動基準法對於吹哨者保護規定，下列何者錯誤？",
+    "options": [
+      "A. 事業單位不得對勞工申訴人終止勞動契約",
+      "B. 勞動檢查機構受理勞工申訴必須保密",
+      "C. 為實施勞動檢查，必要時得告知事業單位有關勞工申訴人身分",
+      "D. 事業單位不得有不利勞工申訴人之處分"
+    ],
+    "answer": "C",
+    "explanation": "檢查機構不能為了檢查，就把申訴人身分告知事業單位。勞動基準法第 74 條要求嚴守秘密，不得洩漏足以識別身分的資訊；勞動基準法檢舉案件保密及處理辦法第 6 條列出的例外，也沒有「為實施勞動檢查」這一項。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=74",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030027&flno=6",
+      "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL014930&flno=74"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "職業安全衛生法所稱有母性健康危害之虞之工作，係指對於具生育能力之女性勞工從事工作，可能會導致的一些影響。下列何者除外？",
+    "options": [
+      "A. 胚胎發育",
+      "B. 妊娠期間之母體健康",
+      "C. 哺乳期間之嬰兒健康",
+      "D. 經期紊亂"
+    ],
+    "answer": "D",
+    "explanation": "經期紊亂不在條文所列的影響內。職業安全衛生法施行細則第 39 條列的是可能影響胚胎發育、妊娠或哺乳期間之母體及幼兒健康的工作；女性勞工母性健康保護實施辦法第 3 條列的也是這些（幼兒寫作嬰兒）。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060002&flno=39",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060065&flno=3"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "下列何者非屬職業安全衛生法規定之勞工法定義務？",
+    "options": [
+      "A. 定期接受健康檢查",
+      "B. 參加安全衛生教育訓練",
+      "C. 實施自動檢查",
+      "D. 遵守安全衛生工作守則"
+    ],
+    "answer": "C",
+    "explanation": "自動檢查是雇主的義務：職業安全衛生法第 23 條規定，由雇主實施安全衛生管理及自動檢查。勞工的義務是接受健康檢查（第 20 條）、接受安全衛生教育訓練（第 32 條），以及遵行安全衛生工作守則（第 34 條）。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=23",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=32",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=34"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "依職業安全衛生法施行細則規定，下列何者非屬應對在職勞工施行之健康檢查？",
+    "options": [
+      "A. 一般健康檢查",
+      "B. 體格檢查",
+      "C. 特殊健康檢查",
+      "D. 特定對象及特定項目之檢查"
+    ],
+    "answer": "B",
+    "explanation": "體格檢查是僱用勞工時做的，用來識別工作適性。依職業安全衛生法施行細則第 27 條，對在職勞工應施行的是一般健康檢查、特殊健康檢查，以及特定對象及特定項目之健康檢查。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060002&flno=27"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "下列何者非為防範有害物食入之方法？",
+    "options": [
+      "A. 有害物與食物隔離",
+      "B. 不在工作場所進食或飲水",
+      "C. 常洗手、漱口",
+      "D. 穿工作服"
+    ],
+    "answer": "D",
+    "explanation": "工作服是皮膚防護具，用來阻隔化學品接觸皮膚。食入則是有害物隨飲食進到體內，例如鉛塵沾在手、臉或食物上再吃進去。防範的做法如鉛作業場所禁止飲食，並備置洗手、漱口設備。",
+    "sources": [
+      "https://csep.ntut.edu.tw/var/file/31/1031/img/1409/788375841.pdf",
+      "https://www.mol.gov.tw/1607/1632/1640/14205/",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060018&flno=44",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060018&flno=37"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "原事業單位如有違反職業安全衛生法或有關安全衛生規定，致承攬人所僱勞工發生職業災害時，有關承攬管理責任，下列何者正確？",
+    "options": [
+      "A. 應與承攬人負連帶賠償責任",
+      "B. 不需負連帶補償責任",
+      "C. 承攬人應自負職業災害之賠償責任",
+      "D. 勞工投保單位即為職業災害之賠償單位"
+    ],
+    "answer": "A",
+    "explanation": "依職業安全衛生法第 25 條，原事業單位違反該法或有關安全衛生規定，致承攬人所僱勞工發生職業災害時，要與承攬人負連帶賠償責任。職業災害補償同樣要負連帶責任，不能只由承攬人自己承擔。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=25"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "依勞動基準法規定，主管機關或檢查機構於接獲勞工申訴事業單位違反本法及其他勞工法令規定後，應為必要之調查，並於幾日內將處理情形，以書面通知勞工？",
+    "options": [
+      "A. 14 日",
+      "B. 20 日",
+      "C. 30 日",
+      "D. 60 日"
+    ],
+    "answer": "D",
+    "explanation": "勞動基準法第 74 條第 4 項規定，主管機關或檢查機構接獲勞工申訴後，應為必要之調查，並於 60 日內將處理情形以書面通知勞工，不是 14 日、20 日或 30 日。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=74"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "我國中央勞動業務主管機關為下列何者？",
+    "options": [
+      "A. 內政部",
+      "B. 勞工保險局",
+      "C. 勞動部",
+      "D. 經濟部"
+    ],
+    "answer": "C",
+    "explanation": "勞動部組織法第 1 條規定，行政院為辦理全國勞動業務設勞動部；勞動基準法第 4 條也明定中央主管機關是勞動部。勞工保險局只是勞動部的次級機關，執行勞工保險、就業保險等事項。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0000030&flno=1",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=4",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0000030&flno=5"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "依職業安全衛生法規定，對於勞動部公告列入應實施型式驗證之機械、設備或器具，下列何種情形不得免驗證？",
+    "options": [
+      "A. 依其他法律規定實施驗證者",
+      "B. 供國防軍事用途使用者",
+      "C. 輸入僅供科技研發之專用機型",
+      "D. 輸入僅供收藏使用之限量品"
+    ],
+    "answer": "D",
+    "explanation": "職業安全衛生法第 8 條第 2 項列出可免型式驗證的情形，包括依其他法律實施驗證、供國防軍事用途，以及限量輸入僅供科技研發、測試的專用機型。僅供收藏使用的限量品不在列舉之內，沒有經中央主管機關核准就不得免驗證。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=8"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "依職業安全衛生設施規則規定，對於墜落危險之預防設施，下列敘述何者較為妥適？",
+    "options": [
+      "A. 在外牆施工架等高處作業應盡量使用繫腰式安全帶",
+      "B. 安全帶應確實配掛在低於足下之堅固點",
+      "C. 高度 2 公尺以上之邊緣開口部分處應圍起警示帶",
+      "D. 高度 2 公尺以上之開口處應設護欄或安全網"
+    ],
+    "answer": "D",
+    "explanation": "職業安全衛生設施規則第 224 條規定，高度 2 公尺以上的工作場所邊緣及開口，有墜落之虞者，應設護欄、護蓋等防護設備；第 225 條規定設置工作台有困難時，應張掛安全網或使用安全帶。條文列的是護欄、護蓋、安全網，沒有以警示帶圍起這種做法。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=224",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=225"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "對於感電電流流過人體可能呈現的症狀，下列何者錯誤？",
+    "options": [
+      "A. 痛覺",
+      "B. 強烈痙攣",
+      "C. 血壓降低、呼吸急促、精神亢奮",
+      "D. 造成組織灼傷"
+    ],
+    "answer": "C",
+    "explanation": "美國 OSHA 的電流與人體反應對照表，列出輕微刺痛、疼痛並逐漸失去肌肉控制、劇痛與呼吸停止及嚴重肌肉收縮、心室纖維顫動、心跳停止與嚴重燒傷。表中的呼吸反應是呼吸停止，不是呼吸急促，也沒有血壓降低或精神亢奮。",
+    "sources": [
+      "https://www.uah.edu/images/administrative/facilities/oehs/how_electrical_current_affects_the_human_body.pdf"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "下列何者非屬於容易發生墜落災害的作業場所或設施？",
+    "options": [
+      "A. 施工架",
+      "B. 廚房",
+      "C. 屋頂",
+      "D. 梯子"
+    ],
+    "answer": "B",
+    "explanation": "職業安全衛生設施規則第 281 條談高處作業防墜時，點名垂直固定梯、屋頂、施工架組拆等場所，沒有廚房；廚房規定在第 322 條等衛生設施的條文。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=281",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=322"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "依職業安全衛生設施規則規定，下列何者非屬危險物儲存場所應採取之火災爆炸預防措施？",
+    "options": [
+      "A. 使用工業用電風扇",
+      "B. 裝設可燃性氣體偵測裝置",
+      "C. 使用防爆電氣設備",
+      "D. 標示「嚴禁煙火」"
+    ],
+    "answer": "A",
+    "explanation": "職業安全衛生設施規則規定，易引起火災爆炸的場所不得設置有火花、電弧之虞的機械器具，並要標示嚴禁煙火（第 171 條）；電動機等電氣設備須有防爆性能構造，並應測定易燃氣體濃度（第 177 條）。條文沒有要求使用工業用電風扇。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=171",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=177"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "雇主於臨時用電設備加裝漏電斷路器，可減少下列何種災害發生？",
+    "options": [
+      "A. 墜落",
+      "B. 物體倒塌、崩塌",
+      "C. 感電",
+      "D. 被撞"
+    ],
+    "answer": "C",
+    "explanation": "職業安全衛生設施規則第 243 條規定，為避免漏電而發生感電危害，建築或工程作業使用的臨時用電設備，應在電路上設置防止感電用漏電斷路器。所以加裝後可減少的是感電災害。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=243"
+    ]
+  },
+  {
+    "id": 31,
+    "question": "雇主要求確實管制人員不得進入吊舉物下方，可避免下列何種災害發生？",
+    "options": [
+      "A. 感電",
+      "B. 墜落",
+      "C. 物體飛落",
+      "D. 缺氧"
+    ],
+    "answer": "C",
+    "explanation": "職業安全衛生設施規則第 92 條要求起重機具運轉時，防止人員進入吊掛物下方並防止吊掛物掉落。職安署的災害類型分類說明表把落下物碰撞人體歸為物體飛落，所以管制人員不進入吊舉物下方，防的是物體飛落。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=92",
+      "https://isafe.osha.gov.tw/File/GetFile?fileName=%E8%81%B7%E7%81%BD%E5%A1%AB%E8%A1%A8%E8%AA%AA%E6%98%8E.pdf&orgFileName=%E8%81%B7%E7%81%BD%E5%A1%AB%E8%A1%A8%E8%AA%AA%E6%98%8E.pdf"
+    ]
+  },
+  {
+    "id": 32,
+    "question": "職業上危害因子所引起的勞工疾病，稱為何種疾病？",
+    "options": [
+      "A. 職業疾病",
+      "B. 法定傳染病",
+      "C. 流行性疾病",
+      "D. 遺傳性疾病"
+    ],
+    "answer": "A",
+    "explanation": "國際勞工組織（ILO）把職業疾病定義為暴露於工作活動產生的危害因子而罹患的疾病；我國職業安全衛生法第 2 條也把作業活動及其他職業上原因引起的疾病列為職業災害。",
+    "sources": [
+      "https://www.ilo.org/public/english/standards/relm/ilc/ilc90/rep-v-1.htm",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=2"
+    ]
+  },
+  {
+    "id": 33,
+    "question": "依職業安全衛生法規定，事業招人承攬時，其承攬人就承攬部分負雇主之責任，原事業單位就職業災害補償部分之責任為何？",
+    "options": [
+      "A. 視職業災害原因判定是否補償",
+      "B. 依工程性質決定責任",
+      "C. 依承攬契約決定責任",
+      "D. 仍應與承攬人負連帶責任"
+    ],
+    "answer": "D",
+    "explanation": "職業安全衛生法第 25 條第 1 項規定，承攬人就承攬部分負雇主之責任，但原事業單位就職業災害補償仍應與承攬人負連帶責任。再承攬者亦同。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=25"
+    ]
+  },
+  {
+    "id": 34,
+    "question": "預防職業病最根本的措施為何？",
+    "options": [
+      "A. 實施特殊健康檢查",
+      "B. 實施作業環境改善",
+      "C. 實施定期健康檢查",
+      "D. 實施僱用前體格檢查"
+    ],
+    "answer": "B",
+    "explanation": "預防職業病最有效的方法，是從源頭消除或控制危害因素；職安署的風險評估技術指引也把消除、取代、工程控制排在管理控制（含健康檢查）之前。預防職業病健康檢查的作用，在於及早發現職業病初期徵兆。",
+    "sources": [
+      "https://labour.gov.hk/common/public/oh/SPOD_TC.pdf",
+      "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/74056/211922/b5e6a4ac-59a3-48f6-a24c-38293eb9fbdb.pdf",
+      "https://www.mol.gov.tw/1607/1632/1640/70158/"
+    ]
+  },
+  {
+    "id": 35,
+    "question": "在地下室作業，當通風換氣充分時，則不易發生一氧化碳中毒、缺氧危害或火災爆炸危險。「通風換氣充分」係指下列何種描述？",
+    "options": [
+      "A. 風險控制方法",
+      "B. 發生機率",
+      "C. 危害源",
+      "D. 風險"
+    ],
+    "answer": "A",
+    "explanation": "通風換氣是降低危害發生可能性的做法，屬於風險控制措施。職安署風險評估技術指引把通風排氣裝置列為工程控制，並說明工程控制是可避免或降低危害事件發生可能性或後果嚴重度的裝置或設備。",
+    "sources": [
+      "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/74056/211922/b5e6a4ac-59a3-48f6-a24c-38293eb9fbdb.pdf"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "勞工為節省時間，在未斷電情況下清理機臺，易發生危害為何？",
+    "options": [
+      "A. 捲夾",
+      "B. 缺氧",
+      "C. 墜落",
+      "D. 崩塌"
+    ],
+    "answer": "A",
+    "explanation": "機械清理時沒有斷電，手、頭髮或身體可能被轉動零件捲入、夾住，屬被夾、被捲災害。職安署的災害類型定義即為被物體夾入或捲入而被擠壓。職業安全衛生設施規則第 57 條要求機械的掃除、上油、檢查、修理或調整，應停止運轉及送料並上鎖標示。",
+    "sources": [
+      "https://isafe.osha.gov.tw/File/GetFile?fileName=%E8%81%B7%E7%81%BD%E5%A1%AB%E8%A1%A8%E8%AA%AA%E6%98%8E.pdf&orgFileName=%E8%81%B7%E7%81%BD%E5%A1%AB%E8%A1%A8%E8%AA%AA%E6%98%8E.pdf",
+      "https://www.mol.gov.tw/1607/1632/1640/11079/",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=57"
+    ]
+  },
+  {
+    "id": 37,
+    "question": "工作場所具有揮發性化學有害物質進入人體，最常見途徑為下列何者？",
+    "options": [
+      "A. 口腔",
+      "B. 呼吸道",
+      "C. 皮膚",
+      "D. 眼睛"
+    ],
+    "answer": "B",
+    "explanation": "吸入受污染的空氣，是工作場所化學物進入人體最常見的途徑，皮膚則是第二常見（加拿大職業安全衛生中心）。蒸發可能是化學物進入空氣最常見的方式，所以揮發性物質主要經由呼吸道進入人體。",
+    "sources": [
+      "https://ccohs.gc.ca/oshanswers/chemicals/how_chem.html"
+    ]
+  },
+  {
+    "id": 38,
+    "question": "依職業安全衛生設施規則規定，雇主對從事活線作業勞工，必須要求其佩戴何種防護手套？",
+    "options": [
+      "A. 棉紗手套",
+      "B. 耐熱手套",
+      "C. 絕緣手套",
+      "D. 防振手套"
+    ],
+    "answer": "C",
+    "explanation": "職業安全衛生設施規則第 256 條規定，低壓電路活線作業應使勞工戴用絕緣用防護具，或使用活線作業用器具；第 290 條要求電氣工作勞工使用絕緣防護具。職安署風險評估技術指引在手部防護中列有絕緣手套。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=256",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=290",
+      "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/74056/211922/b5e6a4ac-59a3-48f6-a24c-38293eb9fbdb.pdf"
+    ]
+  },
+  {
+    "id": 39,
+    "question": "下列何者非屬電氣災害之種類？",
+    "options": [
+      "A. 電弧灼傷",
+      "B. 電氣火災",
+      "C. 靜電危害",
+      "D. 雷電閃爍"
+    ],
+    "answer": "D",
+    "explanation": "中央大學的實驗場所電氣安全教材，把電氣危害列為感電災害、電弧灼傷、電氣火災與靜電危害，沒有列雷電閃爍。",
+    "sources": [
+      "https://www.phy.ncu.edu.tw/wp-content/uploads/2024/10/E3%E9%9B%BB%E6%B0%A3.pdf"
+    ]
+  },
+  {
+    "id": 40,
+    "question": "下列何者非屬於工作場所作業會發生墜落災害的潛在危害因子？",
+    "options": [
+      "A. 開口未設置護欄",
+      "B. 未設置安全之上下設備",
+      "C. 未確實配戴耳罩",
+      "D. 屋頂開口下方未張掛安全網"
+    ],
+    "answer": "C",
+    "explanation": "職業安全衛生設施規則第 224 條要求邊緣及開口設護欄、護蓋，第 225 條要求張掛安全網或使用安全帶，第 228 條要求高差超過 1.5 公尺的場所設置安全上下設備；這些缺失都與墜落有關。墜落防止的規定沒有要求配戴耳罩。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=224",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=228",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=225"
+    ]
+  },
+  {
+    "id": 41,
+    "question": "在噪音防治之對策中，從下列何者著手最為有效？",
+    "options": [
+      "A. 偵測儀器",
+      "B. 噪音源",
+      "C. 傳播途徑",
+      "D. 個人防護具"
+    ],
+    "answer": "B",
+    "explanation": "勞動部的聽力保護措施辦理原則，要求雇主優先評估噪音工程控制方法；控制策略分為降低噪音源音量、阻絕傳音路徑、降低受音者噪音，從噪音源著手排在首位。個人防護具則被勞動部視為危害控制的最後一道防線。",
+    "sources": [
+      "https://www.mol.gov.tw/media/cedih0fg/%E9%99%84%E4%BB%B6_%E5%8B%9E%E5%B7%A5%E8%81%BD%E5%8A%9B%E4%BF%9D%E8%AD%B7%E6%8E%AA%E6%96%BD%E8%BE%A6%E7%90%86%E5%8E%9F%E5%89%87.pdf?mediaDL=true",
+      "https://www.mol.gov.tw/1607/1632/1640/19710/?cprint=pt"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "勞工於室外高氣溫作業環境工作，可能對身體產生之熱危害，下列何者非屬熱危害之症狀？",
+    "options": [
+      "A. 熱衰竭",
+      "B. 中暑",
+      "C. 熱痙攣",
+      "D. 痛風"
+    ],
+    "answer": "D",
+    "explanation": "國民健康署列出的熱傷害包含熱痙攣、熱暈厥、熱水腫、熱衰竭與中暑，其中沒有痛風，所以痛風不屬於熱危害的症狀。",
+    "sources": [
+      "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=577&pid=10746"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "下列何者是消除職業病發生率之源頭管理對策？",
+    "options": [
+      "A. 使用個人防護具",
+      "B. 健康檢查",
+      "C. 改善作業環境",
+      "D. 多運動"
+    ],
+    "answer": "C",
+    "explanation": "要預防職業病，最有效的方法是從源頭消除或控制危害因素。職安署的風險評估技術指引把工程控制（例如通風排氣裝置）排在個人防護具之前；健康檢查的作用，則在於及早發現職業病初期徵兆。",
+    "sources": [
+      "https://labour.gov.hk/common/public/oh/SPOD_TC.pdf",
+      "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/74056/211922/b5e6a4ac-59a3-48f6-a24c-38293eb9fbdb.pdf",
+      "https://www.mol.gov.tw/1607/1632/1640/70158/"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "下列何者非職業病預防之危害因子？",
+    "options": [
+      "A. 遺傳性疾病",
+      "B. 物理性危害",
+      "C. 人因工程危害",
+      "D. 化學性危害"
+    ],
+    "answer": "A",
+    "explanation": "職業病依作業場所危害因子分為物理性、化學性、生物性、人因工程等類，沒有遺傳性疾病這一類。",
+    "sources": [
+      "https://www.ntuh.gov.tw/EOM-CMOID/Fpage.action?fid=3923"
+    ]
+  },
+  {
+    "id": 45,
+    "question": "依職業安全衛生設施規則規定，下列何者非屬使用合梯，應符合之規定？",
+    "options": [
+      "A. 合梯應具有堅固之構造",
+      "B. 合梯材質不得有顯著之損傷、腐蝕等",
+      "C. 梯腳與地面之角度應在 80 度以上",
+      "D. 有安全之防滑梯面"
+    ],
+    "answer": "C",
+    "explanation": "職業安全衛生設施規則第 230 條規定合梯的梯腳與地面之角度應在 75 度以內，不是 80 度以上；構造堅固、材質無顯著損傷腐蝕、有防滑梯面都在規定內。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=230"
+    ]
+  },
+  {
+    "id": 46,
+    "question": "依職業安全衛生設施規則規定，下列何者非屬勞工從事電氣工作安全之規定？",
+    "options": [
+      "A. 使其使用電工安全帽",
+      "B. 穿戴絕緣防護具",
+      "C. 停電作業應斷開、檢電、接地及掛牌",
+      "D. 穿戴棉質手套絕緣"
+    ],
+    "answer": "D",
+    "explanation": "職業安全衛生設施規則第 290 條列出電氣工作要使用電工安全帽、絕緣防護具；第 254 條的停電作業要上鎖或標示、檢電並加接地。兩條都沒有提到棉質手套。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=290",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=254"
+    ]
+  },
+  {
+    "id": 47,
+    "question": "為防止勞工感電，下列何者錯誤？",
+    "options": [
+      "A. 使用防水插頭",
+      "B. 避免不當延長接線",
+      "C. 設備有金屬外殼保護即可免接地",
+      "D. 電線架高或加以防護"
+    ],
+    "answer": "C",
+    "explanation": "職業安全衛生設施規則第 239-1 條規定，電氣設備的非帶電金屬部分要施行接地。金屬外殼就是非帶電金屬部分，不能因為有外殼保護就免接地。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=239-1"
+    ]
+  },
+  {
+    "id": 48,
+    "question": "不當抬舉導致肌肉骨骼傷害或肌肉疲勞之現象，可歸類為下列何者？",
+    "options": [
+      "A. 感電事件",
+      "B. 不當動作",
+      "C. 不安全環境",
+      "D. 被撞事件"
+    ],
+    "answer": "B",
+    "explanation": "勞動統計名詞把搬物閃到腰這類由不當行為引起的災害，歸為不當動作。",
+    "sources": [
+      "https://statdb.mol.gov.tw/html/com/st0803.html"
+    ]
+  },
+  {
+    "id": 49,
+    "question": "依職業安全衛生設施規則規定，雇主對於鑽孔機、截角機等旋轉刃具作業，勞工手指有觸及之虞者，應明確告知及標示勞工不得使用下列何護具？",
+    "options": [
+      "A. 耳塞",
+      "B. 防塵口罩",
+      "C. 手套",
+      "D. 護目鏡"
+    ],
+    "answer": "C",
+    "explanation": "職業安全衛生設施規則第 56 條規定，鑽孔機、截角機等旋轉刃具作業，勞工手指有觸及之虞者，要明確告知及標示不得使用手套，避免手套被捲入。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=56"
+    ]
+  },
+  {
+    "id": 50,
+    "question": "腕道症候群常發生於下列何種作業？",
+    "options": [
+      "A. 電腦鍵盤作業",
+      "B. 潛水作業",
+      "C. 堆高機作業",
+      "D. 第一種壓力容器作業"
+    ],
+    "answer": "A",
+    "explanation": "勞動部職安署的認定指引把手腕反覆性動作的作業列為易促發腕隧道症候群的情形，常見職業包含打字員；所列職業沒有潛水、堆高機或壓力容器作業。",
+    "sources": [
+      "https://www.osha.gov.tw/media/xtrdpa1x/%E8%81%B7%E6%A5%AD%E6%80%A7%E8%85%95%E9%9A%A7%E9%81%93%E7%97%87%E4%BE%AF%E7%BE%A4%E8%AA%8D%E5%AE%9A%E5%8F%83%E8%80%83%E6%8C%87%E5%BC%95-11408%E4%BF%AE%E6%AD%A3.pdf?mediaDL=true"
+    ]
+  },
+  {
+    "id": 51,
+    "question": "對於化學燒傷傷患的一般處理原則，下列何者正確？",
+    "options": [
+      "A. 立即用大量清水沖洗",
+      "B. 傷患必須臥下，而且頭、胸部須高於身體其他部位",
+      "C. 於燒傷處塗抹油膏、油脂或發酵粉",
+      "D. 使用酸鹼中和"
+    ],
+    "answer": "A",
+    "explanation": "化學灼傷要立刻用大量清水沖洗。不要塗抹乳液、軟膏或油脂，也不要用酸鹼中和，因為中和反應會產生熱，使組織受到進一步傷害。",
+    "sources": [
+      "https://shec.ctust.edu.tw/p/405-1028-40407,c4081.php?Lang=zh-tw",
+      "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail_EN?no=4735",
+      "https://www.cych.org.tw/ndsec/health_education/M031%E5%8C%96%E5%AD%B8%E8%97%A5%E5%93%81%E7%81%BC%E5%82%B7%E7%9A%84%E7%B7%8A%E6%80%A5%E8%99%95%E7%90%86.pdf"
+    ]
+  },
+  {
+    "id": 52,
+    "question": "下列何者非屬防止搬運事故之一般原則？",
+    "options": [
+      "A. 以機械代替人力",
+      "B. 以機動車輛搬運",
+      "C. 採取適當之搬運方法",
+      "D. 儘量增加搬運距離"
+    ],
+    "answer": "D",
+    "explanation": "職業安全衛生設施規則第 155 條要求搬運物料儘量以機械代替人力，500 公斤以上的物品宜用機動車輛或其他機械搬運，運輸路線也要妥善規劃。增加搬運距離不在這些原則之中。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=155"
+    ]
+  },
+  {
+    "id": 53,
+    "question": "對於脊柱或頸部受傷患者，下列何者不是適當的處理原則？",
+    "options": [
+      "A. 不輕易移動傷患",
+      "B. 速請醫師",
+      "C. 如無合用的器材，需 2 人作徒手搬運",
+      "D. 向急救中心聯絡"
+    ],
+    "answer": "C",
+    "explanation": "損傷的頸椎要先用支具或臨時器材固定，才可搬動，而且至少需要 3 個人平抬平放；胸腰部骨折也要由三、四個人水平抬起。所以沒有合用的器材時，不能由 2 人徒手搬運。",
+    "sources": [
+      "https://zssom.sysu.edu.cn/msc/article/261"
+    ]
+  },
+  {
+    "id": 54,
+    "question": "於使用道路作業之工作場所，為防止工作人員遭車輛撞擊危害，所採取防護措施，下列何者錯誤？",
+    "options": [
+      "A. 設置警告標示",
+      "B. 置交通引導人員",
+      "C. 管制非工作人員不得進入",
+      "D. 各包商之車輛一律停放於工地現場"
+    ],
+    "answer": "D",
+    "explanation": "職業安全衛生設施規則第 21-2 條規定，使用道路作業要設置交通安全防護設施或交通引導人員，且與作業無關之車輛禁止停入作業場所，所以不是所有車輛一律停放工地現場。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=21-2"
+    ]
+  },
+  {
+    "id": 55,
+    "question": "安全帽承受巨大外力衝擊後，雖外觀良好，應採下列何種處理方式？",
+    "options": [
+      "A. 廢棄",
+      "B. 繼續使用",
+      "C. 送修",
+      "D. 油漆保護"
+    ],
+    "answer": "A",
+    "explanation": "香港勞工處的安全帽指引指出，安全帽無法修補，受到猛烈衝擊時，不論表面有無損毀，都應立即更換，因為衝擊已削弱原有的設計強度。所以不是繼續使用、送修或油漆保護。",
+    "sources": [
+      "https://www.labour.gov.hk/chs/public/pdf/os/C/GN_on_helmet_chs.pdf"
+    ]
+  },
+  {
+    "id": 56,
+    "question": "舉重物時，由於身體動作不自然姿勢，動作之反彈，引起扭筋、扭腰及形成類似狀態造成職業災害，其災害類型為下列何者？",
+    "options": [
+      "A. 不當狀態",
+      "B. 不當動作",
+      "C. 不當方針",
+      "D. 不當設備"
+    ],
+    "answer": "B",
+    "explanation": "勞動部職災分類中的不當動作，指舉重扭腰等起因於身體動作不自然姿勢、動作反彈，引起扭筋、扭腰的情形。",
+    "sources": [
+      "https://isafe.osha.gov.tw/File/GetFile?fileName=%E8%81%B7%E7%81%BD%E5%A1%AB%E8%A1%A8%E8%AA%AA%E6%98%8E.pdf&orgFileName=%E8%81%B7%E7%81%BD%E5%A1%AB%E8%A1%A8%E8%AA%AA%E6%98%8E.pdf"
+    ]
+  },
+  {
+    "id": 57,
+    "question": "有關工作場所安全衛生之敘述，下列何者錯誤？",
+    "options": [
+      "A. 對於勞工從事其身體或衣著有被污染之虞之特殊作業時，應備置該勞工洗眼、洗澡、漱口、更衣、洗濯等設備",
+      "B. 事業單位應備置足夠急救藥品及器材",
+      "C. 事業單位應備置足夠的零食自動販賣機",
+      "D. 勞工應定期接受健康檢查"
+    ],
+    "answer": "C",
+    "explanation": "職業安全衛生設施規則第 318 條要求備置洗眼、洗澡等設備，勞工健康保護規則第 15 條要求備置急救藥品及器材，職業安全衛生法第 20 條規定勞工有接受健康檢查的義務。這些規定都沒有要求備置零食自動販賣機。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=318",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060022&flno=15",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20"
+    ]
+  },
+  {
+    "id": 58,
+    "question": "在地下室從事油漆粉刷作業，可能呼吸到揮發性有機化合物時，下列措施何者恰當？",
+    "options": [
+      "A. 用手帕遮擋鼻子",
+      "B. 配戴防塵口罩",
+      "C. 配戴濾毒罐面具",
+      "D. 配戴醫用口罩"
+    ],
+    "answer": "C",
+    "explanation": "防毒面具防護氣體或蒸氣等氣狀有害物，防塵口罩防護的是粉塵、霧滴、燻煙等粒狀有害物；職安署的呼吸防護具選用參考原則就以屬氣狀物的苯為例，選用防毒面具。",
+    "sources": [
+      "https://www.osha.gov.tw/media/2eig2ib1/%E4%BF%AE%E6%AD%A3%E5%91%BC%E5%90%B8%E9%98%B2%E8%AD%B7%E5%85%B7%E9%81%B8%E7%94%A8%E5%8E%9F%E5%89%87-%E6%9C%AC%E7%BD%B2%E6%8C%87%E5%BC%950803%E4%BF%AE%E6%94%B9%E7%89%88.pdf"
+    ]
+  },
+  {
+    "id": 59,
+    "question": "安全門或緊急出口平時應維持何狀態？",
+    "options": [
+      "A. 門可上鎖但不可封死",
+      "B. 保持開門狀態以保持逃生路徑暢通",
+      "C. 門應關上但不可上鎖",
+      "D. 與一般進出門相同，視各樓層規定可開可關"
+    ],
+    "answer": "C",
+    "explanation": "臺南市與彰化縣消防局的宣導都說安全門平時要保持常閉，但安全門若上鎖，火災時民眾會逃生無門；職業安全衛生設施規則第 27 條也規定安全門於勞工工作期間不得上鎖。",
+    "sources": [
+      "https://119.tainan.gov.tw/News_Content.aspx?n=25521&s=7694550",
+      "https://www.chfd.gov.tw/form/Details.aspx?Parser=2,7,65,,,,898,,,,1",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=27"
+    ]
+  },
+  {
+    "id": 60,
+    "question": "下列何種防護具較能消減噪音對聽力的危害？",
+    "options": [
+      "A. 棉花球",
+      "B. 耳塞",
+      "C. 耳罩",
+      "D. 碎布球"
+    ],
+    "answer": "C",
+    "explanation": "勞工安全衛生研究所的防音防護具手冊指出，耳罩除了阻絕氣導噪音，還能隔絕部分骨導音，所以耳罩比耳塞獲得較高的隔音值。",
+    "sources": [
+      "https://www.octopus.com.tw/img/other_file3/%E9%98%B2%E9%9F%B3%E9%98%B2%E8%AD%B7%E5%85%B7%E9%81%B8%E7%94%A8%E6%8A%80%E8%A1%93%E6%89%8B%E5%86%8A.pdf"
+    ]
+  },
+  {
+    "id": 61,
+    "question": "勞工若面臨長期工作負荷壓力及工作疲勞累積，沒有獲得適當休息及充足睡眠，可能影響體能及精神狀態，甚至易促發下列何種疾病？",
+    "options": [
+      "A. 皮膚癌",
+      "B. 腦心血管疾病",
+      "C. 多發性神經病變",
+      "D. 肺水腫"
+    ],
+    "answer": "B",
+    "explanation": "勞動部異常工作負荷促發疾病預防指引指出，長期壓力及工作疲勞累積，若沒有適當休息及充足睡眠，會影響健康及精神狀態，甚而促發腦心血管疾病。",
+    "sources": [
+      "https://www.iapke.nat.gov.tw/fapi/AttFile?type=AttFile&id=27114"
+    ]
+  },
+  {
+    "id": 62,
+    "question": "「勞工腦心血管疾病發病的風險與年齡、吸菸、總膽固醇數值、家族病史、生活型態、心臟方面疾病」之相關性為何？",
+    "options": [
+      "A. 無",
+      "B. 正",
+      "C. 負",
+      "D. 可正可負"
+    ],
+    "answer": "B",
+    "explanation": "勞動部異常工作負荷促發疾病預防指引第一版以年齡、抽菸、總膽固醇數值、家族病史、生活型態、心臟方面疾病為風險因子，因子數目越多，發病風險等級越高，故為正相關。現行第二版已改用其他評估方式。",
+    "sources": [
+      "https://www.doli.taichung.gov.tw/media/537676/%E7%95%B0%E5%B8%B8%E5%B7%A5%E4%BD%9C%E8%B2%A0%E8%8D%B7%E4%BF%83%E7%99%BC%E7%96%BE%E7%97%85%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95-%E5%8B%9E%E5%8B%95%E9%83%A8%E5%85%AC%E5%91%8A.pdf",
+      "https://www.iapke.nat.gov.tw/fapi/AttFile?type=AttFile&id=27114"
+    ]
+  },
+  {
+    "id": 63,
+    "question": "下列何者非屬職場不法侵害類型？",
+    "options": [
+      "A. 肢體暴力",
+      "B. 語言暴力",
+      "C. 家庭暴力",
+      "D. 性騷擾"
+    ],
+    "answer": "C",
+    "explanation": "勞動部不法侵害預防指引（106 年 6 月 21 日修正版）前言引用歐盟、國際勞工組織等指引，把職場暴力大致分為肢體暴力、語言暴力、心理暴力與性騷擾四類，沒有列家庭暴力。",
+    "sources": [
+      "https://laws.mol.gov.tw/FLAW/PrintFLAWDAT0801.aspx?id=FL085196&ldate=20170621"
+    ]
+  },
+  {
+    "id": 64,
+    "question": "職場內部常見之身體或精神不法侵害，不包含下列何者？",
+    "options": [
+      "A. 脅迫、名譽損毀、侮辱、嚴重辱罵勞工",
+      "B. 強求勞工執行業務上明顯不必要或不可能之工作",
+      "C. 過度介入勞工私人事宜",
+      "D. 使勞工執行與能力、經驗相符的工作"
+    ],
+    "answer": "D",
+    "explanation": "勞動部不法侵害預防指引（111 年 8 月 18 日修正版）列的內部不法侵害含脅迫、侮辱、嚴重辱罵，強求做明顯不必要或不可能的工作等；列的是命令做與能力、經驗不符的低階工作，相符者不在其中。",
+    "sources": [
+      "https://laws.mol.gov.tw/FLAW/PrintFLAWDAT0801.aspx?id=FL085196&ldate=20220818"
+    ]
+  },
+  {
+    "id": 65,
+    "question": "下列何種措施較可避免工作單調重複或負荷過重？",
+    "options": [
+      "A. 連續夜班",
+      "B. 工時過長",
+      "C. 排班保有規律性",
+      "D. 經常性加班"
+    ],
+    "answer": "C",
+    "explanation": "勞動部不法侵害預防指引的工作設計建議，排班要保有規律性，以避免工作單調重複或負荷過重；連續夜班、工時過長、經常性加班則是會累積工作壓力、要避免的做法。",
+    "sources": [
+      "https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL085196"
+    ]
+  },
+  {
+    "id": 66,
+    "question": "減輕皮膚燒傷程度之最重要步驟為何？",
+    "options": [
+      "A. 儘速用清水沖洗",
+      "B. 立即刺破水泡",
+      "C. 立即在燒傷處塗抹油脂",
+      "D. 在燒傷處塗抹麵粉"
+    ],
+    "answer": "A",
+    "explanation": "衛福部國民健康署的燙傷急救原則，第一步是「沖」：持續沖冷水 15 至 30 分鐘。美國 MedlinePlus 提醒，嚴重燒傷不要塗抹油脂或使用家庭偏方，避免弄破水泡，也不要浸入冷水，以免引起休克。",
+    "sources": [
+      "https://www.mohw.gov.tw/cp-16-80496-1.html",
+      "https://medlineplus.gov/ency/article/000030.htm"
+    ]
+  },
+  {
+    "id": 67,
+    "question": "眼內噴入化學物或其他異物，應立即使用下列何者沖洗眼睛？",
+    "options": [
+      "A. 牛奶",
+      "B. 蘇打水",
+      "C. 清水",
+      "D. 稀釋的醋"
+    ],
+    "answer": "C",
+    "explanation": "化學物進入眼睛時，美國 MedlinePlus 的急救指引是立刻用水沖洗，並持續以清水或生理食鹽水沖至少 15 分鐘，之後儘速就醫。",
+    "sources": [
+      "https://medlineplus.gov/ency/article/000054.htm"
+    ]
+  },
+  {
+    "id": 68,
+    "question": "石綿最可能引起下列何種疾病？",
+    "options": [
+      "A. 白指症",
+      "B. 心臟病",
+      "C. 間皮細胞瘤",
+      "D. 巴金森氏症"
+    ],
+    "answer": "C",
+    "explanation": "勞動部職安署指出，石綿引起的疾病主要包括惡性間皮細胞瘤、石綿肺症與肺癌，且已被國際癌症研究中心列為一級致癌物。",
+    "sources": [
+      "https://www.osha.gov.tw/48110/48417/48419/86628/post"
+    ]
+  },
+  {
+    "id": 69,
+    "question": "作業場所高頻率噪音較易導致下列何種症狀？",
+    "options": [
+      "A. 失眠",
+      "B. 聽力損失",
+      "C. 肺部疾病",
+      "D. 腕道症候群"
+    ],
+    "answer": "B",
+    "explanation": "職安署指引指出，噪音暴露導致的聽力損失是漸進、無痛的，初期從高頻區段開始，隨暴露時間延長再逐漸向低頻擴展，影響語言聽力。",
+    "sources": [
+      "https://www.osha.gov.tw/media/ujrdbfdv/%E8%81%B7%E6%A5%AD%E6%80%A7%E8%81%BD%E5%8A%9B%E6%90%8D%E5%A4%B1%E8%A8%BA%E6%96%B7%E8%AA%8D%E5%AE%9A%E5%8F%83%E8%80%83%E6%8C%87%E5%BC%95-11408%E4%BF%AE%E6%AD%A3.pdf?mediaDL=true"
+    ]
+  },
+  {
+    "id": 70,
+    "question": "廚房設置之排油煙機，為下列何者？",
+    "options": [
+      "A. 整體換氣裝置",
+      "B. 局部排氣裝置",
+      "C. 吹吸型換氣裝置",
+      "D. 排氣煙囪"
+    ],
+    "answer": "B",
+    "explanation": "職安署通風手冊稱，在污染源附近裝氣罩、吸走溢出污染物的局部通風，其排氣設施為局部排氣裝置，例如排油煙機；整體通風則是沖稀室內整體的污染物濃度。",
+    "sources": [
+      "https://www.osha.gov.tw/media/tlsc3hi0/%E9%99%84%E4%BB%B61-%E5%B7%A5%E6%A5%AD%E9%80%9A%E9%A2%A8-%E5%B1%80%E9%83%A8%E6%8E%92%E6%B0%A3%E8%A3%9D%E7%BD%AE%E8%A8%AD%E7%BD%AE%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf"
+    ]
+  },
+  {
+    "id": 71,
+    "question": "下列何者為選用防塵口罩時，最不重要之考量因素？",
+    "options": [
+      "A. 捕集效率愈高愈好",
+      "B. 吸氣阻抗愈低愈好",
+      "C. 重量愈輕愈好",
+      "D. 視野愈小愈好"
+    ],
+    "answer": "D",
+    "explanation": "防護具的視野應該廣闊，「愈小愈好」方向相反：中山醫學大學安全衛生研習教材要求防毒面具的面體有廣闊的視野。同一教材列出選用防塵口罩要留意高捕集效率、吸氣壓損上限與適合的重量。",
+    "sources": [
+      "https://safety.csmu.edu.tw/var/file/20/1020/img/2197/693168200.pdf"
+    ]
+  },
+  {
+    "id": 72,
+    "question": "若勞工工作性質需與陌生人接觸、工作中需處理不可預期的突發事件或工作場所治安狀況較差，較容易遭遇下列何種危害？",
+    "options": [
+      "A. 組織內部不法侵害",
+      "B. 組織外部不法侵害",
+      "C. 多發性神經病變",
+      "D. 潛涵症"
+    ],
+    "answer": "B",
+    "explanation": "勞動部指引指出，工作須與陌生人接觸、須處理不可預期的突發事件或場所治安較差，較容易遭遇陌生人的不法侵害，屬組織外部；內部則發生在同事、上司與下屬之間。",
+    "sources": [
+      "https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL085196"
+    ]
+  },
+  {
+    "id": 73,
+    "question": "下列何者不是發生電氣火災的主要原因？",
+    "options": [
+      "A. 電器接點短路",
+      "B. 電氣火花",
+      "C. 電纜線置於地上",
+      "D. 漏電"
+    ],
+    "answer": "C",
+    "explanation": "短路、漏電與火花都可能引起電氣火災：實驗場所電氣安全教材指出，電氣設備積塵易發生漏電或短路，發生火花引起燃燒。消防署 105 年電氣火災分析列出的原因中，也沒有電纜線置於地上。",
+    "sources": [
+      "https://www.nfa.gov.tw/upload/pro/attachment/dd807c6a682e43fc58603ff82afb42c7.pdf",
+      "https://eposh.cycu.edu.tw/wp-content/uploads/f1384329465266.pdf"
+    ]
+  },
+  {
+    "id": 74,
+    "question": "依勞工職業災害保險及保護法規定，職業災害保險之保險效力，自何時開始起算，至離職當日停止？",
+    "options": [
+      "A. 通知當日",
+      "B. 到職當日",
+      "C. 雇主訂定當日",
+      "D. 勞雇雙方合意之日"
+    ],
+    "answer": "B",
+    "explanation": "勞工職業災害保險及保護法第 13 條規定，符合第 6 條的勞工，保險效力自到職當日起算，至離職當日停止。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0050031&flno=13"
+    ]
+  },
+  {
+    "id": 75,
+    "question": "依勞工職業災害保險及保護法規定，勞工職業災害保險以下列何者為保險人，辦理保險業務？",
+    "options": [
+      "A. 財團法人職業災害預防及重建中心",
+      "B. 勞動部職業安全衛生署",
+      "C. 勞動部勞動基金運用局",
+      "D. 勞動部勞工保險局"
+    ],
+    "answer": "D",
+    "explanation": "勞工職業災害保險及保護法第 3 條規定，本保險以勞動部勞工保險局為保險人，辦理保險業務；勞動基金運用局辦理的是基金的投資運用管理。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0050031&flno=3"
+    ]
+  },
+  {
+    "id": 76,
+    "question": "勞動基準法有關「童工」之敘述，下列何者正確？",
+    "options": [
+      "A. 每日工作時間不得超過 8 小時",
+      "B. 不得於午後 8 時至翌晨 8 時之時間內工作",
+      "C. 例假日得在監視下工作",
+      "D. 工資不得低於最低工資之 70％"
+    ],
+    "answer": "A",
+    "explanation": "勞動基準法第 47 條規定，童工每日工作時間不得超過 8 小時，例假日不得工作。第 48 條規定童工不得於午後 8 時至翌晨 6 時工作，不是到 8 時。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=47",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=48"
+    ]
+  },
+  {
+    "id": 77,
+    "question": "依勞動檢查法施行細則規定，事業單位如不服勞動檢查結果，應於勞動檢查結果通知書送達之次日起 10 日內，以書面敘明理由向勞動檢查機構提出？",
+    "options": [
+      "A. 申訴",
+      "B. 陳情",
+      "C. 抗議",
+      "D. 異議"
+    ],
+    "answer": "D",
+    "explanation": "勞動檢查法施行細則第 21 條規定，事業單位對檢查結果通知書有異議時，應於送達次日起 10 日內，以書面敘明理由向勞動檢查機構提出異議。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0070004&flno=21"
+    ]
+  },
+  {
+    "id": 78,
+    "question": "工作者若因雇主違反職業安全衛生法規定而發生職業災害、疑似罹患職業病或身體、精神遭受不法侵害所提起之訴訟，得向勞動部委託之民間團體提出下列何者？",
+    "options": [
+      "A. 災害理賠",
+      "B. 申請扶助",
+      "C. 精神補償",
+      "D. 國家賠償"
+    ],
+    "answer": "B",
+    "explanation": "職業安全衛生法施行細則第 52 條規定，勞工因雇主違反該法致發生職業災害所提起的訴訟，得向中央主管機關申請扶助，這項業務得委託民間團體辦理。條文沒有提到題目所列的疑似職業病與不法侵害。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060002&flno=52"
+    ]
+  },
+  {
+    "id": 79,
+    "question": "計算平日加班費須按平日每小時工資額加給計算，下列何者錯誤？",
+    "options": [
+      "A. 前 2 小時至少加給 1/3 倍",
+      "B. 超過 2 小時部分至少加給 2/3 倍",
+      "C. 經勞資協商同意後，得以加給 0.5 倍",
+      "D. 未經雇主同意給加班費者，一律補休"
+    ],
+    "answer": "D",
+    "explanation": "延長工時須依勞動基準法第 24 條加給工資；補休則依第 32 條之 1，須勞工依意願選擇並經雇主同意，不是雇主可單方面一律改為補休。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=24",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=32-1"
+    ]
+  },
+  {
+    "id": 80,
+    "question": "下列何者非屬勞動檢查法所定之危險性工作場所？＿＿＿之工作場所。",
+    "options": [
+      "A. 農藥製造",
+      "B. 金屬表面處理",
+      "C. 火藥類製造",
+      "D. 從事石油裂解之石化工業"
+    ],
+    "answer": "B",
+    "explanation": "勞動檢查法第 26 條列出的危險性工作場所，有石油裂解之石化工業、農藥製造、爆竹煙火工廠及火藥類製造等，沒有列出金屬表面處理。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0070001&flno=26"
+    ]
+  },
+  {
+    "id": 81,
+    "question": "依職業安全衛生設施規則規定，有關電氣安全，下列何者錯誤？",
+    "options": [
+      "A. 110 伏特之電壓不致造成人員死亡",
+      "B. 電氣室應禁止非工作人員進入",
+      "C. 不可以濕手操作電氣開關，且切斷開關應迅速",
+      "D. 220 伏特為低壓電"
+    ],
+    "answer": "A",
+    "explanation": "人體電阻低時，即使 110 伏特的感電電壓也可能致命，所以「不致造成人員死亡」是錯的。220 伏特屬 600 伏特以下，確為低壓（職業安全衛生設施規則第 3 條）。",
+    "sources": [
+      "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMjIyOTgvNzkyNDM3My8yZjVjYTgxZS00MzUyLTQyNTEtOTM0YS1jMTBlY2FkZmZiZTAucGRm&n=5oSf6Zu754G95a6z6aCQ6Ziy5omL5YaKLnBkZg%3D%3D",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=3"
+    ]
+  },
+  {
+    "id": 82,
+    "question": "依職業安全衛生設施規則規定，下列何者非屬於車輛系營建機械？",
+    "options": [
+      "A. 平土機",
+      "B. 堆高機",
+      "C. 推土機",
+      "D. 鏟土機"
+    ],
+    "answer": "B",
+    "explanation": "職業安全衛生設施規則第 6 條把推土機、平土機、鏟土機列為車輛系營建機械，堆高機則是與它並列的另一種車輛機械。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=6"
+    ]
+  },
+  {
+    "id": 83,
+    "question": "依職業安全衛生法規定，下列何者非為事業單位勞動場所發生職業災害者，雇主應於 8 小時內通報勞動檢查機構？",
+    "options": [
+      "A. 發生死亡災害",
+      "B. 勞工受傷無須住院治療",
+      "C. 發生災害之罹災人數在 3 人以上",
+      "D. 發生災害之罹災人數在 1 人以上，且需住院治療"
+    ],
+    "answer": "B",
+    "explanation": "職業安全衛生法第 37 條列出 8 小時內須通報的情形：死亡、罹災 3 人以上、1 人以上且需住院治療。條文沒有「受傷無須住院」這一項。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=37"
+    ]
+  },
+  {
+    "id": 84,
+    "question": "依職業安全衛生管理辦法規定，下列何者非屬「自動檢查」之內容？",
+    "options": [
+      "A. 機械之定期檢查",
+      "B. 機械、設備之重點檢查",
+      "C. 機械、設備之作業檢點",
+      "D. 勞工健康檢查"
+    ],
+    "answer": "D",
+    "explanation": "自動檢查是定期檢查、重點檢查與作業檢點（職業安全衛生管理辦法第四章）。健康檢查由職業安全衛生法第 20 條另行規定，職業安全衛生管理辦法第 12-1 條也把兩者分列。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=12-1",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20"
+    ]
+  },
+  {
+    "id": 85,
+    "question": "下列何者係針對於機械操作點的捲夾危害特性可以採用之防護裝置？",
+    "options": [
+      "A. 設置護圍、護罩",
+      "B. 穿戴棉紗手套",
+      "C. 穿戴防護衣",
+      "D. 強化教育訓練"
+    ],
+    "answer": "A",
+    "explanation": "機械的捲夾危害靠護罩、護圍防護：職業安全衛生設施規則第 43 條要求轉軸、齒輪、帶輪等危險部分設護罩、護圍，第 58 條要求具捲入點的捲胴機械同樣設置。旋轉刃具作業手指有觸及之虞時，則應告知不得使用手套（第 56 條）。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=43",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=58",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=56"
+    ]
+  },
+  {
+    "id": 86,
+    "question": "下列何者非屬從事起重吊掛作業導致物體飛落災害之可能原因？",
+    "options": [
+      "A. 吊鉤未設防滑舌片致吊掛鋼索鬆脫",
+      "B. 鋼索斷裂",
+      "C. 超過額定荷重作業",
+      "D. 過捲揚警報裝置過度靈敏"
+    ],
+    "answer": "D",
+    "explanation": "過捲警報裝置是防止過度捲揚損傷的安全設備（職業安全衛生設施規則第 91 條），不是飛落原因。吊鉤要能防止吊物脫落（第 90 條），鋼索素線大量截斷不得使用（第 99 條），固定式起重機原則上也不得超過額定荷重。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=91",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=90",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=99",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060013&flno=10"
+    ]
+  },
+  {
+    "id": 87,
+    "question": "勞工不遵守安全衛生工作守則規定，屬於下列何者？",
+    "options": [
+      "A. 不安全設備",
+      "B. 不安全行為",
+      "C. 不安全環境",
+      "D. 管理缺陷"
+    ],
+    "answer": "B",
+    "explanation": "不遵守安全衛生工作守則是勞工自己的行為，屬不安全行為。職業安全衛生法第 34 條要求勞工切實遵行工作守則；職訓局教材把不安全的動作定義為違反已認可的安全程序、可能導致事故的行為。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=34",
+      "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E6%89%8B%E5%B7%A5%E9%9B%BB%E9%8A%B2/%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F/%E7%9E%AD%E8%A7%A3%E8%81%B7%E6%A5%AD%E7%81%BD%E5%AE%B3PFG-PFW0502.pdf"
+    ]
+  },
+  {
+    "id": 88,
+    "question": "依職業安全衛生設施規則規定，下列何者不屬於局限空間內作業場所應採取之缺氧、中毒等危害預防措施？",
+    "options": [
+      "A. 實施通風換氣",
+      "B. 進入作業許可程序",
+      "C. 使用柴油內燃機發電提供照明",
+      "D. 測定氧氣、危險物、有害物濃度"
+    ],
+    "answer": "C",
+    "explanation": "進入作業許可程序、氧氣與有害物濃度測定、通風換氣，都列在局限空間危害防止計畫（職業安全衛生設施規則第 29-1 條），沒有柴油內燃機發電。第 295 條還規定，有缺氧之虞的場所除另設有效換氣設施外，不得使用具內燃機之機械。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=29-1",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=295"
+    ]
+  },
+  {
+    "id": 89,
+    "question": "下列何者非通風換氣之目的？",
+    "options": [
+      "A. 防止游離輻射",
+      "B. 防止火災爆炸",
+      "C. 稀釋空氣中有害物",
+      "D. 補充新鮮空氣"
+    ],
+    "answer": "A",
+    "explanation": "職業安全衛生設施規則第 312 條的機械通風換氣是為調節新鮮空氣、降低有害物濃度；第 188 條要求有易燃蒸氣、粉塵的場所設通風、換氣設施以防爆炸火災。條文沒有把防止游離輻射列為目的。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=312",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=188"
+    ]
+  },
+  {
+    "id": 90,
+    "question": "依職業安全衛生設施規則規定，噪音超過多少分貝之工作場所，應標示並公告噪音危害之預防事項，使勞工周知？",
+    "options": [
+      "A. 75 分貝",
+      "B. 80 分貝",
+      "C. 85 分貝",
+      "D. 90 分貝"
+    ],
+    "answer": "D",
+    "explanation": "職業安全衛生設施規則第 300 條第 1 項第 4 款：噪音超過 90 分貝的工作場所，應標示並公告噪音危害預防事項。85 分貝是另一門檻，超過時要採聽力保護措施（第 300-1 條）。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=300",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=300-1"
+    ]
+  },
+  {
+    "id": 91,
+    "question": "下列何者非屬工作安全分析的目的？",
+    "options": [
+      "A. 發現並杜絕工作危害",
+      "B. 確立工作安全所需工具與設備",
+      "C. 懲罰犯錯的員工",
+      "D. 作為員工在職訓練的參考"
+    ],
+    "answer": "C",
+    "explanation": "大學教材列出工作安全分析的功用：作為員工教育訓練的教材、發現及防範工作的危害、確定工作安全所需的工具、設備或防護具。清單中沒有懲罰員工。",
+    "sources": [
+      "https://cc.cust.edu.tw/~yiyuwang/safe07.pdf"
+    ]
+  },
+  {
+    "id": 92,
+    "question": "可能對勞工之心理或精神狀況造成負面影響的狀態，如異常工作壓力、超時工作、語言脅迫或恐嚇等，可歸屬於下列何者管理不當？",
+    "options": [
+      "A. 職業安全",
+      "B. 職業衛生",
+      "C. 勞工健康",
+      "D. 環保"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 93,
+    "question": "有關女性工作者妊娠期間宜避免作業之敘述，下列何者錯誤？",
+    "options": [
+      "A. 避免砷或鉛之暴露",
+      "B. 避免有害幅射散布場所之作業",
+      "C. 避免提舉 1 公斤重物之作業",
+      "D. 避免重體力勞動之作業"
+    ],
+    "answer": "C",
+    "explanation": "妊娠中禁止的是「一定重量以上」的重物處理；認定標準的規定值是斷續性作業 10 公斤、持續性作業 6 公斤，1 公斤遠低於此，不必避免。鉛、砷、有害輻射則在禁止之列（職業安全衛生法第 30 條）。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=30",
+      "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000146973&lan=C"
+    ]
+  },
+  {
+    "id": 94,
+    "question": "熱中暑時，易發生下列何現象？",
+    "options": [
+      "A. 體溫下降",
+      "B. 體溫正常",
+      "C. 體溫上升",
+      "D. 體溫忽高忽低"
+    ],
+    "answer": "C",
+    "explanation": "熱中暑是體溫調節功能失常、中樞神經系統失調，使體溫持續升高，症狀為體溫超過 40°C。",
+    "sources": [
+      "https://www.osha.gov.tw/media/kqlpfvq4/%E6%95%B8%E4%BD%8D%E6%89%8B%E5%86%8A-%E7%87%9F%E9%80%A0%E6%A5%AD%E9%AB%98%E6%B0%A3%E6%BA%AB%E6%88%B6%E5%A4%96%E4%BD%9C%E6%A5%AD%E7%86%B1%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%89%8B%E5%86%8A.pdf"
+    ]
+  },
+  {
+    "id": 95,
+    "question": "下列何者不會使電路發生過電流？",
+    "options": [
+      "A. 電氣設備過載",
+      "B. 電路短路",
+      "C. 電路漏電",
+      "D. 電路斷路"
+    ],
+    "answer": "D",
+    "explanation": "過電流是超過設備額定或導線安培容量的電流，條文列的原因是過載、短路或接地故障（用戶用電設備裝置規則第 6 條），沒有斷路。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0030018&flno=6"
+    ]
+  },
+  {
+    "id": 96,
+    "question": "下列何者較屬安全、尊嚴的職場組織文化？",
+    "options": [
+      "A. 不斷責備勞工",
+      "B. 公開在眾人面前長時間責罵勞工",
+      "C. 強求勞工執行業務上明顯不必要或不可能之工作",
+      "D. 不介入勞工私人事宜"
+    ],
+    "answer": "D",
+    "explanation": "依勞動部不法侵害預防指引（111 年 8 月 18 日修正版），過度介入私人事宜、強求做明顯不必要或不可能的工作都屬不法侵害，不斷責備、公開在眾人面前長時間責罵則列為負面教材，都與指引要建立的安全、尊嚴職場相違。",
+    "sources": [
+      "https://laws.mol.gov.tw/FLAW/PrintFLAWDAT0801.aspx?id=FL085196&ldate=20220818"
+    ]
+  },
+  {
+    "id": 97,
+    "question": "下列何者與職場母性健康保護較不相關？",
+    "options": [
+      "A. 職業安全衛生法",
+      "B. 妊娠與分娩後女性及未滿十八歲勞工禁止從事危險性或有害性工作認定標準",
+      "C. 性別平等工作法",
+      "D. 動力堆高機型式驗證"
+    ],
+    "answer": "D",
+    "explanation": "動力堆高機型式驗證是職業安全衛生法第 8 條對機械、設備或器具的管理，條文沒有提到妊娠或分娩。母性保護見於同法第 30、31 條及其認定標準，性別平等工作法第 15 條也規定妊娠期間的產檢假。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=31",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060032&flno=3",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030014&flno=15",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=8",
+      "https://epshcenter.nuu.edu.tw/p/406-1011-28292,r133.php?Lang=zh-tw"
+    ]
+  },
+  {
+    "id": 98,
+    "question": "油漆塗裝工程應注意防火防爆事項，下列何者錯誤？",
+    "options": [
+      "A. 確實通風",
+      "B. 注意電氣火花",
+      "C. 緊密門窗以減少溶劑擴散揮發",
+      "D. 嚴禁煙火"
+    ],
+    "answer": "C",
+    "explanation": "塗飾作業屬有機溶劑作業（有機溶劑中毒預防規則第 2 條）。存有易燃液體蒸氣的場所應有通風、換氣設施，並不得使用會產生火花的機械器具（職業安全衛生設施規則第 188 條），所以緊密門窗減少通風是錯的。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060017&flno=2",
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=188"
+    ]
+  },
+  {
+    "id": 99,
+    "question": "依職業安全衛生設施規則規定，雇主對於物料儲存，為防止氣候變化或自然發火發生危險者，下列何者為最佳之採取措施？",
+    "options": [
+      "A. 保持自然通風",
+      "B. 密閉",
+      "C. 與外界隔離及溫濕控制",
+      "D. 靜置於倉儲區，避免陽光直射"
+    ],
+    "answer": "C",
+    "explanation": "職業安全衛生設施規則第 158 條：為防止氣候變化或自然發火發生危險，物料儲存應採取與外界隔離及溫濕控制等適當措施。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=158"
+    ]
+  },
+  {
+    "id": 100,
+    "question": "依職業安全衛生法規定，僱用勞工人數在多少人以上之雇主，應訂定職場霸凌申訴管道，並在工作場所公開揭示？",
+    "options": [
+      "A. 2 人",
+      "B. 5 人",
+      "C. 7 人",
+      "D. 10 人"
+    ],
+    "answer": "D",
+    "explanation": "職業安全衛生法第 22-1 條：勞工人數在 10 人以上，就應訂定職場霸凌申訴管道並在工作場所公開揭示；30 人以上才須另訂防治措施、申訴及懲處規範。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=22-1"
+    ]
+  }
+]

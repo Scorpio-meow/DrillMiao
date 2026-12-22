@@ -77,7 +77,36 @@ describe('validateSession', () => {
     test('新建立的 session 合法', () => {
         expect(validateSession(makeSession())).toBe(true);
     });
+    test('含圖片的 session 合法', () => {
+        const session = makeSession();
+        session.questions[0].image = { file: 'a.webp', alt: '圖示' };
+        session.questions[1].optionImages = session.questions[1].options.map((_, index) => `a-${index}.webp`);
+        expect(validateSession(session)).toBe(true);
+    });
+    const makeMultipleSession = () => {
+        const session = makeSession();
+        Object.assign(session.questions[0], { type: 'multiple', answer: 'BD' });
+        return session;
+    };
+    test.each(['A', 'BD', 'ABCD'])('複選題作答 %s 合法', answer => {
+        const session = makeMultipleSession();
+        session.answers.q0 = answer;
+        expect(validateSession(session)).toBe(true);
+    });
+    test.each(['', 'DB', 'BB', 'AE', 'a'])('拒絕複選題作答：%j', answer => {
+        const session = makeMultipleSession();
+        session.answers.q0 = answer;
+        expect(validateSession(session)).toBe(false);
+    });
+    test('拒絕只有一個正確答案的複選題', () => {
+        const session = makeMultipleSession();
+        session.questions[0].answer = 'B';
+        expect(validateSession(session)).toBe(false);
+    });
     const tamper = [
+        ['單選題有兩個答案', session => { session.answers.q0 = 'AB'; }],
+        ['題目圖片指向其他位置', session => { session.questions[0].image = { file: '../../x.webp', alt: '圖示' }; }],
+        ['選項圖數量不符', session => { session.questions[0].optionImages = ['a.webp']; }],
         ['答案超出選項範圍', session => { session.answers.q0 = 'E'; }],
         ['不存在的題目鍵', session => { session.answers.q99 = 'A'; }],
         ['標記清單重複', session => { session.flags = ['q0', 'q0']; }],

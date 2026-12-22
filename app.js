@@ -4,7 +4,7 @@ import { STORAGE_KEYS, createStore, migrateLegacyProgress, sanitizeConfig, sanit
 import { createDrillSession, createSession, summarize } from './js/session.js';
 import { recordFromSession, upsertRecord } from './js/history.js';
 import { $, $$ } from './js/dom.js';
-import { confirmDialog, setupDialog, showModal, toast } from './js/ui.js';
+import { confirmDialog, dismissToasts, setupDialog, showModal, toast, warn } from './js/ui.js';
 import { resetColorScheme, setupColorScheme } from './js/theme.js';
 import { createRouter } from './js/router.js';
 import { createHomeView } from './js/views/home.js';
@@ -42,7 +42,7 @@ function createId() {
 function warnStorage() {
     if (ctx.storageWarned) return;
     ctx.storageWarned = true;
-    toast('瀏覽器目前無法儲存資料（空間不足或隱私模式），關閉頁面前請先完成作答。');
+    warn('瀏覽器目前無法儲存資料（空間不足或隱私模式），關閉頁面前請先完成作答。');
 }
 function clearProgress() {
     store.remove(STORAGE_KEYS.progress);
@@ -74,7 +74,7 @@ ctx.loadBank = file => {
             if (warnings.length > 0) console.warn(`題庫 ${file} 有 ${warnings.length} 題格式不正確，已略過`, warnings);
             const bank = ctx.catalog.byFile.get(file);
             const actual = summarizeQuestions(questions);
-            if (actual.questionCount !== bank.questionCount || actual.typeCounts.saq !== bank.typeCounts.saq || actual.explanationCount !== bank.explanationCount) {
+            if (actual.questionCount !== bank.questionCount || actual.typeCounts.multiple !== bank.typeCounts.multiple || actual.typeCounts.saq !== bank.typeCounts.saq || actual.explanationCount !== bank.explanationCount) {
                 console.warn(`json/banks.json 的統計與 ${file} 實際內容不符，已改用實際內容；請執行 bun run build:banks`);
                 Object.assign(bank, actual);
             }
@@ -84,6 +84,10 @@ ctx.loadBank = file => {
         ctx.bankCache.set(file, request);
     }
     return ctx.bankCache.get(file);
+};
+ctx.bankName = (file, fallback) => {
+    const bank = ctx.catalog.byFile.get(file);
+    return bank ? bank.shortTitle : fallback;
 };
 ctx.setBank = file => {
     ctx.config.bank = file;
@@ -98,7 +102,7 @@ function confirmReplaceProgress() {
     const summary = summarize(progress);
     return confirmDialog({
         title: '要取代未完成的進度嗎？',
-        body: [`「${progress.bankTitle}」還有一份已答 ${summary.answered} / ${summary.total} 題的進度。`, '開始新的作答後，這份進度會被清除。'],
+        body: [`「${ctx.bankName(progress.bankFile, progress.bankTitle)}」還有一份已答 ${summary.answered} / ${summary.total} 題的進度。`, '開始新的作答後，這份進度會被清除。'],
         confirmLabel: '開始新的作答',
         cancelLabel: '保留進度',
         tone: 'danger'
@@ -115,7 +119,7 @@ function drillFrom(source, keys, label) {
 ctx.startFromBank = async (file, mode) => {
     const bank = ctx.catalog.byFile.get(file);
     if (!bank) {
-        toast('這個題庫已不在題庫目錄中');
+        warn('這個題庫已不在題庫目錄中');
         return;
     }
     if (!(await confirmReplaceProgress())) return;
@@ -123,7 +127,7 @@ ctx.startFromBank = async (file, mode) => {
     try {
         questions = await ctx.loadBank(file);
     } catch (error) {
-        toast(`題庫載入失敗：${error.message}`);
+        warn(`題庫載入失敗：${error.message}`);
         return;
     }
     beginSession(createSession({ bank, questions, config: { ...ctx.config, mode }, random: Math.random, now: Date.now, createId }));
@@ -137,7 +141,7 @@ ctx.discardAndRestart = async () => {
     const summary = summarize(progress);
     const confirmed = await confirmDialog({
         title: '放棄這份進度並重新開始？',
-        body: [`「${progress.bankTitle}」已作答的 ${summary.answered} 題會被清除，並以目前的設定重新出題。`],
+        body: [`「${ctx.bankName(progress.bankFile, progress.bankTitle)}」已作答的 ${summary.answered} 題會被清除，並以目前的設定重新出題。`],
         confirmLabel: '放棄並重新開始',
         cancelLabel: '取消',
         tone: 'danger'
@@ -225,6 +229,7 @@ function route(path) {
         return;
     }
     const view = views[path];
+    dismissToasts();
     if (activeView && activeView !== view) activeView.hide();
     if (path !== '/exam') ctx.session = null;
     $$('main [data-view]').forEach(section => {
@@ -292,7 +297,7 @@ async function boot() {
     router = createRouter(route);
     router.render();
 }
-setupColorScheme(store, $('[data-scheme-toggle]'));
+setupColorScheme(store, $$('[data-scheme-toggle]'));
 ['#shortcuts-dialog', '#map-sheet', '#privacy-dialog'].forEach(selector => setupDialog($(selector), { lightDismiss: true }));
 ['#confirm-dialog', '#submit-dialog'].forEach(selector => setupDialog($(selector), { lightDismiss: false }));
 $('[data-skip-link]').addEventListener('click', event => {

@@ -31,6 +31,65 @@ function make(config = {}, seed = 7) {
         createId: sequentialIds()
     });
 }
+test('隨機選項時選項圖跟著文字移動', () => {
+    const { questions: withImages } = normalizeQuestions([
+        rawQuestion(1, { optionImages: ['甲', '乙', '丙', '丁'].map((_, index) => `mark-${index}.webp`) })
+    ]);
+    const imageFor = new Map(withImages[0].options.map((option, index) => [option, withImages[0].optionImages[index]]));
+    const orders = Array.from({ length: 10 }, (_, seed) => {
+        const [question] = createSession({
+            bank,
+            questions: withImages,
+            config: { ...DEFAULT_CONFIG, shuffleOptions: true },
+            random: seededRandom(seed),
+            now: () => 0,
+            createId: sequentialIds()
+        }).questions;
+        expect(question.optionImages).toEqual(question.options.map(option => imageFor.get(option)));
+        return question.options.join('');
+    });
+    expect(new Set(orders).size).toBeGreaterThan(1);
+});
+describe('複選題', () => {
+    const { questions: multiple } = normalizeQuestions([
+        rawQuestion(1, { type: 'multiple', answer: 'ACD' }),
+        rawQuestion(2, { type: 'multiple', answer: 'AB' })
+    ]);
+    const makeMultiple = (config = {}, seed = 1) => createSession({
+        bank,
+        questions: multiple,
+        config: { ...DEFAULT_CONFIG, ...config },
+        random: seededRandom(seed),
+        now: () => 0,
+        createId: sequentialIds()
+    });
+    const textsOf = question => [...question.answer].map(letter => question.options['ABCD'.indexOf(letter)]).sort();
+    test('隨機選項後所有正確答案仍指向相同內容，且字母依序排列', () => {
+        const answers = Array.from({ length: 10 }, (_, seed) => makeMultiple({ shuffleOptions: true }, seed).questions.map((question, index) => {
+            expect(textsOf(question)).toEqual(textsOf(multiple[index]));
+            expect(question.answer).toBe([...question.answer].sort().join(''));
+            return question.answer;
+        }).join());
+        expect(new Set(answers).size).toBeGreaterThan(1);
+    });
+    test.each([
+        ['ACD', 'correct'],
+        ['AC', 'wrong'],
+        ['ABCD', 'wrong'],
+        ['B', 'wrong']
+    ])('全部選對才算答對：%s', (answer, status) => {
+        const session = makeMultiple();
+        setAnswer(session, session.questions[0], answer);
+        expect(questionStatus(session, session.questions[0])).toBe(status);
+    });
+    test('取消全部選項後視為未答', () => {
+        const session = makeMultiple();
+        setAnswer(session, session.questions[0], 'A');
+        setAnswer(session, session.questions[0], '');
+        expect(session.answers).toEqual({});
+        expect(questionStatus(session, session.questions[0])).toBe('unanswered');
+    });
+});
 describe('resolveCount', () => {
     test.each([
         [{ count: 'all' }, 11],

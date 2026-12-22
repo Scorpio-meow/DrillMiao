@@ -3,7 +3,7 @@
 [English Version](ADR-002-frontend-architecture_en.md)
 
 ## 狀態
-已接受 (Accepted)，v4.0.0 起生效。題庫白名單的實作方式取代 [ADR-001](ADR-001-local-security-validation.md) 第 1 點，其餘防禦機制沿用並延伸。
+已接受 (Accepted)，v4.0.0 起生效。題庫白名單的實作方式取代 [ADR-001](ADR-001-local-security-validation.md) 第 1 點，其餘防禦機制沿用並延伸。首頁、考試頁與結果頁的畫面配置已由 [ADR-003](ADR-003-exam-paper-interface.md) 取代。
 
 ## 上下文 (Context)
 v3.5.2 的 UI/UX 檢查發現 6 個會中斷流程的 P0 問題與 31 項 P1–P3 問題，根源集中在架構：

@@ -1,5 +1,5 @@
 import { isSafeBankFile } from './catalog.js';
-import { letterIndex, normalizeQuestions } from './bank.js';
+import { hasValidImages, isChoice, isLetterSet, isValidAnswerKey, normalizeQuestions } from './bank.js';
 export const STORAGE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 export const MAX_RECORDS = 100;
 export const SESSION_VERSION = 2;
@@ -141,21 +141,19 @@ function validateQuestion(question) {
     if (!isBoundedText(question.question, 5000, { allowEmpty: false })) return false;
     if (!isBoundedText(question.explanation, 10000)) return false;
     if (!Array.isArray(question.options)) return false;
+    if (!hasValidImages(question)) return false;
     if (question.type === 'saq') {
         return question.options.length === 0 && isBoundedText(question.answer, 5000);
     }
-    if (question.type !== 'single') return false;
+    if (!isChoice(question)) return false;
     if (question.options.length < 2 || question.options.length > 10) return false;
     if (!question.options.every(option => isBoundedText(option, 2000, { allowEmpty: false }))) return false;
-    const answerIndex = letterIndex(question.answer);
-    return typeof question.answer === 'string' && question.answer.length === 1 &&
-        answerIndex >= 0 && answerIndex < question.options.length;
+    return isValidAnswerKey(question);
 }
 function isValidAnswer(question, value) {
     if (typeof value !== 'string') return false;
     if (question.type === 'saq') return value.length <= MAX_ANSWER_LENGTH;
-    const index = letterIndex(value);
-    return value.length === 1 && index >= 0 && index < question.options.length;
+    return isLetterSet(value, question.options.length) && (question.type === 'multiple' || value.length === 1);
 }
 function isKeyList(value, byKey) {
     return Array.isArray(value) && value.length <= byKey.size &&

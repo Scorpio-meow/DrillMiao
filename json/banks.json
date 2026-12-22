@@ -12,6 +12,10 @@
     {
       "id": "management",
       "title": "專業管理與理財"
+    },
+    {
+      "id": "skills",
+      "title": "技術士技能檢定"
     }
   ],
   "banks": [
@@ -21,12 +25,13 @@
       "title": "ERP規劃師_參考題型202509_V06",
       "shortTitle": "ERP 規劃師",
       "subtitle": "參考題型 202509 V06",
-      "questionCount": 443,
+      "questionCount": 441,
       "typeCounts": {
-        "single": 443,
+        "single": 441,
+        "multiple": 0,
         "saq": 0
       },
-      "explanationCount": 443
+      "explanationCount": 441
     },
     {
       "file": "PFERP_Reference119_20240201.json",
@@ -37,6 +42,7 @@
       "questionCount": 119,
       "typeCounts": {
         "single": 119,
+        "multiple": 0,
         "saq": 0
       },
       "explanationCount": 0
@@ -50,6 +56,7 @@
       "questionCount": 45,
       "typeCounts": {
         "single": 45,
+        "multiple": 0,
         "saq": 0
       },
       "explanationCount": 45
@@ -63,6 +70,7 @@
       "questionCount": 45,
       "typeCounts": {
         "single": 45,
+        "multiple": 0,
         "saq": 0
       },
       "explanationCount": 45
@@ -76,6 +84,7 @@
       "questionCount": 35,
       "typeCounts": {
         "single": 35,
+        "multiple": 0,
         "saq": 0
       },
       "explanationCount": 35
@@ -89,6 +98,7 @@
       "questionCount": 35,
       "typeCounts": {
         "single": 35,
+        "multiple": 0,
         "saq": 0
       },
       "explanationCount": 35
@@ -102,6 +112,7 @@
       "questionCount": 35,
       "typeCounts": {
         "single": 35,
+        "multiple": 0,
         "saq": 0
       },
       "explanationCount": 35
@@ -115,6 +126,7 @@
       "questionCount": 35,
       "typeCounts": {
         "single": 35,
+        "multiple": 0,
         "saq": 0
       },
       "explanationCount": 35
@@ -128,6 +140,7 @@
       "questionCount": 50,
       "typeCounts": {
         "single": 50,
+        "multiple": 0,
         "saq": 0
       },
       "explanationCount": 50
@@ -140,6 +153,7 @@
       "questionCount": 50,
       "typeCounts": {
         "single": 50,
+        "multiple": 0,
         "saq": 0
       },
       "explanationCount": 50
@@ -152,6 +166,7 @@
       "questionCount": 151,
       "typeCounts": {
         "single": 138,
+        "multiple": 0,
         "saq": 13
       },
       "explanationCount": 0
@@ -165,9 +180,164 @@
       "questionCount": 110,
       "typeCounts": {
         "single": 110,
+        "multiple": 0,
         "saq": 0
       },
       "explanationCount": 107
+    },
+    {
+      "file": "WDA_90006_Occupational_Safety.json",
+      "group": "skills",
+      "title": "技能檢定共同科目 90006 職業安全衛生（116/01/01 起報檢者適用）",
+      "shortTitle": "共同科目 · 職業安全衛生",
+      "subtitle": "90006 · 116 年起適用",
+      "questionCount": 100,
+      "typeCounts": {
+        "single": 100,
+        "multiple": 0,
+        "saq": 0
+      },
+      "explanationCount": 99
+    },
+    {
+      "file": "WDA_90007_Work_Ethics.json",
+      "group": "skills",
+      "title": "技能檢定共同科目 90007 工作倫理與職業道德（116/01/01 起報檢者適用）",
+      "shortTitle": "共同科目 · 工作倫理",
+      "subtitle": "90007 · 116 年起適用",
+      "questionCount": 100,
+      "typeCounts": {
+        "single": 100,
+        "multiple": 0,
+        "saq": 0
+      },
+      "explanationCount": 0
+    },
+    {
+      "file": "WDA_90008_Environmental_Protection.json",
+      "group": "skills",
+      "title": "技能檢定共同科目 90008 環境保護（116/01/01 起報檢者適用）",
+      "shortTitle": "共同科目 · 環境保護",
+      "subtitle": "90008 · 116 年起適用",
+      "questionCount": 100,
+      "typeCounts": {
+        "single": 100,
+        "multiple": 0,
+        "saq": 0
+      },
+      "explanationCount": 0
+    },
+    {
+      "file": "WDA_90009_Energy_Saving.json",
+      "group": "skills",
+      "title": "技能檢定共同科目 90009 節能減碳（116/01/01 起報檢者適用）",
+      "shortTitle": "共同科目 · 節能減碳",
+      "subtitle": "90009 · 116 年起適用",
+      "questionCount": 100,
+      "typeCounts": {
+        "single": 100,
+        "multiple": 0,
+        "saq": 0
+      },
+      "explanationCount": 0
+    },
+    {
+      "file": "WDA_90011_Information_Common.json",
+      "group": "skills",
+      "title": "技能檢定共同科目 90011 資訊相關職類（116/01/01 起報檢者適用）",
+      "shortTitle": "共同科目 · 資訊",
+      "subtitle": "90011 資訊相關職類 · 116 年起適用",
+      "questionCount": 120,
+      "typeCounts": {
+        "single": 120,
+        "multiple": 0,
+        "saq": 0
+      },
+      "explanationCount": 0
+    },
+    {
+      "file": "WDA_14900_Accounting_C.json",
+      "group": "skills",
+      "title": "技能檢定 14900 會計事務丙級學科（114/07/01 起報檢者適用）",
+      "shortTitle": "會計事務丙級",
+      "subtitle": "14900 · 學科",
+      "questionCount": 762,
+      "typeCounts": {
+        "single": 762,
+        "multiple": 0,
+        "saq": 0
+      },
+      "explanationCount": 0
+    },
+    {
+      "file": "WDA_14900_Accounting_B.json",
+      "group": "skills",
+      "title": "技能檢定 14900 會計事務乙級學科（114/07/01 起報檢者適用）",
+      "shortTitle": "會計事務乙級",
+      "subtitle": "14900 · 學科",
+      "questionCount": 872,
+      "typeCounts": {
+        "single": 615,
+        "multiple": 257,
+        "saq": 0
+      },
+      "explanationCount": 0
+    },
+    {
+      "file": "WDA_20000_International_Trade_C.json",
+      "group": "skills",
+      "title": "技能檢定 20000 國貿業務丙級學科（114/01/01 起報檢者適用）",
+      "shortTitle": "國貿業務丙級",
+      "subtitle": "20000 · 學科",
+      "questionCount": 770,
+      "typeCounts": {
+        "single": 770,
+        "multiple": 0,
+        "saq": 0
+      },
+      "explanationCount": 0
+    },
+    {
+      "file": "WDA_20000_International_Trade_B.json",
+      "group": "skills",
+      "title": "技能檢定 20000 國貿業務乙級學科（114/01/01 起報檢者適用）",
+      "shortTitle": "國貿業務乙級",
+      "subtitle": "20000 · 學科",
+      "questionCount": 791,
+      "typeCounts": {
+        "single": 538,
+        "multiple": 253,
+        "saq": 0
+      },
+      "explanationCount": 0
+    },
+    {
+      "file": "WDA_11800_Computer_Software_C.json",
+      "group": "skills",
+      "title": "技能檢定 11800 電腦軟體應用丙級學科（115/01/01 起報檢者適用）",
+      "shortTitle": "電腦軟體應用丙級",
+      "subtitle": "11800 · 學科",
+      "questionCount": 748,
+      "typeCounts": {
+        "single": 748,
+        "multiple": 0,
+        "saq": 0
+      },
+      "explanationCount": 0
+    },
+    {
+      "file": "WDA_11800_Computer_Software_B.json",
+      "group": "skills",
+      "title": "技能檢定 11800 電腦軟體應用乙級學科（115/01/01 起報檢者適用）",
+      "shortTitle": "電腦軟體應用乙級",
+      "subtitle": "11800 · 學科",
+      "questionCount": 776,
+      "typeCounts": {
+        "single": 626,
+        "multiple": 150,
+        "saq": 0
+      },
+      "explanationCount": 0
     }
   ]
 }

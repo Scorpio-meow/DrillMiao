@@ -1,0 +1,1384 @@
+[
+  {
+    "id": "01-1",
+    "question": "下列何種裝置同時具備輸入與輸出單元（Unit）？",
+    "options": [
+      "A. 觸控式顯示器",
+      "B. 印表機",
+      "C. 數位板",
+      "D. 掃描器"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "01-2",
+    "question": "有關「CPU 及記憶體處理」之說明，下列何者錯誤？",
+    "options": [
+      "A. 控制單元負責指揮協調各單元運作",
+      "B. I/O 負責算術運算及邏輯運算",
+      "C. ALU 負責算術運算及邏輯運算",
+      "D. 記憶單元儲存程式指令及資料"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "01-3",
+    "question": "下列各進制數值，何者最大？",
+    "options": [
+      "A. (1.11)₁₆",
+      "B. (1.11)₁₀",
+      "C. (1.11)₈",
+      "D. (1.11)₂"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "01-4",
+    "question": "負責電腦開機時執行系統自動偵測及支援相關應用程式，具輸入輸出功能的元件為下列何者？",
+    "options": [
+      "A. DOS",
+      "B. BIOS",
+      "C. I/O",
+      "D. RAM"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "01-5",
+    "question": "在處理器中位址匯流排有 32 條，可以定出多少記憶體位址？",
+    "options": [
+      "A. 512MB",
+      "B. 1GB",
+      "C. 2GB",
+      "D. 4GB"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "01-6",
+    "question": "下列何者屬於揮發性記憶體？",
+    "options": [
+      "A. Hard Disk",
+      "B. Flash Memory",
+      "C. ROM",
+      "D. RAM"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "01-7",
+    "question": "電腦五大單元（Unit）中，下列何者為負責解碼指令的單元？",
+    "options": [
+      "A. 輸入單元",
+      "B. 控制單元",
+      "C. 算術邏輯單元",
+      "D. 記憶單元"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "01-8",
+    "question": "下列技術何者為將一個處理器模擬成多個邏輯處理器，以提升程式執行之效能？",
+    "options": [
+      "A. 超執行緒（Hyper Thread）",
+      "B. 雙核心（Dual Core）",
+      "C. 超純量（Super Scalar）",
+      "D. 單指令多資料（Single Instruction Multiple Data）"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "01-9",
+    "question": "有關記憶體之敘述，下列何者錯誤？",
+    "options": [
+      "A. CPU 中的暫存器執行速度比主記憶體快",
+      "B. 快取磁碟（Disk Cache）是利用記憶體中的快取記憶體（Cache Memory）來存放資料",
+      "C. 在系統軟體中，透過軟體與輔助儲存體來擴展主記憶體容量，使數個大型程式得以同時放在主記憶體內執行的技術是虛擬記憶體（Virtual Memory）",
+      "D. 個人電腦上大都有 Level 1（L1）及 Level 2（L2）快取記憶體（Cache Memory），其中 L1 快取的速度較快，但容量較小"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "01-10",
+    "question": "有關電腦衡量單位之敘述，下列何者錯誤？",
+    "options": [
+      "A. 衡量印表機解析度的單位是 DPI（Dots Per Inch）",
+      "B. CPU 處理速度的單位為 MIPS（Million Instructions Per Second）",
+      "C. 衡量雷射印表機列印速度的單位是 PPM（Pages Per Minute）",
+      "D. 通訊線路傳輸速率的單位是 BPS（Bytes Per Second）"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "01-11",
+    "question": "有關電腦儲存資料所需記憶體的大小排序，下列何者正確？",
+    "options": [
+      "A. 1TB＞1GB＞1MB＞1KB",
+      "B. 1KB＞1GB＞1MB＞1TB",
+      "C. 1GB＞1MB＞1TB＞1KB",
+      "D. 1TB＞1KB＞1MB＞1GB"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "01-12",
+    "question": "下列何者為旗標暫存器（Flag Register）之功能？",
+    "options": [
+      "A. 存放 CPU 運算後的各種狀態",
+      "B. 暫存常用的程式指令",
+      "C. 暫存正要被執行的指令",
+      "D. 存放指令在主記憶體的位址"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "01-13",
+    "question": "有 A、B 兩個大小相同的檔案，A 檔案儲存在硬碟連續的位置，而 B 檔案儲存在硬碟分散的位置，因此 A 檔案的存取時間比 B 檔案少，下列何者為主要影響因素？",
+    "options": [
+      "A. CPU 執行時間（Execution Time）",
+      "B. 記憶體存取時間（Memory Access Time）",
+      "C. 傳送時間（Transfer Time）",
+      "D. 搜尋時間（Seek Time）"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "01-14",
+    "question": "有關資料容量的表示，下列何者錯誤？",
+    "options": [
+      "A. 1KB=2¹⁰Bytes",
+      "B. 1MB=2¹⁰TB",
+      "C. 1GB=2³⁰Bytes",
+      "D. 1TB=2¹⁰ GB"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "01-15",
+    "question": "下列何種匯流排之寬度是決定 CPU 可支援的最大記憶體空間？",
+    "options": [
+      "A. 記憶匯流排",
+      "B. 位址匯流排",
+      "C. 資料匯流排",
+      "D. 控制匯流排"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "01-16",
+    "question": "下列何者為 RAID（Redundant Array of Independent Disks）技術之主要用途？",
+    "options": [
+      "A. 儲存資料",
+      "B. 傳輸資料",
+      "C. 播放音樂",
+      "D. 播放影片"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "01-17",
+    "question": "硬碟之轉速會影響磁碟機在讀取檔案時所需花的何種時間？",
+    "options": [
+      "A. 旋轉延遲（Rotational Latency）",
+      "B. 尋找時間（Seek Time）",
+      "C. 資料傳輸（Transfer Time）",
+      "D. 磁頭切換（Head Switching）"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "01-18",
+    "question": "微處理器與外部連接之各種訊號匯流排，何者具有雙向流通性？",
+    "options": [
+      "A. 控制匯流排",
+      "B. 狀態匯流排",
+      "C. 資料匯流排",
+      "D. 位址匯流排"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "01-19",
+    "question": "下列何者是「美國標準資訊交換碼」的簡稱？",
+    "options": [
+      "A. IEEE",
+      "B. CNS",
+      "C. ASCII",
+      "D. ISO"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "01-20",
+    "question": "內建於中央處理器（CPU）做為 CPU 暫存資料，以提升電腦的效能為下列何者？",
+    "options": [
+      "A. 快取記憶體（Cache）",
+      "B. 快閃記憶體（Flash Memory）",
+      "C. 靜態隨機存取記憶體（SRAM）",
+      "D. 動態隨機存取記憶體（DRAM）"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "02-1",
+    "question": "下列何者為制定網際網路（Internet）相關標準之機構？",
+    "options": [
+      "A. IETF",
+      "B. IEEE",
+      "C. ANSI",
+      "D. ISO"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "02-2",
+    "question": "有關網際網路之敘述，下列何者錯誤？",
+    "options": [
+      "A. IPv4 之子網路與 IPv6 之子網路只要兩端直接以傳輸線相連即可互相傳送資料",
+      "B. IPv4 之位址可以被轉化為 IPv6 之位址",
+      "C. IPv6 之位址有 128 位元",
+      "D. IPv4 之位址有 32 位元"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "02-3",
+    "question": "在 OSI（Open System Interconnection）通信協定中，電子郵件之服務屬於下列哪一層？",
+    "options": [
+      "A. 傳送層（Transport Layer）",
+      "B. 交談層（Session Layer）",
+      "C. 表示層（Presentation Layer）",
+      "D. 應用層（Application Layer）"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "02-4",
+    "question": "有關藍牙（Bluetooth）技術特性之敘述，下列何者正確？",
+    "options": [
+      "A. 直線傳輸距離可達數十公里",
+      "B. 高功耗",
+      "C. 使用 2.4GHz 頻段",
+      "D. 傳輸速率約為 1Gbps"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "02-5",
+    "question": "有關網際網路協定之敘述，下列何者錯誤？",
+    "options": [
+      "A. TCP 是一種可靠傳輸",
+      "B. HTTP 是一種安全性的傳輸",
+      "C. HTTP 使用 TCP 來傳輸資料",
+      "D. UDP 是一種不可靠傳輸"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "02-6",
+    "question": "下列何者是較為安全的加密傳輸協定？",
+    "options": [
+      "A. SSH",
+      "B. HTTP",
+      "C. FTP",
+      "D. SMTP"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "02-7",
+    "question": "物聯網（IoT）通訊物件通常具備移動性，為支援這樣的通訊特性，需求的網路技術主要為下列何者？",
+    "options": [
+      "A. 分散式運算",
+      "B. 網格運算",
+      "C. 跨網域運算能力",
+      "D. 物件動態連結"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "02-8",
+    "question": "若電腦教室內的電腦皆以雙絞線連結至某一台集線器上，此種網路架構為下列何者？",
+    "options": [
+      "A. 星狀拓樸",
+      "B. 環狀拓樸",
+      "C. 匯流排拓樸",
+      "D. 網狀拓樸"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "02-9",
+    "question": "下列設備，何者可以讓我們在只有一個 IP 的狀況下，提供多部電腦上網？",
+    "options": [
+      "A. 集線器（Hub）",
+      "B. IP 分享器",
+      "C. 橋接器（Bridge）",
+      "D. 數據機（Modem）"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "02-10",
+    "question": "下列何種電腦通訊傳輸媒體之傳輸速度最快？",
+    "options": [
+      "A. 同軸電纜",
+      "B. 雙絞線",
+      "C. 電話線",
+      "D. 光纖"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "02-11",
+    "question": "下列何者為真實的 MAC（Media Access Control）位址？",
+    "options": [
+      "A. 00:05:J6:0D:91:K1",
+      "B. 10.0.0.1-255.255.255.0",
+      "C. 00:05:J6:0D:91:B1",
+      "D. 00:D0:A0:5C:C1:B5"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "02-12",
+    "question": "下列何種 IEEE Wireless LAN 標準的傳輸速率最低？",
+    "options": [
+      "A. 802.11ax",
+      "B. 802.11be",
+      "C. 802.11g",
+      "D. 802.11n"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "02-13",
+    "question": "NAT（Network Address Translation）之用途為下列何者？",
+    "options": [
+      "A. 電腦主機與 IP 位址的轉換",
+      "B. IP 位址轉換為實體位址",
+      "C. 組織內部私有 IP 位址與網際網路合法 IP 位址的轉換",
+      "D. 封包轉送路徑選擇"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "02-14",
+    "question": "下列何種服務可將 Domain Name 對應為 IP 位址？",
+    "options": [
+      "A. WINS",
+      "B. DNS",
+      "C. DHCP",
+      "D. Proxy"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "02-15",
+    "question": "有關 xxx@abc.edu.tw 之敘述，下列何者錯誤？",
+    "options": [
+      "A. 它代表一個電子郵件地址",
+      "B. 若為了方便，可以省略@",
+      "C. xxx 代表一個電子郵件帳號",
+      "D. abc.edu.tw 代表某個電子郵件伺服器"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "02-16",
+    "question": "根據美國國家標準與技術研究院（NIST）對雲端的定義，下列何者「不是」雲端運算（Cloud Computing）之服務模式？",
+    "options": [
+      "A. 內容即服務（Content as a Service, CaaS）",
+      "B. 基礎架構即服務（Infrastructure as a Service, IaaS）",
+      "C. 平台即服務（Platform as a Service, PaaS）",
+      "D. 軟體即服務（Software as a Service, SaaS）"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "02-17",
+    "question": "下列何者為「B2C」電子商務之交易模式？",
+    "options": [
+      "A. 公司對公司",
+      "B. 客戶對公司",
+      "C. 客戶對客戶",
+      "D. 公司對客戶"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "02-18",
+    "question": "IPv6 網際網路上的 IP address，每個 IP address 總共有幾個位元組？",
+    "options": [
+      "A. 4 Bytes",
+      "B. 8 Bytes",
+      "C. 16 Bytes",
+      "D. 20 Bytes"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "02-19",
+    "question": "有關乙太網路（Ethernet）之敘述，下列何者錯誤？",
+    "options": [
+      "A. 是一種區域網路",
+      "B. 採用 CSMA/CD 的通訊協定",
+      "C. 網路長度可至 2500 公尺",
+      "D. 傳送時不保證服務品質"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "02-20",
+    "question": "下列何者為正確的 Internet 服務及相對應的預設通訊埠？",
+    "options": [
+      "A. TELNET：21",
+      "B. FTP：23",
+      "C. SMTP：25",
+      "D. HTTP：82"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "03-1",
+    "question": "有關使用直譯程式（Interpreter）將程式翻譯成機器語言，下列敘述何者正確？",
+    "options": [
+      "A. 直譯程式（Interpreter）與編譯程式（Compiler）翻譯方式一樣",
+      "B. 直譯程式每次轉譯一行指令後即執行",
+      "C. 直譯程式先執行再翻譯成目的程式",
+      "D. 直譯程式先翻譯成目的程式，再執行之"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "03-2",
+    "question": "編譯程式（Compiler）將高階語言翻譯至可執行的過程中，下列何者為連結程式（Linker）負責連結之標的？",
+    "options": [
+      "A. 目的程式與所需之副程式",
+      "B. 原始程式與目的程式",
+      "C. 副程式與可執行程式",
+      "D. 原始程式與可執行程式"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "03-3",
+    "question": "下列何者不是智慧型行動裝置使用之作業系統？",
+    "options": [
+      "A. iOS",
+      "B. Android OS",
+      "C. Windows Phone OS",
+      "D. UNIX OS"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "03-4",
+    "question": "下列何者為開放手機聯盟（Open Handset Alliance）領導與開發之行動作業系統？",
+    "options": [
+      "A. iOS",
+      "B. Android OS",
+      "C. Windows Phone OS",
+      "D. Chrome OS"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "03-5",
+    "question": "下列何者「不是」多人多工之作業系統？",
+    "options": [
+      "A. Linux",
+      "B. Solaris",
+      "C. MS-DOS",
+      "D. Windows Server"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "03-6",
+    "question": "下列何者為 Linux 作業系統之「系統管理者」的預設帳號？",
+    "options": [
+      "A. administrator",
+      "B. manager",
+      "C. root",
+      "D. supervisor"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "03-7",
+    "question": "Windows 登入時若鍵入的密碼「大小寫不正確」，會導致下列何種結果？",
+    "options": [
+      "A. 仍可以進入 Windows",
+      "B. 進入 Windows 的安全模式",
+      "C. 要求重新輸入密碼",
+      "D. Windows 將先關閉，並重新開機"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "03-8",
+    "question": "利用硬碟空間來解決主記憶體空間之不足，為下列何種技術？",
+    "options": [
+      "A. 分時技術(Time Sharing)",
+      "B. 同步記憶體(Concurrent Memory)",
+      "C. 虛擬記憶體(Virtual Memory)",
+      "D. 多工技術(Multitasking)"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "03-9",
+    "question": "電腦中負責資源管理的軟體為下列何者？",
+    "options": [
+      "A. 編譯程式 （Compiler）",
+      "B. 公用程式 （Utility）",
+      "C. 應用程式 （Application）",
+      "D. 作業系統 （Operating System）"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "03-10",
+    "question": "下列何者為 Linux 系統所採用的檔案系統？",
+    "options": [
+      "A. NTFS",
+      "B. XFS",
+      "C. APFS",
+      "D. exFAT"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "04-1",
+    "question": "下列流程圖所對應的 C/C++程式之指令為何？",
+    "image": {
+      "file": "wda-90011-04-01.webp",
+      "alt": "流程圖：箭頭往下進入方框，再往下到菱形判斷；菱形的「真」往上接回方框之前，「假」往下離開"
+    },
+    "options": [
+      "A. do...while",
+      "B. while",
+      "C. switch...case",
+      "D. if...then...else"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "04-2",
+    "question": "下列流程圖所對應的 Python 指令為何？",
+    "image": {
+      "file": "wda-90011-04-02.webp",
+      "alt": "流程圖：箭頭往下到菱形判斷，「真」往左到一個方框，「假」往右到另一個方框，兩個方框再合併往下離開"
+    },
+    "options": [
+      "A. do...while",
+      "B. while",
+      "C. switch...case",
+      "D. if...else"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "04-3",
+    "question": "下列流程圖所對應的 Python 指令為何？",
+    "image": {
+      "file": "wda-90011-04-03.webp",
+      "alt": "流程圖：箭頭往下到菱形判斷；「真」往下到方框，再從方框往上接回菱形之前；「假」往左離開；方框下方另有一個往下的箭頭"
+    },
+    "options": [
+      "A. do...while",
+      "B. while",
+      "C. switch...case",
+      "D. if...then...else"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "04-4",
+    "question": "下列流程圖所對應的 C/C++程式為何？",
+    "image": {
+      "file": "wda-90011-04-04.webp",
+      "alt": "流程圖：先判斷 X>3，「真」執行 PRINT A，「假」執行 PRINT B，兩邊合併後執行 X=X+1"
+    },
+    "optionImages": [
+      "wda-90011-04-04-1.webp",
+      "wda-90011-04-04-2.webp",
+      "wda-90011-04-04-3.webp",
+      "wda-90011-04-04-4.webp"
+    ],
+    "options": [
+      "A. X>3? cout<<B:cout<<A; X=X+1",
+      "B. if (X>3) cout<<A; else cout<<B; X=X+1;",
+      "C. switch(X) { case 1: cout<<A; case 2: cout<<A; case 3: cout<<A; default: cout<<B;",
+      "D. while (X>3) cout<<A; cout<<B; X=X+1;"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "04-5",
+    "question": "下列 C/C++程式片段之敘述，何者正確？",
+    "image": {
+      "file": "wda-90011-04-05.webp",
+      "alt": "int a,b,c;\ncin>>a;\ncin>>b;\nc=a;\nif(b>c)\n    c=b;\ncout<<\"the output is:\"<<c;"
+    },
+    "options": [
+      "A. 輸入三個變數",
+      "B. 找出輸入數值最小值",
+      "C. 找出輸入數值最大值",
+      "D. 輸出結果為 the output is:c"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "04-6",
+    "question": "下列何者「不是」C/C++語言基本資料型態？",
+    "options": [
+      "A. void",
+      "B. int",
+      "C. main",
+      "D. char"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "04-7",
+    "question": "下列何者在 C/C++語言中視為 false？",
+    "options": [
+      "A. -100",
+      "B. -1",
+      "C. 0",
+      "D. 1"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "04-8",
+    "question": "有關 C/C++語言中變數及常數之敘述，下列何者錯誤？",
+    "options": [
+      "A. 變數用來存放資料，以利程式執行，可以是整數、浮點、字串的資料型態",
+      "B. 程式中可以操作、改變變數的值",
+      "C. 常數存放固定數值，可以是整數、浮點、字串的資料型態",
+      "D. 程式中可以操作、改變常數值"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "04-9",
+    "question": "下列 C/C++程式片段，下列敘述何者正確？",
+    "image": {
+      "file": "wda-90011-04-09.webp",
+      "alt": "While (sum <= 1000)\n    sum = sum + 30;"
+    },
+    "options": [
+      "A. 小括號應該改成大括號",
+      "B. sum = sum +30; 必須使用大括號括起來",
+      "C. While 應該改成 while",
+      "D. While( sum ＜=1000 )之後應該要有分號"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "04-10",
+    "question": "有關 Python 程式之結構控制語法，下列何者正確？",
+    "options": [
+      "A. while (x＞0) do y=5",
+      "B. for x in range(5) y=5",
+      "C. while (x＞0): y=5",
+      "D. do {y=5} while (x>0)"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "04-11",
+    "question": "C/C++ 語言指令 switch 的流程控制變數「不可以」使用何種資料型態？",
+    "options": [
+      "A. char",
+      "B. int",
+      "C. byte",
+      "D. double"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "04-12",
+    "question": "C/C++ 語言中限定一個主體區塊，應使用下列何種符號？",
+    "options": [
+      "A. ( )",
+      "B. /* */",
+      "C. \" \"",
+      "D. { }"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "04-13",
+    "question": "下列 C/C++程式片段，輸出結果何者正確？",
+    "image": {
+      "file": "wda-90011-04-13.webp",
+      "alt": "int x = 3;\nint a[] = {1,2,3,4};\nint *z;\nz = a;\nz = z + x;\ncout << *z << \"\\n\";"
+    },
+    "options": [
+      "A. 1",
+      "B. 2",
+      "C. 3",
+      "D. 4"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "04-14",
+    "question": "下列 Python 程式之片段，其輸出結果為何？",
+    "image": {
+      "file": "wda-90011-04-14.webp",
+      "alt": "sum=0\nfor i in range(1, 20, 3):\n  sum=sum+i\nprint(\"總和=\", sum)"
+    },
+    "options": [
+      "A. 總和=210",
+      "B. 63",
+      "C. 總和=70",
+      "D. 20"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "04-15",
+    "question": "下列 C/C++程式片段，若 x=2，則 y 值為何？",
+    "image": {
+      "file": "wda-90011-04-15.webp",
+      "alt": "int y = !(12 < 5 || 3 <= 5 && 3 > x) ? 7 : 9;"
+    },
+    "options": [
+      "A. 2",
+      "B. 3",
+      "C. 7",
+      "D. 9"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "04-16",
+    "question": "下列 C/C++程式片段，其 x 之輸出結果何者正確？",
+    "image": {
+      "file": "wda-90011-04-16.webp",
+      "alt": "int x;\nx = (5 <= 3 && 'A' < 'F') ? 3 : 4"
+    },
+    "options": [
+      "A. 2",
+      "B. 3",
+      "C. 4",
+      "D. 5"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "04-17",
+    "question": "下列 C/C++程式片段，執行後 x 值為何？",
+    "image": {
+      "file": "wda-90011-04-17.webp",
+      "alt": "int a=0, b=0, c=0;\nint x=(a<b+4);"
+    },
+    "options": [
+      "A. 0",
+      "B. 1",
+      "C. 2",
+      "D. 3"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "04-18",
+    "question": "下列 C/C++程式片段，f(8, 3)輸出為何？",
+    "image": {
+      "file": "wda-90011-04-18.webp",
+      "alt": "int f(int x, int y) {\n    if (x == y) return 0;\n    else return f(x-1, y) + 1;\n}"
+    },
+    "options": [
+      "A. 3",
+      "B. 5",
+      "C. 8",
+      "D. 11"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "04-19",
+    "question": "下列 C/C++程式，何者敘述正確？",
+    "image": {
+      "file": "wda-90011-04-19.webp",
+      "alt": "for (i=0;i<=m-1;i++){\n    for (j=0;j<=p-1;j++){\n        c[i][j]=0;\n        for (k=0;k<=n-1;k++){\n            c[i][j]=c[i][j]+a[i][k]*b[k][j];\n        }\n    }\n}"
+    },
+    "options": [
+      "A. 將 a 及 b 兩矩陣相加後，儲存至 c 矩陣",
+      "B. 若 a[2][2]={{1, 2}, {3, 4}}及 b[2][2]= {{1,0},{2,-3}}，執行結束後 c[2][2]= {{5,6}, {11,12}}",
+      "C. 若 a 及 b 均為 2x2 矩陣，最內層 for 迴圈執行 8 次",
+      "D. 若 a 及 b 均為 2x2 矩陣，最外層 for 迴圈執行 4 次"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "04-20",
+    "question": "下列 C/C++程式片段，何者敘述錯誤？",
+    "image": {
+      "file": "wda-90011-04-20.webp",
+      "alt": "x1=2;y1=4;\nx2=6;y2=8;\na=y2-y1;\nb=x2-x1;\nc=-a*x1+b*y1;\ncout<<a<<\"x+\"<<-b<<\"y+\"<<c<<\"=0\";"
+    },
+    "options": [
+      "A. 程式輸出為 4x+-4y+8=0",
+      "B. 若(x1,x2)及(y1,y2)視為兩個二維平面座標，程式功能為計算直線方程式",
+      "C. 若(x1,x2)及(y1,y2)視為兩個二維平面座標，則直線方程式的斜率為-4/3",
+      "D. 若(x1,x2),(y1,y2)及(3,5)視為三個二維平面座標，則會構成一個直角三角形"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "05-1",
+    "question": "下列何者不是建立及應用機器學習方法中重要的步驟?",
+    "options": [
+      "A. 收集完整資料集",
+      "B. 建立學習模型",
+      "C. 評估效能指標",
+      "D. 風險評估"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "05-2",
+    "question": "下列何者為機器學習方法中，利用已知資料的特徵向量（Feature Vector）及標籤類別（Labeling Vector）來進行學習？",
+    "options": [
+      "A. 監督式學習（Supervised Learning）",
+      "B. 非監督式學習（Unsupervised Learning）",
+      "C. 修補學習（Patch Learning）",
+      "D. 增強式學習（Reinforcement Learning）"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "05-3",
+    "question": "下列何者為常見的機器學習模型？",
+    "options": [
+      "A. 動態規劃（Dynamic Programming）",
+      "B. 支持向量機（Support Vector Machine）",
+      "C. 貪婪（Greedy）",
+      "D. 分治（Divide and Conquer）"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "05-4",
+    "question": "在機器學習方法中，影響決策樹（Decision Tree）準確度最有可能的原因為下列何者？",
+    "options": [
+      "A. 離散型資料（Discrete Data）",
+      "B. 特徵數量（Feature Number）",
+      "C. 非大數據資料",
+      "D. 資料不完整"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "05-5",
+    "question": "在機器學習方法中，資料在訓練時預測模型準確度很高，但在測試時準確度不佳的原因為下列何者？",
+    "options": [
+      "A. 過度訓練（Over Training）",
+      "B. 訓練不足（Under Training）",
+      "C. 過度擬合（Over Fitting）",
+      "D. 擬合不足（Under Fitting）"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "05-6",
+    "question": "在機器學習的資料前處理（Data Preprocessing）中，將數值資料轉換至標準值區間的方法為下列何者？",
+    "options": [
+      "A. 合併（Binning）",
+      "B. 正規化（Normalization）",
+      "C. y 資料遺漏值處理（Data Imputation）",
+      "D. 獨熱編碼（One Hot Encoding）"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "05-7",
+    "question": "在機器學習方法中，評估分類模型準確度的重要因子為下列何者？",
+    "options": [
+      "A. 混淆矩陣（Confusion Matrix）",
+      "B. 特徵向量（Feature Vector）",
+      "C. 加解密機制（Data Encryption and Decryption）",
+      "D. 複雜度計算（Complexity Computation）"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "05-8",
+    "question": "在機器學習方法中，計算預測模型靈敏度（Sensitivity）的因子為下列何者？",
+    "options": [
+      "A. 真陽性（True Positive, TP）及偽陽性（False Positive, FP）",
+      "B. 真陽性（True Positive, TP）及偽陰性（False Negative, FN）",
+      "C. 真陰性（True Negative, TN）及偽陽性（False Positive, FP）",
+      "D. 真陰性（True Negative, TN）及偽陰性（False Negative, FN）"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "05-9",
+    "question": "在深度學習方法（Deep Learning）中常用的學習模型為下列何者？",
+    "options": [
+      "A. k-近鄰（k-Nearest Neighbors）演算法",
+      "B. 基因演算法（Genetic Algorithm）",
+      "C. 卷積類神經網路（Convolutional Neural Networks）",
+      "D. 倒傳遞類神經網路（Backpropagation Neural Networks）"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "05-10",
+    "question": "在深度學習方法中，生成對抗網路（Generative Adversarial Networks, GANs）中必須同時使用的兩個模型為下列何者？",
+    "options": [
+      "A. 混合器（Mixer）與比較器（Comparator）",
+      "B. 編碼器（Encoder）及解碼器（Decoder）",
+      "C. 生成器（Generator）及鑑別器（Discriminator）",
+      "D. 等化器（Equalizer）及干擾器（Jammer）"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "05-11",
+    "question": "下列何者不是構成規則式專家系統（Rule-based Expert Systems）之基本元件？",
+    "options": [
+      "A. 知識庫（Knowledge Base）",
+      "B. 推論引擎（Inference Engine）",
+      "C. 工作記憶體（Working Memory）",
+      "D. 存取控制（Access Control）"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "05-12",
+    "question": "在機器學習中，利用非監督式學習（Unsupervised Learning）將相似資料歸在同一個分組的方法為下列何者？",
+    "options": [
+      "A. 分類（Classification）",
+      "B. 分群（Clustering）",
+      "C. 鑑別（Discrimination）",
+      "D. 授權（Authorization）"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "05-13",
+    "question": "在機器學習中，利用監督式學習（Supervised Learning）將指定標籤（Labeling）給未知類別資料的方法？",
+    "options": [
+      "A. 分類（Classification）",
+      "B. 分群（Clustering）",
+      "C. 鑑別（Discrimination）",
+      "D. 授權（Authorization）"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "05-14",
+    "question": "下列何者為「人工智慧」之英文簡稱?",
+    "options": [
+      "A. ML",
+      "B. DL",
+      "C. AI",
+      "D. KI"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "05-15",
+    "question": "下列何者為「圖型處理器」之英文簡稱?",
+    "options": [
+      "A. CPU",
+      "B. GPU",
+      "C. TPU",
+      "D. GNU"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "05-16",
+    "question": "在機器學習的子領域中，「在訓練過程中，透過以獎勵方式來強化機器的行為，並強調與環境間的互動，以取得最大的預期利益為行動方式」的技術特徵是屬於下列哪一種學習？",
+    "options": [
+      "A. 監督式學習（Supervised Learning）",
+      "B. 非監督式學習（Unsupervised Learning）",
+      "C. 半監督式學習（Semi-supervised Learning）",
+      "D. 增強式學習（Reinforcement Learning）"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "05-17",
+    "question": "在機器學習中，屬於監督式學習的技術範疇為下列何者？",
+    "options": [
+      "A. K-平均分群（K-means Clustering）",
+      "B. DBSCAN 分群（DBS Clustering）",
+      "C. 階層式分群（Hierarchical Clustering）",
+      "D. 迴歸（Regression）"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "05-18",
+    "question": "在機器學習中，屬於非監督式學習的技術範疇為下列何者？",
+    "options": [
+      "A. K-平均分群（K-means Clustering）",
+      "B. 迴歸（Regression）",
+      "C. 決策樹（Decision Tree）",
+      "D. 隨機森林（Random Forest）"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "05-19",
+    "question": "在人工智慧的技術領域中，「讓電腦能理解人類的語言，並藉由分析詞意與詞句之間的關係，我們可在網路搜尋時，找到與搜尋之關鍵字詞最相關的資料」之技術特徵為下列何者？",
+    "options": [
+      "A. 機器學習",
+      "B. 深度學習",
+      "C. 自然語言處理",
+      "D. 大數據處理"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "05-20",
+    "question": "針對「人工智慧」的「神經網路」之敘述，下列何者錯誤？",
+    "options": [
+      "A. 樣本（Sample）是用來訓練神經網路的資料集",
+      "B. 標籤（Label）是每一個樣本對應的預測值",
+      "C. 樣本與標籤具有不同維度的張量（Tensor）",
+      "D. 每一層神經網路中可以包括許多的神經元（Neuron），也可以只有 1 個神經元"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-1",
+    "question": "有關電腦犯罪之敘述，下列何者「不正確」？",
+    "options": [
+      "A. 犯罪容易察覺",
+      "B. 採用手法較隱藏",
+      "C. 高技術性的犯罪活動",
+      "D. 與一般傳統犯罪活動不同"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "06-2",
+    "question": "受僱來嘗試利用各種方法入侵系統，以發覺系統弱點的技術人員為下列何者？",
+    "options": [
+      "A. 黑帽駭客（Black Hat Hacker）",
+      "B. 白帽駭客（White Hat Hacker）",
+      "C. 電腦蒐證（Collection of Evidence）專家",
+      "D. 密碼學（Cryptography）專家"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-3",
+    "question": "有關對稱性加密法與非對稱性加密法的比較之敘述，下列何者「不正確」？",
+    "options": [
+      "A. 對稱性加密法速度較快",
+      "B. 非對稱性加密法安全性較高",
+      "C. RSA 屬於對稱性加密法",
+      "D. 使用非對稱性加密法時，每個人各自擁有一對公開金匙與祕密金匙，欲提供認證性時，使用者將資料用自己的祕密金匙加密送給對方，對方再用相對的公開金匙解密"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "06-4",
+    "question": "下列何種入侵偵測系統（Intrusion Detection Systems）是利用特徵（Signature）資料庫及事件比對方式，以偵測可能的攻擊或事件異常？",
+    "options": [
+      "A. 主機導向（Host-Based）",
+      "B. 網路導向（Network-Based）",
+      "C. 知識導向（Knowledge-Based）",
+      "D. 行為導向（Behavior-Based）"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "06-5",
+    "question": "下列何種網路攻擊手法是藉由傳遞大量封包至伺服器，導致目標電腦的網路或系統資源耗盡，服務暫時中斷或停止，使其正常用戶無法存取？",
+    "options": [
+      "A. 偷窺（Sniffers）",
+      "B. 欺騙（Spoofing）",
+      "C. 垃圾訊息（Spamming）",
+      "D. 阻斷服務（Denial of Service）"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "06-6",
+    "question": "下列何種網路攻擊手法是利用假節點號碼取代有效來源或目的 IP 位址之行為？",
+    "options": [
+      "A. 偷窺（Sniffers）",
+      "B. 欺騙（Spoofing）",
+      "C. 垃圾資訊（Spamming）",
+      "D. 阻斷服務（Denial of Service）"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-7",
+    "question": "有關數位簽章之敘述，下列何者「不正確」？",
+    "options": [
+      "A. 可提供資料傳輸的安全性",
+      "B. 可提供認證",
+      "C. 有利於電子商務之推動",
+      "D. 可加速資料傳輸"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "06-8",
+    "question": "可正確且及時將資料庫複製於異地之資料庫復原方法為下列何者？",
+    "options": [
+      "A. 異動紀錄（Transaction Logging）",
+      "B. 遠端日誌（Remote Journaling）",
+      "C. 電子防護（Electronic Vaulting）",
+      "D. 遠端複本（Remote Mirroring）"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "06-9",
+    "question": "有關重要的電腦系統如醫療系統、航空管制系統、戰情管制系統及捷運系統，在設計時通常會考慮當機的回復問題。下列何種方式是一般最常用的做法？",
+    "options": [
+      "A. 隨時準備當機時，立即回復人工作業，並時常加以演習",
+      "B. 裝設自動控制溫度及防災設備，最重要應有 UPS 不斷電配備",
+      "C. 同時裝設兩套或多套系統，以俾應變當機時之轉換運作",
+      "D. 與同機型之電腦使用單位或電腦中心訂立應變時之支援合約，以便屆時作支援作業"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "06-10",
+    "question": "有關資料保護措施，下列敘述何者「不正確」？",
+    "options": [
+      "A. 定期備份資料庫",
+      "B. 機密檔案由專人保管",
+      "C. 留下重要資料的使用紀錄",
+      "D. 資料檔案與備份檔案保存在同一磁碟機"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "06-11",
+    "question": "有關資訊系統安全措施，下列敘述何者「不正確」？",
+    "options": [
+      "A. 加密保護機密資料",
+      "B. 系統管理者統一保管使用者密碼",
+      "C. 使用者不定期更改密碼",
+      "D. 網路公用檔案設定成「唯讀」"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-12",
+    "question": "下列何者「不是」資訊安全所考慮的事項？",
+    "options": [
+      "A. 確保資訊內容的機密性，避免被別人偷窺",
+      "B. 電腦執行速度",
+      "C. 定期做資料備份",
+      "D. 確保資料內容的完整性，防止資訊被竄改"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-13",
+    "question": "下列何者「不是」數位簽名的功能？",
+    "options": [
+      "A. 證明信件的來源",
+      "B. 做為信件分類之用",
+      "C. 可檢測信件是否遭竄改",
+      "D. 發信人無法否認曾發過信件"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-14",
+    "question": "在網際網路應用程式服務中，防火牆是一項確保資訊安全的裝置，下列何者「不是」防火牆檢查的對象？",
+    "options": [
+      "A. 埠號（Port Number）",
+      "B. 資料內容",
+      "C. 來源端主機位址",
+      "D. 目的端主機位址"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-15",
+    "question": "下列何種網路攻擊行為係假冒公司之名義發送偽造的網站連結，以騙取使用者登入並盜取個人資料？",
+    "options": [
+      "A. 郵件炸彈",
+      "B. 網路釣魚",
+      "C. 阻絕攻擊",
+      "D. 網路謠言"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-16",
+    "question": "下列何種密碼設定較安全？",
+    "options": [
+      "A. 初始密碼如 9999",
+      "B. 固定密碼如生日",
+      "C. 隨機亂碼",
+      "D. 英文名字"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "06-17",
+    "question": "有關資訊安全之概念，下列何者「不正確」？",
+    "options": [
+      "A. 將檔案資料設定密碼保護，只有擁有密碼的人才能使用",
+      "B. 將檔案資料設定存取權限，例如允許讀取，不准寫入",
+      "C. 將檔案資料設定成公開，任何人都可以使用",
+      "D. 將檔案資料備份，以備檔案資料被破壞時，可以回存"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "06-18",
+    "question": "下列何種技術可用來過濾並防止網際網路中未經認可的資料進入內部，以維護個人電腦或區域網路的安全？",
+    "options": [
+      "A. 防火牆",
+      "B. 防毒掃描",
+      "C. 網路流量控制",
+      "D. 位址解析"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "06-19",
+    "question": "網站的網址以「https://」開始，表示該網站具有何種機制？",
+    "options": [
+      "A. 使用 SET 安全機制",
+      "B. 使用 SSL 安全機制",
+      "C. 使用 Small Business 機制",
+      "D. 使用 XOOPS 架設機制"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-20",
+    "question": "資訊安全定義之完整性（Integrity）係指文件經傳送或儲存過程中，必須證明其內容並未遭到竄改或偽造。下列何者「不是」完整性所涵蓋之範圍？",
+    "options": [
+      "A. 可歸責性（Accountability）",
+      "B. 鑑別性（Authenticity）",
+      "C. 不可否認性（Non-Repudiation）",
+      "D. 可靠性（Reliability）"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "06-21",
+    "question": "「設備防竊、門禁管制及防止破壞設備」是屬於下列何種資訊安全之要求？",
+    "options": [
+      "A. 實體安全",
+      "B. 資料安全",
+      "C. 程式安全",
+      "D. 系統安全"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "06-22",
+    "question": "「將資料定期備份」是屬於下列何種資訊安全之特性？",
+    "options": [
+      "A. 可用性",
+      "B. 完整性",
+      "C. 機密性",
+      "D. 不可否認性"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "06-23",
+    "question": "有關非對稱式加解密演算法之敘述，下列何者「不正確」？",
+    "options": [
+      "A. 提供機密性保護功能",
+      "B. 加解密速度一般較對稱式加解密演算法慢",
+      "C. 需將金鑰安全的傳送至對方，才能解密",
+      "D. 提供不可否認性功能"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "06-24",
+    "question": "加密技術「不能」提供下列何種安全服務？",
+    "options": [
+      "A. 鑑別性",
+      "B. 機密性",
+      "C. 完整性",
+      "D. 可用性"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "06-25",
+    "question": "有關公開金鑰基礎建設（Public Key Infrastructure, PKI）之敘述，下列何者「不正確」？",
+    "options": [
+      "A. 係基於非對稱式加解密演算法",
+      "B. 公開金鑰必須對所有人保密",
+      "C. 可驗證身分及資料來源",
+      "D. 可用私密金鑰簽署將公布之文件"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-26",
+    "question": "下列何種行為最可能導致個資遭受洩漏？",
+    "options": [
+      "A. 定期更新防毒軟體",
+      "B. 使用公共無線網路進行機密交易",
+      "C. 儲存個人資料於加密檔案",
+      "D. 開啟雙重認證功能"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "06-27",
+    "question": "下列何者為社交工程攻擊之主要目的？",
+    "options": [
+      "A. 突破防火牆",
+      "B. 感染電腦病毒",
+      "C. 竊取個人資料",
+      "D. 廣告行銷宣傳"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "06-28",
+    "question": "下列何者為最有效的防火牆設定？",
+    "options": [
+      "A. 阻擋所有網路連線",
+      "B. 僅允許進入連線，阻擋所有外出連線",
+      "C. 設定適當的規則，限制特定網路流量",
+      "D. 關閉防火牆以加速網路連線"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "06-29",
+    "question": "下列何者為防止勒索軟體攻擊的最有效方法？",
+    "options": [
+      "A. 定期備份資料",
+      "B. 開啟所有電子郵件附件",
+      "C. 使用弱密碼以防止被盜取",
+      "D. 常使用公共無線網路"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "06-30",
+    "question": "為了避免惡意廣告和導向性廣告，可以考慮使用下列何項網路安全措施？",
+    "options": [
+      "A. 使用強大的防火牆",
+      "B. 清除瀏覽器快取",
+      "C. 開啟 JavaScript",
+      "D. 定期備份資料"
+    ],
+    "answer": "B"
+  }
+]

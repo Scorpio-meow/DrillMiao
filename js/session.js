@@ -1,4 +1,4 @@
-import { letterIndex, optionLetter } from './bank.js';
+import { isChoice, letterIndex, optionLetter } from './bank.js';
 import { SESSION_VERSION } from './storage.js';
 export function shuffleInPlace(items, random) {
     for (let i = items.length - 1; i > 0; i--) {
@@ -16,12 +16,13 @@ function cloneQuestion(question) {
     return { ...question, options: [...question.options] };
 }
 function shuffleQuestionOptions(question, random) {
-    if (question.type !== 'single') return question;
+    if (!isChoice(question)) return question;
     const order = shuffleInPlace(question.options.map((_, index) => index), random);
     return {
         ...question,
         options: order.map(index => question.options[index]),
-        answer: optionLetter(order.indexOf(letterIndex(question.answer)))
+        ...(question.optionImages && { optionImages: order.map(index => question.optionImages[index]) }),
+        answer: [...question.answer].map(letter => optionLetter(order.indexOf(letterIndex(letter)))).sort().join('')
     };
 }
 function baseSession({ bankFile, bankTitle, mode, questions, passingScore, now, createId }) {
@@ -87,12 +88,10 @@ export function isFlagged(session, key) {
 }
 export function setAnswer(session, question, value) {
     if (session.mode === 'practice' && isRevealed(session, question.key)) return false;
-    if (question.type === 'saq') {
-        delete session.selfGrades[question.key];
-        if (value.trim() === '') {
-            delete session.answers[question.key];
-            return true;
-        }
+    if (question.type === 'saq') delete session.selfGrades[question.key];
+    if (value.trim() === '') {
+        delete session.answers[question.key];
+        return true;
     }
     session.answers[question.key] = value;
     return true;
@@ -124,7 +123,7 @@ function shortAnswerMatches(question, value) {
 export function questionStatus(session, question) {
     const value = session.answers[question.key];
     if (!isAnswered(question, value)) return 'unanswered';
-    if (question.type === 'single') return value === question.answer ? 'correct' : 'wrong';
+    if (isChoice(question)) return value === question.answer ? 'correct' : 'wrong';
     const grade = session.selfGrades[question.key];
     if (grade) return grade;
     return shortAnswerMatches(question, value) ? 'correct' : 'pending';

@@ -6,7 +6,7 @@
       "A. 集中式架構",
       "B. 分散式架構",
       "C. 同儕計算架構",
-      "D. 多層式(Multitier)主從架構"
+      "D. 多層式(Multi-tier)主從架構"
     ],
     "answer": "D",
     "explanation": "多層式(Multitier)主從架構是現代ERP系統的主流技術架構，它將展示層、業務邏輯層與資料儲存層分離，具備良好的擴充性、安全性和維護性。"
@@ -28,7 +28,7 @@
     "question": "對ERP系統而言，下列敘述何者為非",
     "options": [
       "A. ERP強調的是資料的整合，而即時性並不重要",
-      "B. ERP系統採主從式(ClientServer)架構",
+      "B. ERP系統採主從式(Client-Server)架構",
       "C. ERP系統為企業e化核心",
       "D. ERP乃是一財務會計導向的資訊系統"
     ],
@@ -65,8 +65,8 @@
     "options": [
       "A. 虛擬社群",
       "B. 企業間協同運作(Collaboration)",
-      "C. 電子化市集(eMarketplace)",
-      "D. 延伸式供應鏈(ExtendedSupplyChain)"
+      "C. 電子化市集(e-Marketplace)",
+      "D. 延伸式供應鏈(Extended Supply Chain)"
     ],
     "answer": "A",
     "explanation": "隨著全球e化經濟的成熟，企業流程朝向協同運作、電子化市集與延伸式供應鏈發展。虛擬社群屬於社交與社群平台範疇，不包含在此企業e化方向中。"
@@ -97,7 +97,7 @@
   },
   {
     "id": 9,
-    "question": "何謂最佳實務範例(BestPractices)，下列敘述何者正確",
+    "question": "何謂最佳實務範例(Best Practices)，下列敘述何者正確",
     "options": [
       "A. 企業所在產業第一名企業的作業流程",
       "B. ERP軟體廠商所提供的標準流程",
@@ -117,13 +117,13 @@
       "D. 清楚定義特定流程的5個W與3個H"
     ],
     "answer": "C",
-    "explanation": "企業流程是為達成既定目的而執行的一組邏輯相關作業。選項C敘述僅提及部分作業，並未完整涵蓋企業流程中各前台與內部作業的「整合與加值」定義。"
+    "explanation": "企業流程是為達成既定目的而執行的一組邏輯相關作業。「規劃與執行有關採購、生產、銷售、服務等前台與內部的作業」的敘述僅提及部分作業，並未完整涵蓋企業流程中各前台與內部作業的「整合與加值」定義。"
   },
   {
     "id": 11,
-    "question": "在銷售與配銷模組中，下列何者為企業從事行銷作業(MarketingActivity)時，最常用而且為最有效的方式",
+    "question": "在銷售與配銷模組中，下列何者為企業從事行銷作業(Marketing Activity)時，最常用而且為最有效的方式",
     "options": [
-      "A. 直效郵遞(DirectMailing,DM)",
+      "A. 直效郵遞(Direct Mailing, DM)",
       "B. 研討會",
       "C. 銷售電話",
       "D. 銷售講座"
@@ -135,10 +135,10 @@
     "id": 12,
     "question": "在銷售與配銷模組中，下列何者意謂著我們以事先預測市場需求來安排生產，且當我們接受銷售訂單時直接以存貨來滿足銷售訂單的需求",
     "options": [
-      "A. MaketoOrder",
-      "B. MaketoStock",
-      "C. ConfiguretoOrder",
-      "D. AssemblytoOrder"
+      "A. Make to Order",
+      "B. Make to Stock",
+      "C. Configure to Order",
+      "D. Assembly to Order"
     ],
     "answer": "B",
     "explanation": "存貨生產(Make to Stock, MTS)是以事先預測市場需求來安排生產計畫，當顧客訂單到達時，直接從現有的成品庫存(存貨)中出貨滿足需求。"
@@ -153,14 +153,14 @@
       "D. 一張銷售訂單不可以對應多張交貨文件"
     ],
     "answer": "D",
-    "explanation": "在一對多的對應關係中，一張銷售訂單可以對應多張交貨文件（例如分批交貨），因此選項D「一張銷售訂單不可以對應多張交貨文件」是錯誤的敘述。"
+    "explanation": "在一對多的對應關係中，一張銷售訂單可以對應多張交貨文件（例如分批交貨），因此「一張銷售訂單不可以對應多張交貨文件」是錯誤的敘述。"
   },
   {
     "id": 14,
-    "question": "在銷售與配銷模組中，有關退款(Rebate)的敘述，下列何者正確的購物回饋",
+    "question": "在銷售與配銷模組中，有關退款(Rebate)的敘述，下列何者正確",
     "options": [
       "A. 當顧客符合某一特定條件時，給予訂價上的折扣",
-      "B. 當顧客在某一特定的時間內，購買超過特定數量或金額的產品時，退還某一部分的金額給顧客",
+      "B. 當顧客在某一特定的時間內，購買超過特定數量或金額的產品時，退還某一部分的金額給顧客的購物回饋",
       "C. 當企業採購超過某一特定金額時，給予採購人員特殊的待遇",
       "D. 當供應商與企業合作超過某段時間之後，給予企業的優待"
     ],
@@ -185,7 +185,7 @@
     "options": [
       "A. 一般資料",
       "B. 銷售與配銷資料",
-      "C. 公司代碼資料(CompanyCodeData)",
+      "C. 公司代碼資料(Company Code Data)",
       "D. 以上皆非"
     ],
     "answer": "C",
@@ -205,9 +205,9 @@
   },
   {
     "id": 18,
-    "question": "在銷售與配銷模組中，有關顧客產品資訊記錄、顧客資料主檔及物料資料主檔等三種資料的優先權狀況，下列敘述何者正確",
+    "question": "在銷售與配銷模組中，有關顧客-產品資訊記錄、顧客資料主檔及物料資料主檔等三種資料的優先權狀況，下列敘述何者正確",
     "options": [
-      "A. 三種資料中以顧客產品資訊記錄的優先權最高",
+      "A. 三種資料中以顧客-產品資訊記錄的優先權最高",
       "B. 三種資料中以顧客資料主檔的優先權最高",
       "C. 三種資料中以物料資料主檔的優先權最高",
       "D. 三者之優先權都一樣高"
@@ -222,14 +222,14 @@
       "A. 銷售支援提供工具與功能讓行銷與銷售部門得以有效率地執行顧客關係服務與企業發展活動",
       "B. 銷售支援可區分為促銷與銷售活動等兩類",
       "C. 在銷售過程中，直效郵遞最為常用且有效的方式",
-      "D. 銷售支援(SalesSupport)只對目前的顧客提供服務，開發新的潛在顧客並不包含在其中"
+      "D. 銷售支援(Sales Support)只對目前的顧客提供服務，開發新的潛在顧客並不包含在其中"
     ],
     "answer": "D",
-    "explanation": "銷售支援(Sales Support)不僅服務現有的顧客，同時也包含行銷推廣、開發潛在顧客與市場分析等企業發展活動，因此選項D的敘述錯誤。"
+    "explanation": "銷售支援(Sales Support)不僅服務現有的顧客，同時也包含行銷推廣、開發潛在顧客與市場分析等企業發展活動。"
   },
   {
     "id": 20,
-    "question": "在ERP系統的銷售與配銷模組(SD)之出貨排程(DeliverySchedule)中，顧客所訂購的產品已經生產或購買完成，並準備開始執行挑料與包裝的期限，稱為",
+    "question": "在ERP系統的銷售與配銷模組(SD)之出貨排程(Delivery Schedule)中，顧客所訂購的產品已經生產或購買完成，並準備開始執行挑料與包裝的期限，稱為",
     "options": [
       "A. 物料可用期限",
       "B. 挑料/包裝期限",
@@ -241,7 +241,7 @@
   },
   {
     "id": 21,
-    "question": "在ERP系統的銷售與配銷模組(SD)之出貨排程(DeliverySchedule)中，裝載時間是指裝載期限與下列哪一期限之時間間距",
+    "question": "在ERP系統的銷售與配銷模組(SD)之出貨排程(Delivery Schedule)中，裝載時間是指裝載期限與下列哪一期限之時間間距",
     "options": [
       "A. 物料可用期限",
       "B. 運輸規劃期限",
@@ -253,7 +253,7 @@
   },
   {
     "id": 22,
-    "question": "在銷售與配銷模組中，交貨清單(DeliveryNotes)之建立是以何者為基準",
+    "question": "在銷售與配銷模組中，交貨清單(Delivery Notes)之建立是以何者為基準",
     "options": [
       "A. 交貨文件(Delivery)",
       "B. 出貨通知單",
@@ -289,10 +289,10 @@
   },
   {
     "id": 25,
-    "question": "在銷售配銷模組的企業情境需求反應策略中，採取沒有特定的成品規格限定於顧客訂單中，而是根據顧客的功能需求描述加以量身訂做(TailorMade)，亦即強調收到顧客需求後，再設計產品以滿足顧客要求，此種方式稱為",
+    "question": "在銷售配銷模組的企業情境需求反應策略中，採取沒有特定的成品規格限定於顧客訂單中，而是根據顧客的功能需求描述加以量身訂做(Tailor Made)，亦即強調收到顧客需求後，再設計產品以滿足顧客要求，此種方式稱為",
     "options": [
       "A. 訂單裝配",
-      "B. 訂單設計(EngineertoOrder,ETO)",
+      "B. 訂單設計(Engineer to Order, ETO)",
       "C. 訂單生產",
       "D. 存貨生產"
     ],
@@ -301,7 +301,7 @@
   },
   {
     "id": 26,
-    "question": "在ERP系統中通常會以允諾可用量(ATP)來當作可用量查核的基礎，以確定能夠準時地依照顧客要求的交貨日，將該產品運送至顧客手中，而通常ATP的計算公式為(存貨)+(計劃收料項目)(計劃扣料項目)，假如Ben公司的產品X在某一規劃期間內的存貨為64件，計劃扣料項目有53件，且無任何計劃收料項目件數，則ATP為多少件數",
+    "question": "在ERP系統中通常會以允諾可用量(ATP)來當作可用量查核的基礎，以確定能夠準時地依照顧客要求的交貨日，將該產品運送至顧客手中，而通常ATP的計算公式為(存貨)+(計劃收料項目)-(計劃扣料項目)，假如Ben公司的產品X在某一規劃期間內的存貨為64件，計劃扣料項目有53件，且無任何計劃收料項目件數，則ATP為多少件數",
     "options": [
       "A. 7",
       "B. 11",
@@ -325,7 +325,7 @@
   },
   {
     "id": 28,
-    "question": "在銷售與配銷模組中，出貨排程(DeliverySchedule)規劃了所有訂購產品被運送至顧客手中的相關作業活動的期限，其中物料可用期限與裝載期限之時間間距被稱為",
+    "question": "在銷售與配銷模組中，出貨排程(Delivery Schedule)規劃了所有訂購產品被運送至顧客手中的相關作業活動的期限，其中物料可用期限與裝載期限之時間間距被稱為",
     "options": [
       "A. 運送時間",
       "B. 裝載時間",
@@ -337,7 +337,7 @@
   },
   {
     "id": 29,
-    "question": "在銷售與配銷模組中，出貨排程(DeliverySchedule)規劃了所有訂購產品被運送至顧客手中的相關作業活動的期限，其中挑料/包裝時間是在什麼期限之後",
+    "question": "在銷售與配銷模組中，出貨排程(Delivery Schedule)規劃了所有訂購產品被運送至顧客手中的相關作業活動的期限，其中挑料/包裝時間是在什麼期限之後",
     "options": [
       "A. 系統扣帳",
       "B. 裝載",
@@ -349,7 +349,7 @@
   },
   {
     "id": 30,
-    "question": "在ERP系統中，組織架構是區分各式主檔資料與文件類型的重要準則，並且可以據此執行嚴密的權限控制，因此系統上的組織架構必須詳細地分析與定義。在銷售與配銷模組中，下列何者不屬於主檔資料的銷售夥伴(SalesPartner)",
+    "question": "在ERP系統中，組織架構是區分各式主檔資料與文件類型的重要準則，並且可以據此執行嚴密的權限控制，因此系統上的組織架構必須詳細地分析與定義。在銷售與配銷模組中，下列何者不屬於主檔資料的銷售夥伴(Sales Partner)",
     "options": [
       "A. 銷售對象",
       "B. 業務代表",
@@ -361,10 +361,10 @@
   },
   {
     "id": 31,
-    "question": "在銷售支援中，企業以各種型式的作業促銷產品，當促銷作業完成後，則有可能與顧客簽訂要項協議(OutlineAgreement)，下列有關要項協議的敘述，何者正確",
+    "question": "在銷售支援中，企業以各種型式的作業促銷產品，當促銷作業完成後，則有可能與顧客簽訂要項協議(Outline Agreement)，下列有關要項協議的敘述，何者正確",
     "options": [
       "A. 顧客會開出出貨排程來履行契約",
-      "B. 顧客會開出銷售訂單(SalesOrders)來履行契約",
+      "B. 顧客會開出銷售訂單(Sales Orders)來履行契約",
       "C. 顧客會以多張詢價單來履行契約",
       "D. 顧客會根據企業的報價單來履行契約"
     ],
@@ -375,20 +375,20 @@
     "id": 32,
     "question": "在銷售與配銷模組中，為了因應不同的出貨對象或不同的交期，將一張訂單切分為數張不同的交貨文件，此為",
     "options": [
-      "A. 局部交貨(PartialDelivery)",
-      "B. 完全交貨(CompleteDelivery)",
-      "C. 訂單合併(OrderCombination)",
-      "D. 訂單分割(OrderSegment)"
+      "A. 局部交貨(Partial Delivery)",
+      "B. 完全交貨(Complete Delivery)",
+      "C. 訂單合併(Order Combination)",
+      "D. 訂單分割(Order Segment)"
     ],
     "answer": "A",
     "explanation": "局部交貨(Partial Delivery)是指為了配合不同的出貨對象地址或不同的交貨日期要求，將單一銷售訂單切分為數張不同的交貨文件進行處理。"
   },
   {
     "id": 33,
-    "question": "在銷售與配銷模組中，將一張交貨文件分割成多張顧客發票是下列哪一種ERP系統提供的請款方式(BillingMethods)",
+    "question": "在銷售與配銷模組中，將一張交貨文件分割成多張顧客發票是下列哪一種ERP系統提供的請款方式(Billing Methods)",
     "options": [
       "A. 匯集的顧客發票",
-      "B. 分離的顧客發票(SplitBillingDocuments)",
+      "B. 分離的顧客發票(Split Billing Documents)",
       "C. 個別的顧客發票",
       "D. 區隔的顧客發票"
     ],
@@ -397,9 +397,9 @@
   },
   {
     "id": 34,
-    "question": "在銷售與配銷模組中，以交貨文件為根據，每一張交貨文件產生一張顧客發票是下列哪一種ERP系統提供的請款方式(BillingMethods)",
+    "question": "在銷售與配銷模組中，以交貨文件為根據，每一張交貨文件產生一張顧客發票是下列哪一種ERP系統提供的請款方式(Billing Methods)",
     "options": [
-      "A. 個別的顧客發票(IndividualBillingDocuments)",
+      "A. 個別的顧客發票(Individual Billing Documents)",
       "B. 匯集的顧客發票",
       "C. 分離的顧客發票",
       "D. 區隔的顧客發票"
@@ -409,10 +409,10 @@
   },
   {
     "id": 35,
-    "question": "在銷售與配銷模組中，不論訂單多寡只要符合先前定義之準則即產生一張顧客發票是下列哪一種ERP系統提供的請款方式(BillingMethods)",
+    "question": "在銷售與配銷模組中，不論訂單多寡只要符合先前定義之準則即產生一張顧客發票是下列哪一種ERP系統提供的請款方式(Billing Methods)",
     "options": [
       "A. 個別的顧客發票",
-      "B. 匯集的顧客發票(CollectiveBillingDocuments)",
+      "B. 匯集的顧客發票(Collective Billing Documents)",
       "C. 分離的顧客發票",
       "D. 區隔的顧客發票"
     ],
@@ -426,7 +426,7 @@
       "A. 交貨文件",
       "B. 揀貨單",
       "C. 出貨通知",
-      "D. 交貨清單(DeliveryNotes)"
+      "D. 交貨清單(Delivery Notes)"
     ],
     "answer": "D",
     "explanation": "交貨清單(Delivery Notes)是隨貨附上的單據，記載有對應的銷售訂單、交期、顧客名稱、地址、產品品名、規格、數量、出貨地點等詳細資訊。"
@@ -436,7 +436,7 @@
     "question": "在銷售與配銷模組中，當產品的計價過低時，用以在請款時，成為建立借方憑證之根據，此狀況下所產生的文件為",
     "options": [
       "A. 貸項憑證請求",
-      "B. 借項憑證請求(DeditMemoRequest)",
+      "B. 借項憑證請求(Debit Memo Request)",
       "C. 緊急訂單",
       "D. 售回訂單"
     ],
@@ -448,7 +448,7 @@
     "question": "銷售之組織架構若以銷售區域之觀點而言，典型的批發商、零售商與直銷商等都被定義為",
     "options": [
       "A. 銷售群組",
-      "B. 配銷管道(DistributionChannel)",
+      "B. 配銷管道(Distribution Channel)",
       "C. 部門",
       "D. 銷售組織"
     ],
@@ -483,10 +483,10 @@
     "id": 41,
     "question": "下列承(允)諾可用量(ATP)的公式計算，何者正確",
     "options": [
-      "A. 存貨+計劃收料實際扣料",
-      "B. 存貨實際收料+實際扣料",
-      "C. 存貨+計劃收料項目(PlannedReceiptItem)計劃扣料項目(PlannedIssueItems)",
-      "D. 存貨計劃進料數量+計劃出料數量"
+      "A. 存貨+計劃收料-實際扣料",
+      "B. 存貨-實際收料+實際扣料",
+      "C. 存貨+計劃收料項目(Planned Receipt Item)-計劃扣料項目(Planned Issue Items)",
+      "D. 存貨-計劃進料數量+計劃出料數量"
     ],
     "answer": "C",
     "explanation": "允諾可用量(ATP)的標準計算公式為：存貨 + 計劃收料項目(Planned Receipt Items) - 計劃扣料項目(Planned Issue Items)。"
@@ -510,7 +510,7 @@
       "A. 銷售需求與物料需求規劃",
       "B. 工作分解結構與會計要素",
       "C. 保留存貨與系統自動扣帳",
-      "D. 利潤能力分析(ProfitabilityAnalysis)與實際利潤評估"
+      "D. 利潤能力分析(Profitability Analysis)與實際利潤評估"
     ],
     "answer": "D",
     "explanation": "銷售與配銷(SD)模組在銷售交易時產生的營收與成本，會即時傳送到成本控制(CO)模組，以便進行利潤能力分析(Profitability Analysis)與評估。"
@@ -519,10 +519,10 @@
     "id": 44,
     "question": "企業面對不同的商業環境時會使用採取相對應的需求反應策略做為回應，請問事先預測市場上成品的需求，是屬於需求反應策略的哪一種",
     "options": [
-      "A. 存貨生產(MaketoStock)",
-      "B. 訂單生產(MaketoOrder)",
-      "C. 訂單裝配(AssemblytoOrder)",
-      "D. 訂單設計(EngineertoOrder)"
+      "A. 存貨生產(Make to Stock)",
+      "B. 訂單生產(Make to Order)",
+      "C. 訂單裝配(Assembly to Order)",
+      "D. 訂單設計(Engineer to Order)"
     ],
     "answer": "A",
     "explanation": "事先預測市場上成品的需求，並在顧客訂單到達前將成品生產完成以存貨供應，屬於需求反應策略中的「存貨生產(Make to Stock, MTS)」。"
@@ -531,22 +531,22 @@
     "id": 45,
     "question": "企業面對不同的商業環境時會使用採取相對應的需求反應策略做為回應，請問直接裝配零組件以符合顧客需求是屬於需求反應策略的哪一種",
     "options": [
-      "A. 訂單設計(EngineertoOrder)",
-      "B. 訂單生產(MaketoOrder)",
-      "C. 訂單裝配(AssemblytoOrder)",
-      "D. 存貨生產(MaketoStock)"
+      "A. 訂單設計(Engineer to Order)",
+      "B. 訂單生產(Make to Order)",
+      "C. 訂單裝配(Assembly to Order)",
+      "D. 存貨生產(Make to Stock)"
     ],
     "answer": "C",
     "explanation": "直接利用現成的半成品或零組件進行組裝與配置，以符合顧客訂單的具體需求，屬於需求反應策略中的「訂單裝配(Assembly to Order, ATO)」。"
   },
   {
     "id": 46,
-    "question": "企業面對不同的商業環境時會使用採取相對應的需求反應策略做為回應，請問根據顧客功能需求加以量身訂做(TailorMade)是屬於需求反應策略的哪一種",
+    "question": "企業面對不同的商業環境時會使用採取相對應的需求反應策略做為回應，請問根據顧客功能需求加以量身訂做(Tailor Made)是屬於需求反應策略的哪一種",
     "options": [
-      "A. 存貨生產(MaketoStock)",
-      "B. 訂單裝配(AssemblytoOrder)",
-      "C. 訂單生產(MaketoOrder)",
-      "D. 訂單設計(EngineertoOrder)"
+      "A. 存貨生產(Make to Stock)",
+      "B. 訂單裝配(Assembly to Order)",
+      "C. 訂單生產(Make to Order)",
+      "D. 訂單設計(Engineer to Order)"
     ],
     "answer": "D",
     "explanation": "沒有預先定義的成品規格，完全根據顧客所描述的功能與規格要求，進行重新設計與製造，屬於需求反應策略中的「訂單設計(Engineer to Order, ETO)」。"
@@ -555,10 +555,10 @@
     "id": 47,
     "question": "企業面對不同的商業環境時會使用採取相對應的需求反應策略做為回應，請問根據訂單規格加以生產是屬於需求反應策略的哪一種",
     "options": [
-      "A. 存貨生產(MaketoStock)",
-      "B. 訂單生產(MaketoOrder)",
-      "C. 訂單設計(EngineertoOrder)",
-      "D. 訂單裝配(AssemblytoOrder)"
+      "A. 存貨生產(Make to Stock)",
+      "B. 訂單生產(Make to Order)",
+      "C. 訂單設計(Engineer to Order)",
+      "D. 訂單裝配(Assembly to Order)"
     ],
     "answer": "B",
     "explanation": "在收到顧客訂單後，根據既有的產品規格與設計圖進行採購與生產，以滿足該訂單，屬於需求反應策略中的「訂單生產(Make to Order, MTO)」。"
@@ -570,7 +570,7 @@
       "A. 從顧客主檔轉置而來",
       "B. 從物料主檔轉置而來",
       "C. 從庫存主檔轉置而來",
-      "D. 從產品物料資訊主檔轉置而來"
+      "D. 從產品-物料資訊主檔轉置而來"
     ],
     "answer": "C",
     "explanation": "建立銷售訂單時主要參考顧客主檔、物料主檔與顧客產品資訊主檔。庫存主檔屬於變動的即時狀態資料，非建立銷售訂單時直接轉置的主檔資料。"
@@ -589,7 +589,7 @@
   },
   {
     "id": 50,
-    "question": "在銷售與配銷模組中，當下列那些文件產生時，ERP系統即自動地執行可用量之查核(1)顧客詢價單(2)顧客報價單(Quotation)(3)銷售訂單(SalesOrder)(4)交貨文件(Delivery)",
+    "question": "在銷售與配銷模組中，當下列那些文件產生時，ERP系統即自動地執行可用量之查核(1)顧客詢價單(2)顧客報價單(Quotation)(3)銷售訂單(Sales Order)(4)交貨文件(Delivery)",
     "options": [
       "A. 234",
       "B. 23",
@@ -613,7 +613,7 @@
   },
   {
     "id": 52,
-    "question": "當系統出貨扣帳完成後，下列那些功能會被自動執行(1)會計科目中的存貨價值同時減少(2)MRP中的需求量根據出貨數量而減少(3)保留存貨(Reservations)項目增加(4)成本會計文件同時產生(5)計劃訂單(PlannedOrders)同時產生",
+    "question": "當系統出貨扣帳完成後，下列那些功能會被自動執行(1)會計科目中的存貨價值同時減少(2)MRP中的需求量根據出貨數量而減少(3)保留存貨(Reservations)項目增加(4)成本會計文件同時產生(5)計劃訂單(Planned Orders)同時產生",
     "options": [
       "A. 123",
       "B. 245",
@@ -661,7 +661,7 @@
   },
   {
     "id": 56,
-    "question": "在銷售與配銷模組之主檔資料中，有關訂價主檔資料(PrincinginMasterData)的定價條件包括了下列哪些變數(1)顧客(2)期間(3)數量(4)產品",
+    "question": "在銷售與配銷模組之主檔資料中，有關訂價主檔資料(Princing in Master Data)的定價條件包括了下列哪些變數(1)顧客(2)期間(3)數量(4)產品",
     "options": [
       "A. 4",
       "B. 12",
@@ -697,7 +697,7 @@
   },
   {
     "id": 59,
-    "question": "在銷售與配銷模組中，當建立銷售訂單(SalesOrder)時，會由哪些主檔資料轉置或參考資料(1)顧客主檔(CustomerMasterData)(2)物料主檔(MaterialMasterData)(3)報價單(Quotation)(4)詢價單(5)契約(Contract)文件",
+    "question": "在銷售與配銷模組中，當建立銷售訂單(Sales Order)時，會由哪些主檔資料轉置或參考資料(1)顧客主檔(Customer Master Data)(2)物料主檔(Material Master Data)(3)報價單(Quotation)(4)詢價單(5)契約(Contract)文件",
     "options": [
       "A. 1245",
       "B. 234",
@@ -757,7 +757,7 @@
   },
   {
     "id": 64,
-    "question": "以資料之種類區分，銷售與配銷之主檔資料可以區分為(1)顧客主檔資料(2)產品主檔資料(3)定價主檔資料(4)顧客產品主檔資料(5)顧客定價主檔資料(6)產品定價主檔資料",
+    "question": "以資料之種類區分，銷售與配銷之主檔資料可以區分為(1)顧客主檔資料(2)產品主檔資料(3)定價主檔資料(4)顧客-產品主檔資料(5)顧客-定價主檔資料(6)產品-定價主檔資料",
     "options": [
       "A. 1234",
       "B. 1235",
@@ -781,7 +781,7 @@
   },
   {
     "id": 66,
-    "question": "在銷售與配銷模組中，顧客產品資訊資料包括(1)顧客產品品名與規格(2)特定的配送資料(3)對於產品的詳細描述(4)產品存貨資料",
+    "question": "在銷售與配銷模組中，顧客-產品資訊資料包括(1)顧客產品品名與規格(2)特定的配送資料(3)對於產品的詳細描述(4)產品存貨資料",
     "options": [
       "A. 123",
       "B. 1234",
@@ -793,7 +793,7 @@
   },
   {
     "id": 67,
-    "question": "在銷售與配銷模組中，從行銷與銷售兩種功能構面看，銷售支援可以分成哪幾類(1)促銷(Promotion)(2)銷售活動(SalesActivity)(3)生產(4)配送",
+    "question": "在銷售與配銷模組中，從行銷與銷售兩種功能構面看，銷售支援可以分成哪幾類(1)促銷(Promotion)(2)銷售活動(Sales Activity)(3)生產(4)配送",
     "options": [
       "A. 1234",
       "B. 124",
@@ -813,7 +813,10 @@
       "D. 34"
     ],
     "answer": "D",
-    "explanation": "詢價單是顧客向企業詢問價格，報價單是企業回覆價格。一張詢價單可以對應一張或多張不同的報價單（如提供不同的批量或配置價格）。"
+    "explanation": "售前文件(Presales)包含顧客詢價單(Inquiry)與報價單(Quotation)。顧客契約與排程協議屬於要項協議(Outline Agreement)，不是售前文件。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/7b24a64d9d0941bda1afa753263d9e39/c564b65334e6b54ce10000000a174cb4.html"
+    ]
   },
   {
     "id": 69,
@@ -825,11 +828,15 @@
       "D. 123"
     ],
     "answer": "D",
-    "explanation": "為了確保交易條件在合理時間內有效，詢價單（顧客要求的有效期限）及報價單（企業承諾的有效期限）兩者在ERP系統中皆可設定有效期限。"
+    "explanation": "請款文件釋出至會計後，會產生利潤分析文件並更新顧客信用帳戶，資料也會提供給現金管理預估資金流入，因此三項功能都會執行。",
+    "sources": [
+      "https://learning.sap.com/courses/exploring-end-to-end-business-processes-in-sap/describing-customer-billing_babef18b-01ed-4b71-b54b-c2e9b0588768",
+      "https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2023/en-US/FSD_OP2023_latest.pdf"
+    ]
   },
   {
     "id": 70,
-    "question": "在銷售與配銷模組中，下列哪些是銷售支援主檔資料(SalesSupportMasterData)的組成成分(1)顧客資料(2)競爭產品資料(3)內部銷售人員資料(4)庫存盤點資料",
+    "question": "在銷售與配銷模組中，下列哪些是銷售支援主檔資料(Sales Support Master Data)的組成成分(1)顧客資料(2)競爭產品資料(3)內部銷售人員資料(4)庫存盤點資料",
     "options": [
       "A. 123",
       "B. 134",
@@ -837,7 +844,10 @@
       "D. 124"
     ],
     "answer": "A",
-    "explanation": "直效郵遞(DM)是一種精準行銷方式，是指針對特定的產品或推廣目的，篩選出符合特性的特定潛在顧客群，發送促銷訊息以提高轉化率。"
+    "explanation": "銷售支援讓外勤與內部銷售人員共用顧客、潛在客戶、競爭對手及其產品等資料。庫存盤點資料屬於庫存管理，不在其中。",
+    "sources": [
+      "https://help.sap.com/saphelp_46c/helpdata/en/93/74356a546011d1a7020000e829fd11/content.htm"
+    ]
   },
   {
     "id": 71,
@@ -849,11 +859,15 @@
       "D. 124"
     ],
     "answer": "D",
-    "explanation": "在ERP的SD流程中，報價單(Quotation)可以方便地直接從顧客先前的詢價單(Inquiry)中轉置資料建立，以確保資料的一致性並減少重複輸入。"
+    "explanation": "交貨文件可參考銷售訂單或出貨協議(Scheduling Agreement)建立，也可以不參考訂單、由人員手動建立。品質檢驗通過單與付款清單都不是交貨文件的來源。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_S4HANA_CLOUD/588780cab2774a7ab9fffca3a7f919fe/ab6845012ee148ba9c2694648c2a0685.html",
+      "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/c7894a248ca14f74aca67f97528e5ad7/de4e92da28e84c92b98e441f7080fb38.html"
+    ]
   },
   {
     "id": 72,
-    "question": "在銷售與配銷模組中，下列何者非為請款價格(BillingPrice)決定之來源",
+    "question": "在銷售與配銷模組中，下列何者非為請款價格(Billing Price)決定之來源",
     "options": [
       "A. 直接轉置顧客詢價單(Inquiry)上的價格",
       "B. 手動輸入價格",
@@ -861,11 +875,14 @@
       "D. 直接轉置銷售訂單上的價格"
     ],
     "answer": "A",
-    "explanation": "物料主檔資料(Material Master)是非常龐大的核心資料，在ERP中通常是依據不同的功能部門(如銷售、採購、MRP、會計)來劃分不同的檢視畫面與資料。"
+    "explanation": "建立請款文件時，價格可沿用銷售訂單、重新執行訂價，也可手動輸入價格條件。顧客詢價單只是不具約束力的詢問，不是請款價格的來源。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_ERP/374658f530844ac6ab4cb6698b1c0684/7d5ece53118d4308e10000000a174cb4.html"
+    ]
   },
   {
     "id": 73,
-    "question": "在銷售與配銷模組中，有所謂的要項協議，是一種總括性的文件與長期性的約定，用來詳細而且具體的說明某些產品或服務將在某一特定的期間內，需交貨至顧客處。在ERP系統中，要項協議可以再區分成那幾類(1)顧客契約(CustomerContract)(2)出貨協議(SchedulingAgreements)(3)售前文件",
+    "question": "在銷售與配銷模組中，有所謂的要項協議，是一種總括性的文件與長期性的約定，用來詳細而且具體的說明某些產品或服務將在某一特定的期間內，需交貨至顧客處。在ERP系統中，要項協議可以再區分成那幾類(1)顧客契約(Customer Contract)(2)出貨協議(Scheduling Agreements)(3)售前文件",
     "options": [
       "A. 1",
       "B. 2",
@@ -873,7 +890,10 @@
       "D. 123"
     ],
     "answer": "C",
-    "explanation": "在訂價主檔中，系統會依據不同的定價條件（包括顧客、銷售期間、購買數量、產品品項等變數組合）來自動計算交易的最終售價。"
+    "explanation": "要項協議(Outline Agreement)分為顧客契約與出貨協議兩類。售前文件是指詢價單與報價單，不屬於要項協議。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/7b24a64d9d0941bda1afa753263d9e39/c564b65334e6b54ce10000000a174cb4.html"
+    ]
   },
   {
     "id": 74,
@@ -885,19 +905,25 @@
       "D. 公司代碼、配銷管道、部門"
     ],
     "answer": "A",
-    "explanation": "銷售夥伴(Sales Partner)在SD模組中是指參與交易的關係人，如售達方、送達方、業務代表、運輸商等。DaaS(數據即服務)業者不在此範疇中。"
+    "explanation": "銷售區域(Sales Area)由銷售組織(Sales Organization)、配銷管道(Distribution Channel)與部門(Division)三個組織單位組合而成，不包含公司代碼或客戶端。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/7b24a64d9d0941bda1afa753263d9e39/6f8bc95360267214e10000000a174cb4.html"
+    ]
   },
   {
     "id": 75,
     "question": "在銷售與配銷模組中，有著指定特別指定產品數量與價格的顧客契約及特別指明出貨數量與日期的出貨協議，而顧客契約與出貨協議又可統稱為",
     "options": [
       "A. 通訊協定",
-      "B. 要項協議(OutlineAgreement)",
+      "B. 要項協議(Outline Agreement)",
       "C. 交易協定",
       "D. 備忘錄"
     ],
     "answer": "B",
-    "explanation": "從行銷構面和銷售執行構面來看，銷售支援(Sales Support)可以分為促銷(Promotion)與銷售活動(Sales Activity)兩大類型。"
+    "explanation": "要項協議(Outline Agreement)是顧客契約(Customer Contract)與出貨協議(Scheduling Agreement)的總稱。前者約定產品數量與價格，後者指明出貨數量與日期。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/7b24a64d9d0941bda1afa753263d9e39/c564b65334e6b54ce10000000a174cb4.html"
+    ]
   },
   {
     "id": 76,
@@ -906,10 +932,13 @@
       "A. 收到顧客詢價要求後，啟動建立顧客詢價單(Inquiry)功能",
       "B. 顧客詢價被接受後，啟動建立顧客報價單(Quotation)功能",
       "C. 銷售訂單輸入完成後，啟動執行可用量查核，不會啟動執行出貨排程",
-      "D. 報價單被接受後，啟動建立銷售訂單(SalesOrder)功能"
+      "D. 報價單被接受後，啟動建立銷售訂單(Sales Order)功能"
     ],
     "answer": "C",
-    "explanation": "交貨文件建立時，系統會自動執行三項功能：計算出貨工作量、查核並調整出貨排程，以及再一次查核可用量以確保庫存未被挪用。"
+    "explanation": "處理銷售訂單時，系統除了執行可用量查核，也能自動執行出貨排程(Delivery Scheduling)、訂價與信用額度檢查，因此「不會啟動執行出貨排程」的說法錯誤。",
+    "sources": [
+      "https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2023/en-US/FSD_OP2023_latest.pdf"
+    ]
   },
   {
     "id": 77,
@@ -921,7 +950,10 @@
       "D. 機動倉儲"
     ],
     "answer": "B",
-    "explanation": "系統在自動決定最適裝載點時，會參考出貨點位置、出貨方式、裝載設備與運輸工具等資訊，但不包含內部的挑料(揀貨)方式。"
+    "explanation": "配銷倉儲著重貨品的流通，負責合併、拆解分裝與組合貨物後轉運至下游。緩衝倉庫則以存放為主，用來因應供需的變動。",
+    "sources": [
+      "https://transportgeography.org/contents/chapter7/logistics-freight-distribution/types-freight-facilities/"
+    ]
   },
   {
     "id": 78,
@@ -933,31 +965,40 @@
       "D. 極大化一公司各種有價值資源的利用"
     ],
     "answer": "A",
-    "explanation": "建立銷售訂單時，系統可以從顧客主檔、物料主檔、先前對應的報價單，以及與該顧客簽訂的要項契約文件中自動轉置並參考相關資料。"
+    "explanation": "生產規劃的目的是調和供需的數量與時間、控管瓶頸產能並善用資源。將成本連結到對應的成本中心，是管理會計中成本中心會計(Cost Center Accounting)的工作。",
+    "sources": [
+      "https://help.sap.com/docs/SUPPORT_CONTENT/ficontrolling/3361881795.html"
+    ]
   },
   {
     "id": 79,
     "question": "在MPS與MRP規劃時，為避免規劃變動的困擾，對近日內工單的生產排程將其確定住，並且不讓系統自動的加以改變，此時間範圍稱為",
     "options": [
-      "A. 零件時期(PartPeriod)",
-      "B. 再訂購點(ReorderPoint)",
+      "A. 零件時期(Part Period)",
+      "B. 再訂購點(Reorder Point)",
       "C. 規劃時間圍籬",
-      "D. 生產前置時間(ProductionLeadTime)"
+      "D. 生產前置時間(Production Lead Time)"
     ],
     "answer": "C",
-    "explanation": "當企業的生產模式為少量多樣，且希望藉由共用零組件來快速回應顧客需求、並將成品存貨降到最低時，最適合採用「訂單裝配(ATO)」策略。"
+    "explanation": "規劃時間圍籬(Planning Time Fence)用來保護近期的工單與採購提案。執行規劃時，系統不會自動更改圍籬內的提案，可避免近期排程頻繁變動。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/fe39e10a9a864a8f8dc9537704f0fa13/12adce5314894208e10000000a174cb4.html"
+    ]
   },
   {
     "id": 80,
     "question": "在生產規劃與控制中，下列何者描寫了一個產品是由下層那些零組件所組成的",
     "options": [
       "A. 途程(Routing)",
-      "B. 工作中心(WorkCenter)",
+      "B. 工作中心(Work Center)",
       "C. 物料清單",
-      "D. 物料主檔(MaterialMaster)"
+      "D. 物料主檔(Material Master)"
     ],
     "answer": "C",
-    "explanation": "系統依據出貨方式、運輸工具、出貨點所在、裝載設備等物流屬性自動決定最適合之裝載點，產品價值與實體裝載點的選擇無關。"
+    "explanation": "物料清單(BOM)列出組成一個產品或組件的所有零組件，以及各零組件的數量與單位。途程描述的是加工步驟，工作中心則是執行作業的地方。",
+    "sources": [
+      "https://help.sap.com/docs/SUPPORT_CONTENT/ldm/3363506119.html"
+    ]
   },
   {
     "id": 81,
@@ -966,26 +1007,32 @@
       "A. 工作中心",
       "B. 途程(Routing)",
       "C. 物料清單(BOM)",
-      "D. 物料主檔(MaterialMaster)"
+      "D. 物料主檔(Material Master)"
     ],
     "answer": "A",
-    "explanation": "出貨扣帳完成後，系統會自動執行存貨價值減少、MRP需求量因扣減而減少、以及產生對應的成本會計凭證。保留存貨會減少而非增加。"
+    "explanation": "工作中心(Work Center)是執行作業的地方，可以是機器、生產線、裝配站或一組人員。途程描述作業的順序，物料清單描述產品的組成。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_ERP/f9ecce75e3bc4f94b5ebab70731a9a75/d184b8535c39b44ce10000000a174cb4.html"
+    ]
   },
   {
     "id": 82,
     "question": "在生產規劃與控制中，有關計劃中工單的描述，下列何者錯誤",
     "options": [
-      "A. 英文名稱為PlannedOrder",
+      "A. 英文名稱為Planned Order",
       "B. 也可以說是外購或是生產的提案(Proposal)",
       "C. 專指給衛星工廠的單據",
-      "D. 依開立期間(OpeningPeriod)決定何時轉成生產工單"
+      "D. 依開立期間(Opening Period)決定何時轉成生產工單"
     ],
     "answer": "C",
-    "explanation": "SD(銷售)與CO(成本控制)的整合點在於，當銷售訂單與請款產生時，預期營收與相關成本會自動傳送至CO以執行利潤能力分析(Profitability Analysis)。"
+    "explanation": "計劃中工單(Planned Order)是系統提出的補貨提案，可在開立期間內轉成外購用的請購單或自製用的生產工單，並非專指給衛星工廠的單據。",
+    "sources": [
+      "https://help.sap.com/doc/saphelp_scm700_ehp01/7.0.1/en-US/35/28ecb5e8aa5570e10000009b38f983/content.htm"
+    ]
   },
   {
     "id": 83,
-    "question": "有關物料清單中低階編碼(LowLevelCoding)的敘述，下列何者正確",
+    "question": "有關物料清單中低階編碼(Low-Level Coding)的敘述，下列何者正確",
     "options": [
       "A. 為了節省資料儲存和維護的成本",
       "B. 為了控制MRP的規劃順序",
@@ -993,11 +1040,14 @@
       "D. 為了配合途程的需要"
     ],
     "answer": "B",
-    "explanation": "銷售與配銷(SD)模組的實施利益在於縮短訂單時間與成本、加強顧客服務、縮短訂單實現時間、並大幅改善即時交貨效率。"
+    "explanation": "低階編碼是物料在所有物料清單中出現的最低階層，用來控制MRP的規劃順序。系統從第0階開始逐階往下規劃，讓物料在上階需求都算完後才進行規劃。",
+    "sources": [
+      "https://learning.sap.com/courses/exploring-business-processes-in-sap-s-4hana-production-planning/using-the-planning-run-in-sap-s-4hana_df4a8fa8-cfc9-44cf-adb0-a1e5d4129180"
+    ]
   },
   {
     "id": 84,
-    "question": "在生產規劃與控制中，有關工作中心(WorkCenter)、作業(Operation)與途程(Routing)之間的關係，下列敘述何者錯誤",
+    "question": "在生產規劃與控制中，有關工作中心(Work Center)、作業(Operation)與途程(Routing)之間的關係，下列敘述何者錯誤",
     "options": [
       "A. 一個工作中心可以對應多個途程",
       "B. 一個途程可以包含多個工作中心",
@@ -1005,11 +1055,14 @@
       "D. 一個作業可以包含多個途程"
     ],
     "answer": "D",
-    "explanation": "建立顧客訂單時，主要參考顧客、物料及顧客物料資訊等主檔。庫存主檔是動態交易產生的即時數據，非建立訂單時直接參考的主檔資料。"
+    "explanation": "途程由一連串作業組成，每個作業指定執行的工作中心，因此是途程包含作業，而不是作業包含途程。同一個工作中心可以供多個途程使用。",
+    "sources": [
+      "https://learning.sap.com/courses/applying-business-processes-in-production-planning-and-manufacturing-operations/work-center-and-routing_c518340f-3688-4656-b74b-81372ed62925"
+    ]
   },
   {
     "id": 85,
-    "question": "有關銷售與作業規劃(SalesandOperationsPlanning)的敘述，下列何者正確",
+    "question": "有關銷售與作業規劃(Sales and Operations Planning)的敘述，下列何者正確",
     "options": [
       "A. 規劃零組件或原物料的銷售而已",
       "B. 規劃特定產品的產能",
@@ -1017,11 +1070,14 @@
       "D. 是在安排機器排程的計畫"
     ],
     "answer": "C",
-    "explanation": "出貨排程的標準順序是從物料準備完成到出貨完畢，順序為：物料可用 -> 運輸規劃 -> 裝載 -> 系統扣帳，即選項中的3、2、1、4。"
+    "explanation": "銷售與作業規劃(S&OP)適用於中長期規劃，用來設定並調和公司的銷售與生產目標，不是針對零組件銷售、特定產品產能或機器排程。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_ERP/a5822ccc7c174662b87423ce5f63b778/ac6cbd534f22b44ce10000000a174cb4.html"
+    ]
   },
   {
     "id": 86,
-    "question": "有關相依需求(DependentRequirement)的敘述，下列何者正確",
+    "question": "有關相依需求(Dependent Requirement)的敘述，下列何者正確",
     "options": [
       "A. 與物料需求規劃(MRP)相關",
       "B. 與需求管理相關",
@@ -1029,11 +1085,14 @@
       "D. 是在說明銷售與作業規劃"
     ],
     "answer": "A",
-    "explanation": "在出貨排程中，物料可用期限(Material Availability Date)是指顧客訂購的產品已經準備完成，可以開始執行挑料(揀貨)與包裝的期限。"
+    "explanation": "相依需求是執行MRP時展開物料清單，所算出的下階組件與零組件需求量，並不是顧客直接下單產生的需求。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_ERP/85d3fce10e264972a0155c8b46ecf93b/d2abce5314894208e10000000a174cb4.html"
+    ]
   },
   {
     "id": 87,
-    "question": "ERP系統中對每一物料皆有一規劃時間圍籬(PlanningTimeFence)，下列對規劃時間圍籬的作用，何者敘述正確",
+    "question": "ERP系統中對每一物料皆有一規劃時間圍籬(Planning Time Fence)，下列對規劃時間圍籬的作用，何者敘述正確",
     "options": [
       "A. 在規劃需求管理",
       "B. 在規劃銷售與作業計畫內容",
@@ -1041,19 +1100,25 @@
       "D. 系統是否自動重排相關工單"
     ],
     "answer": "D",
-    "explanation": "裝載時間(Loading Time)是出貨排程中的一個區段，是指從裝載期限（開始裝車）到系統執行出貨扣帳(Goods Issue)這兩者之間的時間間距。"
+    "explanation": "規劃時間圍籬決定系統能否自動變更工單。執行規劃時，圍籬內的工單不會被自動重排，圍籬外的則由系統照常規劃。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/fe39e10a9a864a8f8dc9537704f0fa13/12adce5314894208e10000000a174cb4.html"
+    ]
   },
   {
     "id": 88,
-    "question": "在生產規劃與控制中，何謂發放期間(ReleasePeriod)",
+    "question": "在生產規劃與控制中，何謂發放期間(Release Period)",
     "options": [
       "A. 指MRP與MPS之間的配合時段",
       "B. 指計劃中工單可以被轉換成生產工單",
-      "C. 指生產工單(ProductionOrder)可被發放至現場",
+      "C. 指生產工單(Production Order)可被發放至現場",
       "D. 指MRP與MPS自動排程的時間"
     ],
     "answer": "C",
-    "explanation": "出貨排程中，物料可用期限（揀貨包裝起點）與裝載期限（裝車起點）之間的時間間距，就是進行揀貨與包裝所需的「挑料/包裝時間」。"
+    "explanation": "發放期間(Release Period)是預留給生管人員將生產工單發放至現場的時間。計劃中工單轉換成生產工單的時間，則稱為開立期間(Opening Period)。",
+    "sources": [
+      "https://help.sap.com/docs/SUPPORT_CONTENT/prodord/3138697900.html"
+    ]
   },
   {
     "id": 89,
@@ -1065,7 +1130,10 @@
       "D. 途程對組織結構中之工廠不具有唯一性"
     ],
     "answer": "D",
-    "explanation": "挑料/包裝時間是接續在「物料可用期限」之後，代表一旦物料被確認可用並保留後，即可開始執行實體的揀選與包裝作業。"
+    "explanation": "途程是針對特定工廠(Plant)建立的，因此「對組織結構中之工廠不具有唯一性」的說法錯誤。途程本身定義各項作業的內容與先後順序。",
+    "sources": [
+      "https://help.sap.com/doc/saphelp_scm700_ehp02/7.0.2/en-US/4c/62250b736a21d1e10000000a42189c/content.htm"
+    ]
   },
   {
     "id": 90,
@@ -1077,23 +1145,26 @@
       "D. 人工有關資料"
     ],
     "answer": "C",
-    "explanation": "銷售支援(Sales Support)包含促銷與銷售活動，除服務現有顧客外，開發新的潛在顧客也是其核心工作之一，因此選項D的敘述為非。"
+    "explanation": "完工確認會記錄良品與報廢數量、實際工時、使用的工作中心與執行人員。生產單位數與報廢比率描述的是工單的產出，屬於工單有關資料。",
+    "sources": [
+      "https://help.sap.com/docs/SAP_S4HANA_CLOUD/2bba750d1e124e1ea2a039bb1cd9b6c5/eef9e4b592c845fa8c9a444b9d851aa8.html"
+    ]
   },
   {
     "id": 91,
     "question": "在生產規劃與控制中，下列何者包含了用以完成某一品項之一連串作業活動",
     "options": [
-      "A. 工作中心(WorkCenter)",
+      "A. 工作中心(Work Center)",
       "B. 物料清單(BOM)",
       "C. 途程(Routing)",
-      "D. 物料主檔(MaterialMaster)"
+      "D. 物料主檔(Material Master)"
     ],
     "answer": "C",
     "explanation": "途程(Routing)在生產規劃中描述了產品製造的工序與步驟，包含了用以完成某一品項所需要的一連串作業活動與加工順序。"
   },
   {
     "id": 92,
-    "question": "在現代接單生產(尤其是ConfigurationToOrder方式)環境中常使用的方式，將類似物料歸為一品類表示於物料清單，我們稱為",
+    "question": "在現代接單生產(尤其是Configuration To Order方式)環境中常使用的方式，將類似物料歸為一品類表示於物料清單，我們稱為",
     "options": [
       "A. Configurable物料清單",
       "B. ItemClass物料清單",
@@ -1117,7 +1188,7 @@
   },
   {
     "id": 94,
-    "question": "一般BOM的展開會涉及非常龐大的資料量，為降低展開的困難，將此工作分為二階段進行，第一階段的展開對象為重要件(CriticalParts)，此品項被稱為",
+    "question": "一般BOM的展開會涉及非常龐大的資料量，為降低展開的困難，將此工作分為二階段進行，第一階段的展開對象為重要件(Critical Parts)，此品項被稱為",
     "options": [
       "A. MRP品項",
       "B. MTO品項",
@@ -1132,9 +1203,9 @@
     "question": "在生產規劃與控制模組中，若以規劃時間幅度區分，下列何者屬於短期之生產規劃",
     "options": [
       "A. 主規劃",
-      "B. 需求管理(DemandManagement)",
-      "C. 物料需求規劃(MaterialRequirementPlanning,MRP)",
-      "D. 銷售與作業規劃(SalesandOperationPlanning)"
+      "B. 需求管理(Demand Management)",
+      "C. 物料需求規劃(Material Requirement Planning, MRP)",
+      "D. 銷售與作業規劃(Sales and Operation Planning)"
     ],
     "answer": "C",
     "explanation": "物料需求規劃(MRP)主要是針對中短期的生產與採購計劃進行詳細的物料分解與排程推算，在規劃時間幅度中屬於短期之生產規劃。"
@@ -1145,7 +1216,7 @@
     "options": [
       "A. 人工輸入相關銷售數量",
       "B. 根據過去的歷史資料所預測的結果",
-      "C. 從獲利能力分析(ProfitabilityAnalysis)結果轉換過來",
+      "C. 從獲利能力分析(Profitability Analysis)結果轉換過來",
       "D. 允諾可用量(ATP)"
     ],
     "answer": "D",
@@ -1179,10 +1250,10 @@
     "id": 99,
     "question": "下列何者為正確的生產工單部分流程順序",
     "options": [
-      "A. 物料可獲得性確認>生產工單的產生>生產工單的發放",
-      "B. 完工確認與收貨>差異計算>工單結算",
-      "C. 物料可獲得性確認>發料>生產工單的發放",
-      "D. 發料>收貨>生產工單的完工確認"
+      "A. 物料可獲得性確認-->生產工單的產生-->生產工單的發放",
+      "B. 完工確認與收貨-->差異計算-->工單結算",
+      "C. 物料可獲得性確認-->發料-->生產工單的發放",
+      "D. 發料-->收貨-->生產工單的完工確認"
     ],
     "answer": "B",
     "explanation": "生產工單的會計結算流程中，當工單完工收貨後，系統會計算實際成本與標準成本之間的差異，最後執行工單結算(Settlement)將差異過入適當會計帳簿。"
@@ -1191,10 +1262,10 @@
     "id": 100,
     "question": "無論是否有任何供需的改變，所有物料皆重新規劃與推算的物料需求規劃方式屬於",
     "options": [
-      "A. 淨變規劃(NetChangePlanning)",
-      "B. 重規劃(RegenerativePlanning)",
-      "C. 規劃時間幅度內的淨變規劃(NetChangePlanninginPlanningHorizon)",
-      "D. 系統神經質(SystemNervousness)"
+      "A. 淨變規劃(Net Change Planning)",
+      "B. 重規劃(Regenerative Planning)",
+      "C. 規劃時間幅度內的淨變規劃(Net Change Planning in Planning Horizon)",
+      "D. 系統神經質(System Nervousness)"
     ],
     "answer": "B",
     "explanation": "重規劃(Regenerative Planning)是指無論是否有供需的變動，在每次執行時都將所有的物料項目重新進行物料需求的展開與推算，對電腦系統負擔最大。"
@@ -1227,10 +1298,10 @@
     "id": 103,
     "question": "在MRP的規劃過程中，某一零組件Y於某當期之相關資料如右，期初庫存量40單位，當期供應量13單位，當期需求量58單位，則下列敘述何者正確",
     "options": [
-      "A. 當期零組件Y的淨需求(NetRequirement)為5單位",
-      "B. 當期零組件Y的淨需求(NetRequirement)為85單位",
-      "C. 當期零組件Y的淨需求(NetRequirement)為31單位",
-      "D. 當期零組件Y的淨需求(NetRequirement)為58單位"
+      "A. 當期零組件Y的淨需求(Net Requirement)為5單位",
+      "B. 當期零組件Y的淨需求(Net Requirement)為85單位",
+      "C. 當期零組件Y的淨需求(Net Requirement)為31單位",
+      "D. 當期零組件Y的淨需求(Net Requirement)為58單位"
     ],
     "answer": "A",
     "explanation": "淨需求計算公式為：當期需求量 - 期初庫存量 - 當期供應量。本題中：58(需求) - 40(庫存) - 13(當期供應) = 5 單位。"
@@ -1239,7 +1310,7 @@
     "id": 104,
     "question": "下列何者為一公司內部各部門參與有關活動資料的重要連結，其依相關功能性部門加以分類，以利有關不同部門人員進行資料維護，這在資料的安全性與系統使用者權限之管制上，將因而更為便利",
     "options": [
-      "A. 物料資料主檔(MaterialMasterData)",
+      "A. 物料資料主檔(Material Master Data)",
       "B. 途程",
       "C. 工作中心",
       "D. 物料清單"
@@ -1249,11 +1320,11 @@
   },
   {
     "id": 105,
-    "question": "下列何者將決定哪些生產工單為確定工單(Firmedorders)，於此次執行MPS或MRP後，將不再自動針對物料進行重新規劃與推算",
+    "question": "下列何者將決定哪些生產工單為確定工單(Firmed orders)，於此次執行MPS或MRP後，將不再自動針對物料進行重新規劃與推算",
     "options": [
       "A. 生產工單預計完工日期",
       "B. 生產工單的確定交貨量",
-      "C. 規劃時間圍籬(PlanningTimeFence)",
+      "C. 規劃時間圍籬(Planning Time Fence)",
       "D. 規劃檔"
     ],
     "answer": "C",
@@ -1275,7 +1346,7 @@
     "id": 107,
     "question": "在生產規劃與控制管理過程中，下列何者與BOM中品項進行MRP的規劃順序有關",
     "options": [
-      "A. 低階編碼(Lowlevelcoding)",
+      "A. 低階編碼(Low-level coding)",
       "B. 計劃中工單日期",
       "C. 生產工單日期",
       "D. 訂單交貨日期"
@@ -1309,7 +1380,7 @@
   },
   {
     "id": 110,
-    "question": "接單生產(MakeToOrder)、存貨生產(MakeToStock)、大量生產/重複性生產(RepetitiveManufacturing)、流程製造(ProcessManufacturing)等等屬於",
+    "question": "接單生產(Make To Order)、存貨生產(Make To Stock)、大量生產/重複性生產(Repetitive Manufacturing)、流程製造(Process Manufacturing)等等屬於",
     "options": [
       "A. 不同形態的生產方式",
       "B. 不同觀念的規劃方式",
@@ -1321,11 +1392,11 @@
   },
   {
     "id": 111,
-    "question": "在需求管理中，物料清單(BillofMaterial)有所謂的分割線，是將存貨層級降至次裝配品的層級，完成品的最後幾個作業步驟是等到接獲訂單後才開始進行。此分割線是基於什麼樣的考量而設置",
+    "question": "在需求管理中，物料清單(Bill of Material)有所謂的分割線，是將存貨層級降至次裝配品的層級，完成品的最後幾個作業步驟是等到接獲訂單後才開始進行。此分割線是基於什麼樣的考量而設置",
     "options": [
-      "A. ConfigurableBOM",
+      "A. Configurable BOM",
       "B. 配方",
-      "C. 規劃策略(PlanningStrategy)",
+      "C. 規劃策略(Planning Strategy)",
       "D. 途程"
     ],
     "answer": "C",
@@ -1333,7 +1404,7 @@
   },
   {
     "id": 112,
-    "question": "在生產規劃與控制管理模組中，有些ERP系統會有開立期間(OpeningPeriod)與發放期間(ReleasePeriod)，請問開立期間決定了下列何者",
+    "question": "在生產規劃與控制管理模組中，有些ERP系統會有開立期間(Opening Period)與發放期間(Release Period)，請問開立期間決定了下列何者",
     "options": [
       "A. 顧客帳開帳時間",
       "B. 計劃中工單產生時間",
@@ -1349,7 +1420,7 @@
     "options": [
       "A. 為企業內部各部門重要活動的資料連結",
       "B. 描寫了一個產品由下層哪些零組件所組成的",
-      "C. 英文名稱為MaterialMasterData",
+      "C. 英文名稱為Material Master Data",
       "D. 根據一物一料號的原則，每一物皆有唯一的號碼"
     ],
     "answer": "B",
@@ -1360,9 +1431,9 @@
     "question": "要使企業資源規劃(ERP)系統中生產規劃與控制的功能得以順利進行，須先建立相關資料主檔，而以下何者非生產規劃所需的基本資料",
     "options": [
       "A. 物料清單(BOM)、途程(Routing)",
-      "B. 物料資料主檔(MaterialMasterData)、生產相關文件",
+      "B. 物料資料主檔(Material Master Data)、生產相關文件",
       "C. 物料扣帳、總帳會計文件",
-      "D. 生產所需的資源與器具、工作中心(WorkCenter)"
+      "D. 生產所需的資源與器具、工作中心(Work Center)"
     ],
     "answer": "C",
     "explanation": "生產規劃所需的基本主檔資料包括物料主檔、BOM、途程與工作中心。物料扣帳與總帳會計文件是交易執行時產生的憑證，非規劃所需的基本資料。"
@@ -1374,7 +1445,7 @@
       "A. 生產工單",
       "B. 計劃中工單",
       "C. 物料清單",
-      "D. 確認單(ConfirmationSlip)"
+      "D. 確認單(Confirmation Slip)"
     ],
     "answer": "B",
     "explanation": "計劃中工單(Planned Order)是系統在執行MRP後所產生的自製或外購提案(Proposal)，在確認前僅為提案，可隨後續MRP執行而自動調整。"
@@ -1393,10 +1464,10 @@
   },
   {
     "id": 117,
-    "question": "在生產規劃與控制中，有關需求管理(DemandManagement)的敘述，下列何者正確",
+    "question": "在生產規劃與控制中，有關需求管理(Demand Management)的敘述，下列何者正確",
     "options": [
       "A. 只規劃產品的銷售而已",
-      "B. 其需求管理的結果為一產品的需求計劃(DemandProgram)",
+      "B. 其需求管理的結果為一產品的需求計劃(Demand Program)",
       "C. 規劃中長期銷售量與生產量之間的關係",
       "D. 其目的為產生計劃中工單"
     ],
@@ -1429,7 +1500,7 @@
   },
   {
     "id": 120,
-    "question": "下列何者屬於生產規劃所需要的基本資料(1)物料資料主檔(MaterialMasterData)(2)途程(Routing)(3)工作中心(WorkCenter)(4)可用產能(AvailableCapacity)",
+    "question": "下列何者屬於生產規劃所需要的基本資料(1)物料資料主檔(Material Master Data)(2)途程(Routing)(3)工作中心(Work Center)(4)可用產能(Available Capacity)",
     "options": [
       "A. 124",
       "B. 123",
@@ -1453,7 +1524,7 @@
   },
   {
     "id": 122,
-    "question": "生產工單(ProductionOrder)在實際被發放到現場執行前，可有下列哪兩個狀態(1)Open(2)Released(3)Created(4)Fence",
+    "question": "生產工單(Production Order)在實際被發放到現場執行前，可有下列哪兩個狀態(1)Open(2)Released(3)Created(4)Fence",
     "options": [
       "A. 12",
       "B. 23",
@@ -1477,7 +1548,7 @@
   },
   {
     "id": 124,
-    "question": "在生產規劃與控制中，有關需求管理的敘述，下列何者正確(1)需求管理的功能在於決定完成品與重要次裝配品的需求量與運交日期(DeliveryDate)(2)需求管理與銷售與作業管理所規劃的對象皆為產品群(3)計劃中的獨立需求即等同於顧客獨立需求(4)需求管理的結果為需求計畫(DemandProgram)",
+    "question": "在生產規劃與控制中，有關需求管理的敘述，下列何者正確(1)需求管理的功能在於決定完成品與重要次裝配品的需求量與運交日期(Delivery Date)(2)需求管理與銷售與作業管理所規劃的對象皆為產品群(3)計劃中的獨立需求即等同於顧客獨立需求(4)需求管理的結果為需求計畫(Demand Program)",
     "options": [
       "A. 1234",
       "B. 14",
@@ -1489,7 +1560,7 @@
   },
   {
     "id": 125,
-    "question": "有關計劃中工單及生產工單(ProductionOrder)的敘述，以下何者正確(1)計劃中工單為一外購或生產之提案(Proposal)(2)生產工單(ProductionOrder)用以決定哪一產品或物料須進一步被處理(3)ReleasePeriod界定何時一計劃中工單可被轉換為生產工單(4)OpenningPeriod界定何時生產工單可被發放至現場",
+    "question": "有關計劃中工單及生產工單(Production Order)的敘述，以下何者正確(1)計劃中工單為一外購或生產之提案(Proposal)(2)生產工單(Production Order)用以決定哪一產品或物料須進一步被處理(3)Release Period界定何時一計劃中工單可被轉換為生產工單(4)Openning Period界定何時生產工單可被發放至現場",
     "options": [
       "A. 12",
       "B. 34",
@@ -1513,7 +1584,7 @@
   },
   {
     "id": 127,
-    "question": "下列哪一選項的順序為正確的MPS與MRP規劃步驟(1)淨需求計算(NetRequirementCalculation)(2)物料清單的展開(BOMExplosion)(3)排程(Scheduling)(4)內製或外購的決定(ProcurementType)(5)批量大小的計算(LotSizeCalculation)",
+    "question": "下列哪一選項的順序為正確的MPS與MRP規劃步驟(1)淨需求計算(Net Requirement Calculation)(2)物料清單的展開(BOM Explosion)(3)排程(Scheduling)(4)內製或外購的決定(Procurement Type)(5)批量大小的計算(Lot Size Calculation)",
     "options": [
       "A. 12345",
       "B. 15432",
@@ -1525,7 +1596,7 @@
   },
   {
     "id": 128,
-    "question": "下列哪兩個項目為ERP系統生產有關的物料可獲得性確認(AvailabilityCheck)的二個可能時點(1)當工單產生時(2)規劃需求時(3)當工單發放時(4)盤點時",
+    "question": "下列哪兩個項目為ERP系統生產有關的物料可獲得性確認(Availability Check)的二個可能時點(1)當工單產生時(2)規劃需求時(3)當工單發放時(4)盤點時",
     "options": [
       "A. 12",
       "B. 14",
@@ -1537,7 +1608,7 @@
   },
   {
     "id": 129,
-    "question": "生產規劃中的主規劃是指下列那哪兩個選項(1)銷售與作業規劃(2)需求管理(DemandManagement)(3)物料需求規劃(4)主生產規劃(MPS)",
+    "question": "生產規劃中的主規劃是指下列那哪兩個選項(1)銷售與作業規劃(2)需求管理(Demand Management)(3)物料需求規劃(4)主生產規劃(MPS)",
     "options": [
       "A. 12",
       "B. 23",
@@ -1551,25 +1622,25 @@
     "id": 130,
     "question": "在ERP系統生產規劃與控制模組(PP)中，關於生產規劃企業流程之描述，下列選項何者是錯誤",
     "options": [
-      "A. 在進行銷售與作業規劃(S&OP)前須先完成資料主檔(MasterData)的建立",
+      "A. 在進行銷售與作業規劃(S&OP)前須先完成資料主檔(Master Data)的建立",
       "B. 物料需求規劃工作執行完成後會進行銷售與作業規劃的工作",
-      "C. 需求管理(DemandManagement)工作完成後會進行主生產規劃(MasterProductionPlanning)工作",
-      "D. 銷售與作業規劃(S&OP)完成後會進行需求管理(DemandManagement)工作"
+      "C. 需求管理(Demand Management)工作完成後會進行主生產規劃(Master Production Planning)工作",
+      "D. 銷售與作業規劃(S&OP)完成後會進行需求管理(Demand Management)工作"
     ],
     "answer": "B",
-    "explanation": "在標準生產規劃流程中，銷售與作業規劃(S&OP)工作執行完成後，其結果會作為需求管理的輸入，隨後才進行MRP。因此選項B的順序是錯誤的。"
+    "explanation": "在標準生產規劃流程中，銷售與作業規劃(S&OP)工作執行完成後，其結果會作為需求管理的輸入，隨後才進行MRP。"
   },
   {
     "id": 131,
-    "question": "當ERP系統導入時，下列有關生產規劃與控制模組(PP)之敘述何者錯誤作",
+    "question": "當ERP系統導入時，下列有關生產規劃與控制模組(PP)之敘述何者錯誤",
     "options": [
       "A. 物料需求規劃(MRP)工作執行完成後會直接進行銷售與作業規劃(S&OP)的工作",
-      "B. 當執行銷售與作業規劃(S&OP)工作後，ERP系統流程會連結串到需求管理與主生產規劃兩項工",
+      "B. 當執行銷售與作業規劃(S&OP)工作後，ERP系統流程會連結串到需求管理與主生產規劃兩項工作",
       "C. 當主生產規劃執行後，ERP系統就會連結串到物料需求規劃(MRP)工作",
-      "D. 首先需要先建立PP模組相關資料主檔(MasterData)"
+      "D. 首先需要先建立PP模組相關資料主檔(Master Data)"
     ],
     "answer": "A",
-    "explanation": "物料需求規劃(MRP)是基於S&OP、需求管理與主生產規劃(MPS)的結果進行物料展開。MRP執行完後不會回頭進行S&OP，故選項A錯誤。"
+    "explanation": "物料需求規劃(MRP)是基於S&OP、需求管理與主生產規劃(MPS)的結果進行物料展開。MRP執行完後不會回頭進行S&OP。"
   },
   {
     "id": 132,
@@ -1662,7 +1733,7 @@
       "A. 成本",
       "B. 產品定位",
       "C. 整體經營策略",
-      "D. 是否已經建置資料倉儲(DataWarehouse)"
+      "D. 是否已經建置資料倉儲(Data Warehouse)"
     ],
     "answer": "D",
     "explanation": "企業評估自製(內製)或委外(外購)決策時，主要考慮經營策略、產品定位與成本結構。是否建置資料倉儲(Data Warehouse)與此決策無關。"
@@ -1671,7 +1742,7 @@
     "id": 140,
     "question": "那一張單據的內容包含以下的項目，請購品之簡短描述、料號、數量、單價、請購單位、聯絡人、交貨地點與注意事項、建議供應商以及該請購品可否有替代品",
     "options": [
-      "A. 請購單(PurchaseRequisition)",
+      "A. 請購單(Purchase Requisition)",
       "B. 生產工單",
       "C. 材料清單",
       "D. 計劃性工單"
@@ -1697,7 +1768,7 @@
     "options": [
       "A. 詢價單",
       "B. 採購單",
-      "C. 生產工單(ProductionOrder)",
+      "C. 生產工單(Production Order)",
       "D. 裝箱單"
     ],
     "answer": "C",
@@ -1732,7 +1803,7 @@
     "question": "企業的採購活動次數頻繁且種類繁多，涵括多種不同類型之採購，在企業採購類型中，下列有關「為企業維修與作業所需之採購(MRO)」的敘述，何者有誤",
     "options": [
       "A. 採購次數頻繁且採購量低",
-      "B. 與供應商組成策略聯盟(StrategicAlliances)",
+      "B. 與供應商組成策略聯盟(Strategic Alliances)",
       "C. 透過集中採購來改善",
       "D. 與供應商簽訂定期採購契約"
     ],
@@ -1746,7 +1817,7 @@
       "A. 到貨清單",
       "B. 報價單",
       "C. 採購單",
-      "D. 裝箱單(MaterialPackingSlip)"
+      "D. 裝箱單(Material Packing Slip)"
     ],
     "answer": "D",
     "explanation": "隨貨運送的「裝箱單(Material Packing Slip)」是由供應商準備，隨實際運送的貨物一起交給買方，用以清點實物箱數與品項。"
@@ -1830,7 +1901,7 @@
       "A. 快速回應系統",
       "B. 倉庫盤點系統",
       "C. 部門請購系統",
-      "D. 再訂購點系統(ReorderPointSystem)"
+      "D. 再訂購點系統(Reorder Point System)"
     ],
     "answer": "D",
     "explanation": "再訂購點系統(Reorder Point System)是在庫存數量低於預先設定的補貨點時，由系統根據安全庫存與前置時間自動發出請購需求的系統。"
@@ -1853,7 +1924,7 @@
     "options": [
       "A. 服務之採購",
       "B. 為企業維修與作業所需之採購",
-      "C. 為支持生產所需之採購(ProductionSupportItems)",
+      "C. 為支持生產所需之採購(Production Support Items)",
       "D. 原物料"
     ],
     "answer": "C",
@@ -1897,12 +1968,12 @@
   },
   {
     "id": 159,
-    "question": "下列哪項不屬於採購流程產生之相關文件ERP規劃師參考題型",
+    "question": "下列哪項不屬於採購流程產生之相關文件",
     "options": [
       "A. 詢價單(RFQ)",
       "B. 採購單(PO)",
       "C. 維修單",
-      "D. 裝箱單(MaterialPackingSlip)"
+      "D. 裝箱單(Material Packing Slip)"
     ],
     "answer": "C",
     "explanation": "採購流程相關文件包含詢價單(RFQ)、採購單(PO)與裝箱單等。維修單(Maintenance Order)屬於設備維護或售後服務範疇，不屬於採購流程文件。"
@@ -1912,12 +1983,12 @@
     "question": "在企業採購類型中，下列敘述何者為誤",
     "options": [
       "A. 為支持生產製造所需的採購例如產品製造完成後裝箱包裝的紙箱、捆帶、儲藏盒等",
-      "B. 資本設備(CapitalEquipment)之採購項目為流動性資產",
+      "B. 資本設備(Capital Equipment)之採購項目為流動性資產",
       "C. 維修與作業所需的採購其成本與成效較不受到重視",
       "D. 資本設備之採購金額通常很龐大"
     ],
     "answer": "B",
-    "explanation": "資本設備(Capital Equipment)如機器設備、廠房等，在會計上屬於固定資產，而非「流動性資產」，因此選項B的敘述錯誤。"
+    "explanation": "資本設備(Capital Equipment)如機器設備、廠房等，在會計上屬於固定資產，而非「流動性資產」。"
   },
   {
     "id": 161,
@@ -1926,34 +1997,34 @@
       "A. 原料類採購",
       "B. 服務採購",
       "C. 資本設備之採購",
-      "D. 半成品採購(SemiFinishedProductsandComponents)"
+      "D. 半成品採購(Semi-Finished Products and Components)"
     ],
     "answer": "D",
     "explanation": "為了降低品質變異與供應風險，採購企業通常會與供應關鍵半成品(Components)與代工組件的供應商建立策略聯盟，以確保供應鏈穩定。"
   },
   {
     "id": 162,
-    "question": "採購部門以小組研究方式進行價值分析以提升採購物件價值(=物件所具備的功能/該物件的成本)時，下列何者正確價值高成本6單位，則M物件價值高成本11單位，則M物件價值高成本4單位，則舊物件價值高",
+    "question": "採購部門以小組研究方式進行價值分析以提升採購物件價值(=物件所具備的功能/該物件的成本)時，下列何者正確",
     "options": [
-      "A. 採購物件K的功能3單位，成本5單位，採購物件M的功能3單位，成本3單位，則M物件",
-      "B. 某一舊採購物件K的功能5單位，成本5單位，功能相似的新詢價的採購物件M之功能5單位，",
-      "C. 某一舊採購物件K的功能5單位，成本5單位，功能相似的新詢價的採購物件M之功能8單位，",
-      "D. 某一舊採購物件K的功能5單位，成本5單位，功能相似的新詢價的採購物件M之功能5單位，"
+      "A. 採購物件K的功能3單位，成本5單位，採購物件M的功能3單位，成本3單位，則M物件價值高",
+      "B. 某一舊採購物件K的功能5單位，成本5單位，功能相似的新詢價的採購物件M之功能5單位，成本6單位，則M物件價值高",
+      "C. 某一舊採購物件K的功能5單位，成本5單位，功能相似的新詢價的採購物件M之功能8單位，成本11單位，則M物件價值高",
+      "D. 某一舊採購物件K的功能5單位，成本5單位，功能相似的新詢價的採購物件M之功能5單位，成本4單位，則舊物件價值高"
     ],
     "answer": "A",
-    "explanation": "價值 = 功能 / 成本。物件M的功能3，成本3，價值比為1；物件K的功能3，成本5，價值比為0.6，故M物件的價值高。選項A為正確答案。"
+    "explanation": "價值 = 功能 / 成本。物件M的功能3，成本3，價值比為1；物件K的功能3，成本5，價值比為0.6，故M物件的價值高。"
   },
   {
     "id": 163,
-    "question": "採購部門在評估供應商的方法時經常先計算出供應商績效指標SPI值作為評估的依據，而SPI=(採購總成本+非績效成本)/(採購總成本)，有關此指標之敘述下列何者錯誤非績效成本/採購總成本)為1",
+    "question": "採購部門在評估供應商的方法時經常先計算出供應商績效指標SPI值作為評估的依據，而SPI=(採購總成本+非績效成本)/(採購總成本)，有關此指標之敘述下列何者錯誤",
     "options": [
       "A. 如果與此供應商為第一次交易往來，則此供應商的SPI值為1",
       "B. 供應商的SPI值越大表示此供應商績效越差",
-      "C. 如果與此供應商為第一次交易往來，則此供應商的非績效成本與供應商的採購總成本之比值(即",
+      "C. 如果與此供應商為第一次交易往來，則此供應商的非績效成本與供應商的採購總成本之比值(即非績效成本/採購總成本)為1",
       "D. 任一供應商的SPI值不可能小於1"
     ],
     "answer": "C",
-    "explanation": "SPI計算公式為(採購總成本+非績效成本)/採購總成本。當無非績效成本時，SPI為1（最完美）。第一次交易無歷史非績效資料，其SPI亦為1，故C錯誤。"
+    "explanation": "SPI計算公式為(採購總成本+非績效成本)/採購總成本。當無非績效成本時，SPI為1（最完美）。第一次交易無歷史非績效資料，其SPI亦為1，故「比值為1」的敘述錯誤。"
   },
   {
     "id": 164,
@@ -1989,11 +2060,11 @@
       "D. 適合於當「內製」之固定成本偏高時採用"
     ],
     "answer": "B",
-    "explanation": "外購涉及到與外部供應商溝通、生產排程與長途運輸，其前置時間通常比企業內部自製(內製)來得長。因此選項B的敘述錯誤。"
+    "explanation": "外購涉及到與外部供應商溝通、生產排程與長途運輸，其前置時間通常比企業內部自製(內製)來得長。"
   },
   {
     "id": 167,
-    "question": "在企業採購管理中，影響內製決策之成本因素為何(1)購買成本(2)作業成本(OperatingExpense)(3)工廠營運成本(TotalFactoryCosts)(4)整體作業成本(TotalOperatingCosts(5)庫存成本",
+    "question": "在企業採購管理中，影響內製決策之成本因素為何(1)購買成本(2)作業成本(Operating Expense)(3)工廠營運成本(Total Factory Costs)(4)整體作業成本(Total Operating Costs(5)庫存成本",
     "options": [
       "A. 123",
       "B. 234",
@@ -2046,7 +2117,7 @@
       "A. MRO項目之採購金額逐漸增高，已成為主要採購項目之一",
       "B. 交通或服務亦是企業採購項目之一",
       "C. 電腦屬於資本設備之採購",
-      "D. 半成品(SemiFinishedProductsandComponents)之採購則逐漸減少"
+      "D. 半成品(Semi-Finished Products and Components)之採購則逐漸減少"
     ],
     "answer": "D",
     "explanation": "隨著企業委外製造與模組化生產的流行，半成品與組件的採購比重在不斷增加而非減少，因此「半成品之採購則逐漸減少」的敘述是錯誤的。"
@@ -2073,7 +2144,7 @@
       "D. 124"
     ],
     "answer": "A",
-    "explanation": "價值 = 功能 / 成本。不降低成本的前提下降低功能，會直接導致物品價值的下降，這並非提升價值的做法，因此選項A符合題意。"
+    "explanation": "價值 = 功能 / 成本。不降低成本的前提下降低功能，會直接導致物品價值的下降，這並非提升價值的做法，因此(3)符合題意。"
   },
   {
     "id": 174,
@@ -2089,7 +2160,7 @@
   },
   {
     "id": 175,
-    "question": "企業的採購通常都屬於物料管理模組(MaterialManagement,MM)，其範圍包含(1)訂單(2)採購(3)庫存管理(4)發票驗證",
+    "question": "企業的採購通常都屬於物料管理模組(Material Management, MM)，其範圍包含(1)訂單(2)採購(3)庫存管理(4)發票驗證",
     "options": [
       "A. 123",
       "B. 234",
@@ -2101,7 +2172,7 @@
   },
   {
     "id": 176,
-    "question": "在企業採購類型中，下面對於企業維修與作業所需之採購的描述，那些是正確的(1)英文意思為Maintenance,RepairandOperating,簡稱MRO(2)採購次數頻繁，但採購量低(3)支援生產製造所需的採購(4)分散各處使用，很難盤點(5)必須注意外觀設計，以吸引消費者興趣",
+    "question": "在企業採購類型中，下面對於企業維修與作業所需之採購的描述，那些是正確的(1)英文意思為Maintenance, Repair and Operating,簡稱MRO(2)採購次數頻繁，但採購量低(3)支援生產製造所需的採購(4)分散各處使用，很難盤點(5)必須注意外觀設計，以吸引消費者興趣",
     "options": [
       "A. 134",
       "B. 234",
@@ -2109,7 +2180,7 @@
       "D. 124"
     ],
     "answer": "D",
-    "explanation": "MRO採購(維修與作業採購)次數頻繁但採購量低，且物料分散於企業內部各處很難進行盤點。3是支持生產所需採購，5是成品外觀，故答案為D。"
+    "explanation": "MRO採購(維修與作業採購)次數頻繁但採購量低，且物料分散於企業內部各處很難進行盤點。3是支持生產所需採購，5是成品外觀，故答案為1、2、4。"
   },
   {
     "id": 177,
@@ -2125,21 +2196,21 @@
   },
   {
     "id": 178,
-    "question": "在ERP系統中企業採購系統與庫存管理系統通常是歸屬於物料管理(MaterialManagement,MM)模組，而關於採購系統中的請購作業之描述，下列選項何者錯誤啟動檢查是否需要重新找尋供應商來源功能，等決定供應商之處理作業完成後可以啟動釋出請購單功能",
+    "question": "在ERP系統中企業採購系統與庫存管理系統通常是歸屬於物料管理(Material Management, MM)模組，而關於採購系統中的請購作業之描述，下列選項何者錯誤",
     "options": [
-      "A. 物料需求規劃(MRP)執行後可以啟動建立請購單(PurchaseRequisition)功能",
-      "B. 如果個案公司有需要也可以透過人工直接鍵入系統的方式建立請購單(PurchaseRequisition)",
-      "C. 建立請購單(PurchaseRequisition)時會根據ERP系統的供應商主檔之歷史採購紀錄與交貨情形",
+      "A. 物料需求規劃(MRP)執行後可以啟動建立請購單(Purchase Requisition)功能",
+      "B. 如果個案公司有需要也可以透過人工直接鍵入系統的方式建立請購單(Purchase Requisition)",
+      "C. 建立請購單(Purchase Requisition)時會根據ERP系統的供應商主檔之歷史採購紀錄與交貨情形啟動檢查是否需要重新找尋供應商來源功能，等決定供應商之處理作業完成後可以啟動釋出請購單功能",
       "D. 請購單屬於企業外部文件，可以向外流傳"
     ],
     "answer": "D",
-    "explanation": "請購單(Purchase Requisition)是企業內部的請購需求文件，不屬於向外部供應商發送的外部文件，因此選項D的敘述是錯誤的。"
+    "explanation": "請購單(Purchase Requisition)是企業內部的請購需求文件，不屬於向外部供應商發送的外部文件。"
   },
   {
     "id": 179,
-    "question": "在ERP系統中企業採購系統與庫存管理系統通常是歸屬於物料管理(MaterialManagement,MM)模組，而關於採購系統中的採購品到貨作業之描述，下列選項何者錯誤理方式",
+    "question": "在ERP系統中企業採購系統與庫存管理系統通常是歸屬於物料管理(Material Management, MM)模組，而關於採購系統中的採購品到貨作業之描述，下列選項何者錯誤",
     "options": [
-      "A. 到貨作業時，萬一發現品質檢驗不符標準，到貨品如果屬於外購，則必須通知製造部門決定處",
+      "A. 到貨作業時，萬一發現品質檢驗不符標準，到貨品如果屬於外購，則必須通知製造部門決定處理方式",
       "B. 當採購品及相關文件收訖處理作業完成後，接著會啟動決定到貨之儲存位置及轉移類型功能",
       "C. 當決定到貨之儲存位置及轉移類型功能完成後，接著會準備確認移轉類型及倉儲位置指定作業",
       "D. 當採購品及相關文件收訖處理作業完成後，接著會啟動檢查貨品及隨附之文件功能"
@@ -2165,7 +2236,7 @@
     "options": [
       "A. 生產成本",
       "B. 存貨持有成本",
-      "C. 生產設置成本(SetupCost)",
+      "C. 生產設置成本(Setup Cost)",
       "D. 購買成本"
     ],
     "answer": "C",
@@ -2175,7 +2246,7 @@
     "id": 182,
     "question": "在庫存管理系統中，請問系統設定在每週三發出訂單補貨的為何種訂購時機決定之模式",
     "options": [
-      "A. 時間基準法則(Timebased)",
+      "A. 時間基準法則(Time-based)",
       "B. 再訂購點模式",
       "C. 成本基準法則",
       "D. 產品基準法則"
@@ -2188,7 +2259,7 @@
     "question": "在庫存管理系統中，請問何者是為了因應前置時間的不確定性所產生的總需求變異",
     "options": [
       "A. 存貨週轉",
-      "B. 安全庫存(SafetyStock)",
+      "B. 安全庫存(Safety Stock)",
       "C. 平均庫存量",
       "D. 安全需求量"
     ],
@@ -2200,8 +2271,8 @@
     "question": "庫存數字的記錄方式，因管理需求不同可分為存貨價值之記錄與存貨數量之記錄，其中前者的求算公式為",
     "options": [
       "A. 存貨數量*單位成本",
-      "B. 現有存貨量+已訂未交量已指定用途量",
-      "C. (收料數量發料數量)*單價",
+      "B. 現有存貨量+已訂未交量-已指定用途量",
+      "C. (收料數量-發料數量)*單價",
       "D. (存貨數量+計畫使用量)*單價"
     ],
     "answer": "A",
@@ -2257,10 +2328,10 @@
   },
   {
     "id": 189,
-    "question": "在庫存管理系統的倉儲作業中，呆料品項(SlowingmovingItem)主要的認定基準是",
+    "question": "在庫存管理系統的倉儲作業中，呆料品項(Slowing-moving Item)主要的認定基準是",
     "options": [
       "A. 品項價值",
-      "B. 品項存貨周轉率(TurnoverRate)",
+      "B. 品項存貨周轉率(Turnover Rate)",
       "C. 品項銷售量",
       "D. 品項庫存量"
     ],
@@ -2274,7 +2345,7 @@
       "A. 市場需求數量",
       "B. 訂單處理成本",
       "C. 存貨持有成本",
-      "D. 服務水準(ServiceLevel)"
+      "D. 服務水準(Service Level)"
     ],
     "answer": "D",
     "explanation": "在不確定的環境下，決定訂購時機(ROP)除考慮訂購成本與持有成本外，還必須引入「服務水準(Service Level)」來決定安全庫存量以防缺貨。"
@@ -2289,11 +2360,11 @@
       "D. 服務水準越低，安全庫存量越高"
     ],
     "answer": "D",
-    "explanation": "服務水準(Service Level)是指顧客需求能由庫存直接供貨的比率。服務水準要求越高，安全庫存量就必須越高，因此選項D的敘述錯誤。"
+    "explanation": "服務水準(Service Level)是指顧客需求能由庫存直接供貨的比率。服務水準要求越高，安全庫存量就必須越高。"
   },
   {
     "id": 192,
-    "question": "在庫存管理系統之倉儲作業中，有關週期盤點制(CycleCounting)的觀念，下列何者正確",
+    "question": "在庫存管理系統之倉儲作業中，有關週期盤點制(Cycle Counting)的觀念，下列何者正確",
     "options": [
       "A. 盤點時不關閉倉庫",
       "B. 盤點時不凍結庫存",
@@ -2308,7 +2379,7 @@
     "question": "請問庫存管理系統中，顧客需求或顧客訂單能由庫存品直接供貨的比率稱為",
     "options": [
       "A. 存貨週轉率",
-      "B. 服務水準(ServiceLevel)",
+      "B. 服務水準(Service Level)",
       "C. 前置時間",
       "D. 庫存比率"
     ],
@@ -2353,7 +2424,7 @@
   },
   {
     "id": 197,
-    "question": "在庫存管理系統中，下列何者非服務水準(ServiceLevel)的正確定義",
+    "question": "在庫存管理系統中，下列何者非服務水準(Service Level)的正確定義",
     "options": [
       "A. 顧客需求能由庫存品直接供貨的比率",
       "B. 顧客訂單能由庫存品直接供貨的比率",
@@ -2361,11 +2432,11 @@
       "D. 全部訂單數量/缺貨數量"
     ],
     "answer": "D",
-    "explanation": "服務水準(Service Level)可視為訂單滿足率，其計算通常為 1 - (缺貨數量/總需求數量)，選項D「全部訂單數量/缺貨數量」是錯誤的公式。"
+    "explanation": "服務水準(Service Level)可視為訂單滿足率，其計算通常為 1 - (缺貨數量/總需求數量)，「全部訂單數量/缺貨數量」是錯誤的公式。"
   },
   {
     "id": 198,
-    "question": "在庫存管理系統中，ABC分析法是利用柏拉圖8020法則所發展出來的存貨分類與管制方法，而使用ABC分析的主要目的為能管理何種商品",
+    "question": "在庫存管理系統中，ABC分析法是利用柏拉圖80-20法則所發展出來的存貨分類與管制方法，而使用ABC分析的主要目的為能管理何種商品",
     "options": [
       "A. 高流通低單價",
       "B. 低流通低單價",
@@ -2377,22 +2448,22 @@
   },
   {
     "id": 199,
-    "question": "在庫存管理系統中，ABC分析是利用柏拉圖8020法則所發展出來的存貨分類與管制方法，以下有關ABC分析法的觀念何者有誤",
+    "question": "在庫存管理系統中，ABC分析是利用柏拉圖80-20法則所發展出來的存貨分類與管制方法，以下有關ABC分析法的觀念何者有誤",
     "options": [
       "A. A類存貨表最重要品項類別，B類表次重要品項，C類表較不重要品項",
       "B. 根據各類存貨所帶來的經濟效益及所消耗的費用資源之相對關係作為實施重點管理的基礎",
-      "C. A類佔全部庫存價值的7080%，C類佔全部庫存價值的515%，其餘則歸類為B類",
-      "D. A類存貨品項約1030%，C類存貨品項約4060%，其餘則歸類為B類"
+      "C. A類佔全部庫存價值的70-80%，C類佔全部庫存價值的5-15%，其餘則歸類為B類",
+      "D. A類存貨品項約10-30%，C類存貨品項約40-60%，其餘則歸類為B類"
     ],
     "answer": "B",
-    "explanation": "ABC分析表製作時，主要是根據物料的「年度使用金額（即年使用量*單價）」對物料項目進行高低排序與分類，而非選項B所述的消耗費用資源。"
+    "explanation": "ABC分析表製作時，主要是根據物料的「年度使用金額（即年使用量*單價）」對物料項目進行高低排序與分類，而非「所消耗的費用資源」。"
   },
   {
     "id": 200,
     "question": "在庫存管理系統中，下列何項工作不屬於倉儲作業的功能",
     "options": [
       "A. 收料作業",
-      "B. 因購買物料產生的應付帳款(AccountsPayable)管理",
+      "B. 因購買物料產生的應付帳款(Accounts Payable)管理",
       "C. 呆廢料處理",
       "D. 盤點作業"
     ],
@@ -2409,11 +2480,11 @@
       "D. 前置時間為零"
     ],
     "answer": "A",
-    "explanation": "基本經濟訂購量(EOQ)模型的假設包含：需求為常數、前置時間確定、不允許缺貨且不考慮數量折扣。因此選項A符合題意。"
+    "explanation": "基本經濟訂購量(EOQ)模型的假設包含：需求為常數、前置時間確定、不允許缺貨且不考慮數量折扣。因此「考慮數量折扣」不在基本假設之中。"
   },
   {
     "id": 202,
-    "question": "在庫存管理系統中，ABC分析法是利用柏拉圖8020法則所發展出來的存貨分類與管制方法，其分類的方式通常係根據何種原則來進行",
+    "question": "在庫存管理系統中，ABC分析法是利用柏拉圖80-20法則所發展出來的存貨分類與管制方法，其分類的方式通常係根據何種原則來進行",
     "options": [
       "A. 物料用途",
       "B. 物料年度使用金額",
@@ -2425,10 +2496,10 @@
   },
   {
     "id": 203,
-    "question": "在庫存管理的領域中有些相當重要的專有名詞，這些專有名詞在學術討論及實務上被使用，因此暸解這些專有名詞所代表的意義是必要的，在下列選項中與「服務水準(ServiceLevel)」無關的是",
+    "question": "在庫存管理的領域中有些相當重要的專有名詞，這些專有名詞在學術討論及實務上被使用，因此暸解這些專有名詞所代表的意義是必要的，在下列選項中與「服務水準(Service Level)」無關的是",
     "options": [
-      "A. 供貨率(FillRate)",
-      "B. 訂單滿足率(FulfillRate)",
+      "A. 供貨率(Fill Rate)",
+      "B. 訂單滿足率(Fulfill Rate)",
       "C. 顧客需求或顧客訂單能由庫存品直接存貨供應的比率",
       "D. 業務人員組織層級"
     ],
@@ -2437,9 +2508,9 @@
   },
   {
     "id": 204,
-    "question": "在庫存管理的領域中有些相當重要的專有名詞，這些專有名詞在學術討論及實務上被使用，因此暸解這些專有名詞所代表的意義是必要的，在下列選項中與「前置時間(LeadTime)」有關的是",
+    "question": "在庫存管理的領域中有些相當重要的專有名詞，這些專有名詞在學術討論及實務上被使用，因此暸解這些專有名詞所代表的意義是必要的，在下列選項中與「前置時間(Lead Time)」有關的是",
     "options": [
-      "A. 從顧客發出詢價(Inquire)單到顧客訂單(CustomerOrder)正式下達的時間",
+      "A. 從顧客發出詢價(Inquire)單到顧客訂單(Customer Order)正式下達的時間",
       "B. 從採購訂單發出(Issue)到收到貨品(Receive)的時間",
       "C. 從貨品到達倉庫到品檢完畢可以使用貨品的時間",
       "D. 生產時的寬放時間"
@@ -2458,18 +2529,6 @@
     ],
     "answer": "A",
     "explanation": "訂購時機的時間基準法則(Time-based)是指企業採用「固定訂購週期模式」，在固定的時間間隔內檢查庫存並發出補貨需求。"
-  },
-  {
-    "id": 206,
-    "question": "在庫存管理系統中，物料分類可依用途、材質與成本結構分類，其中的用途又可以細分為",
-    "options": [
-      "A. 直接材料、間接材料",
-      "B. 原物料、在製品、製成品、維修與作業品項",
-      "C. 耗材、人事、設備、機器",
-      "D. 製造用途、銷售用途、研發用途、人事用途"
-    ],
-    "answer": "B",
-    "explanation": "物料分類依「用途」細分，可分為直接用於製造的「原物料、在製品、製成品」，以及非直接生產用的「維修與作業品項(MRO)」。"
   },
   {
     "id": 206,
@@ -2512,7 +2571,7 @@
     "question": "在庫存管理系統的倉儲作業中，選定一特定日，關閉倉庫，動員所有人力，以最短的時間清點現存所有物料的盤點方式稱為",
     "options": [
       "A. ABC盤點制",
-      "B. 定期盤點制(PeriodicCounting)",
+      "B. 定期盤點制(Periodic Counting)",
       "C. 循環盤點制",
       "D. 複合盤點制"
     ],
@@ -2565,11 +2624,11 @@
       "D. 存貨管制系統為一用以監控與存量管制相關決策制定之參數"
     ],
     "answer": "B",
-    "explanation": "品項(Item)在ERP與物流中指的是一個具體的物料、商品或庫存最小單位(SKU)，「物料用途區分」並非品項的定義，故B敘述錯誤。"
+    "explanation": "品項(Item)在ERP與物流中指的是一個具體的物料、商品或庫存最小單位(SKU)，「物料用途區分」並非品項的定義。"
   },
   {
     "id": 214,
-    "question": "在庫存管理系統中，如果100位顧客需求中，有87位顧客能由貨架或成品倉庫中直接供貨，則意謂著其服務水準(ServiceLevel)為ERP規劃師參考題型",
+    "question": "在庫存管理系統中，如果100位顧客需求中，有87位顧客能由貨架或成品倉庫中直接供貨，則意謂著其服務水準(Service Level)為",
     "options": [
       "A. 13%",
       "B. 87%",
@@ -2581,7 +2640,7 @@
   },
   {
     "id": 215,
-    "question": "在ERP系統中訂購時機或再訂購點(ROP)可以解決需求不確定(Uncertainty)的庫存管理問題，的計算公式為LT*D+SS，假如Tim公司的產品Z的ROP為400件，期望前置時間LT為3ROP天，每一天的期望需求量D是120件，則Z產品的安全庫存量SS應該為多少件",
+    "question": "在ERP系統中訂購時機或再訂購點(ROP)可以解決需求不確定(Uncertainty)的庫存管理問題，ROP的計算公式為LT*D+SS，假如Tim公司的產品Z的ROP為400件，期望前置時間LT為3天，每一天的期望需求量D是120件，則Z產品的安全庫存量SS應該為多少件",
     "options": [
       "A. 30",
       "B. 35",
@@ -2593,7 +2652,7 @@
   },
   {
     "id": 216,
-    "question": "在ERP系統中的庫存管理機制中，假設Super公司採用經濟生產批量(EPQ)模型進行決策，則其最高存量與經濟生產批量Q*是不同的，已知該公司一年的銷貨量為45000單位，最高存量為1800單位，經濟生產批量Q*為每批次2400單位，通常模式的平均存貨量計算公式為(最高存量)/2，EPQ而存貨周轉率的公式可以等於(一年的銷貨量)/(年度平均存貨量)，試求出存貨周轉率為多少",
+    "question": "在ERP系統中的庫存管理機制中，假設Super公司採用經濟生產批量(EPQ)模型進行決策，則其最高存量與經濟生產批量Q*是不同的，已知該公司一年的銷貨量為45000單位，最高存量為1800單位，經濟生產批量Q*為每批次2400單位，通常EPQ模式的平均存貨量計算公式為(最高存量)/2，而存貨周轉率的公式可以等於(一年的銷貨量)/(年度平均存貨量)，試求出存貨周轉率為多少",
     "options": [
       "A. 65",
       "B. 60",
@@ -2617,7 +2676,7 @@
   },
   {
     "id": 218,
-    "question": "由柏拉圖(Pareto)8020法則所發展出的ABC分析法是一種存貨分類與管制方法，ABC分析表的製作可由出貨資料與物料主檔資料彙整，製作過程中須求算每一品項每年耗用金額，其計算公式為(年使用量)*(單價)，假設BIS公司的產品R4的年使用量為400個，已知產品R4的每年耗用金額為8000元，則產品R4的單價為多少元",
+    "question": "由柏拉圖(Pareto)80-20法則所發展出的ABC分析法是一種存貨分類與管制方法，ABC分析表的製作可由出貨資料與物料主檔資料彙整，製作過程中須求算每一品項每年耗用金額，其計算公式為(年使用量)*(單價)，假設BIS公司的產品R4的年使用量為400個，已知產品R4的每年耗用金額為8000元，則產品R4的單價為多少元",
     "options": [
       "A. 20",
       "B. 25",
@@ -2653,11 +2712,11 @@
   },
   {
     "id": 221,
-    "question": "收料單位執行收料作業時，在數量與品質驗收作業完成後，應依照數量與品質驗收的結果決定後續處理作業，依照不同的驗收結果與其後續處理作業的敘述，何者的後續處理方式錯誤再通知採購單位將超出的部份進行採購補單作業之價格",
+    "question": "收料單位執行收料作業時，在數量與品質驗收作業完成後，應依照數量與品質驗收的結果決定後續處理作業，依照不同的驗收結果與其後續處理作業的敘述，何者的後續處理方式錯誤",
     "options": [
       "A. 品質、數量皆符合：此時將由收料單位接收入庫或送交現場領用",
-      "B. 品質核可、數量超出：若該品項屬於常用料件，則超出的部份不論數量多寡皆可全數點收入庫，",
-      "C. 品質核可、數量短少：企業得要求供應商補交，如決定不補交者，則可自總價中扣除相等部份",
+      "B. 品質核可、數量超出：若該品項屬於常用料件，則超出的部份不論數量多寡皆可全數點收入庫，再通知採購單位將超出的部份進行採購補單作業",
+      "C. 品質核可、數量短少：企業得要求供應商補交，如決定不補交者，則可自總價中扣除相等部份之價格",
       "D. 品質不符：無法使用之材料應辦理退貨並請供應商補交新材料"
     ],
     "answer": "B",
@@ -2665,15 +2724,15 @@
   },
   {
     "id": 222,
-    "question": "出料作業因出貨原因不同會有不同的出貨對象與執行方式，下列針對不同的出貨原因執行的出料作業方式的描述，何者有誤料正式登錄系統時，即不再允許人為更改出貨資訊。若有必要進行變動時，應依照企業之標準作業流程執行，並由系統自動更新相關的數據以確保系統之一致性單所需數量，以編製用料計畫表，進行材料發放作業料，查核其數量與品項。確認無誤時，則更新庫存數字並登錄退貨交易，登錄完成後列印相關文件登錄報廢交易",
+    "question": "出料作業因出貨原因不同會有不同的出貨對象與執行方式，下列針對不同的出貨原因執行的出料作業方式的描述，何者有誤",
     "options": [
-      "A. 送交客戶之出貨：為確保實際送貨品項之品質與數量與出貨文件所記錄之內容一致，當初或資",
-      "B. 製造部門提領生產用料：發料作業涉及材枓用量控制問題，應根據銷售資料與BOM表求算訂",
-      "C. 退回供應商之退貨：當出庫品項為由供應商訂購取得之商品時，應參考相關訂購及收料相關資",
-      "D. 報廢料處理：庫存管理單位對料件有不堪使用疑慮時，為確保產品的品質應逕行報廢該料件後"
+      "A. 送交客戶之出貨：為確保實際送貨品項之品質與數量與出貨文件所記錄之內容一致，當初或資料正式登錄系統時，即不再允許人為更改出貨資訊。若有必要進行變動時，應依照企業之標準作業流程執行，並由系統自動更新相關的數據以確保系統之一致性",
+      "B. 製造部門提領生產用料：發料作業涉及材枓用量控制問題，應根據銷售資料與BOM表求算訂單所需數量，以編製用料計畫表，進行材料發放作業",
+      "C. 退回供應商之退貨：當出庫品項為由供應商訂購取得之商品時，應參考相關訂購及收料相關資料，查核其數量與品項。確認無誤時，則更新庫存數字並登錄退貨交易，登錄完成後列印相關文件",
+      "D. 報廢料處理：庫存管理單位對料件有不堪使用疑慮時，為確保產品的品質應逕行報廢該料件後登錄報廢交易"
     ],
     "answer": "D",
-    "explanation": "不堪使用的物料報廢處理，必須依照企業的內部核決權限進行評估與簽核，庫存單位不可「逕行」報廢並登錄，因此選項D的描述有誤。"
+    "explanation": "不堪使用的物料報廢處理，必須依照企業的內部核決權限進行評估與簽核，庫存單位不可「逕行」報廢並登錄。"
   },
   {
     "id": 223,
@@ -2697,16 +2756,16 @@
       "D. 35%"
     ],
     "answer": "D",
-    "explanation": "20位顧客中有13位能直接滿足，缺貨人數為 7人，缺貨率 = 7 / 20 = 35%，故選項D正確。"
+    "explanation": "20位顧客中有13位能直接滿足，缺貨人數為 7人，缺貨率 = 7 / 20 = 35%。"
   },
   {
     "id": 225,
-    "question": "在庫存管理系統中，有關存貨周轉率(InventoryTurnoverRate)的敘述，下列何者正確",
+    "question": "在庫存管理系統中，有關存貨周轉率(Inventory Turnover Rate)的敘述，下列何者正確",
     "options": [
       "A. 假如其他因素不變，當年度平均庫存量愈大，則存貨周轉率越大",
       "B. 假如其他因素不變，當一年的銷貨總成本越小，則存貨周轉率越大",
-      "C. 存貨周轉率(InventoryTurnoverRate)越大經濟效益愈好",
-      "D. 呆料(SlowingmovingItem)是指存貨周轉率越大"
+      "C. 存貨周轉率(Inventory Turnover Rate)越大經濟效益愈好",
+      "D. 呆料(Slowing-moving Item)是指存貨周轉率越大"
     ],
     "answer": "C",
     "explanation": "存貨周轉率越高，代表資金週轉越快、呆滯庫存越少，企業的經濟效益就越好。呆料是指存貨周轉率極低的物料。"
@@ -2725,7 +2784,7 @@
   },
   {
     "id": 227,
-    "question": "U2公司所建置的ERP系統中，有關庫存管理的機制採取經濟訂購量(EOQ)模型，其中年度存貨總成本的計算公式為(購買成本)+(訂購設置成本)+(持有成本)，已知在經濟訂購批量Q*決策TC下的各成本分別為年度購買成本320元，年度訂購設置成本8元，年度持有成本8元，則在經濟訂購批量Q*決策下的年度存貨總成本TC*為多少元",
+    "question": "U2公司所建置的ERP系統中，有關庫存管理的機制採取經濟訂購量(EOQ)模型，其中年度存貨總成本TC的計算公式為(購買成本)+(訂購設置成本)+(持有成本)，已知在經濟訂購批量Q*決策下的各成本分別為年度購買成本320元，年度訂購設置成本8元，年度持有成本8元，則在經濟訂購批量Q*決策下的年度存貨總成本TC*為多少元",
     "options": [
       "A. 330",
       "B. 480",
@@ -2745,7 +2804,7 @@
       "D. 7"
     ],
     "answer": "C",
-    "explanation": "年度訂購次數 K* = 總需求量 D / 經濟訂購批量 Q* = 64 / 8 = 8次，故選C。"
+    "explanation": "年度訂購次數 K* = 總需求量 D / 經濟訂購批量 Q* = 64 / 8 = 8次。"
   },
   {
     "id": 229,
@@ -2773,7 +2832,7 @@
   },
   {
     "id": 231,
-    "question": "在ERP系統中通常會透過存貨價值之記錄來瞭解整個公司財務活動之規劃與短期營運資金之掌控，而存貨價值之計價方式可以用下列公式求得，存貨價值=(存貨數量)*(單位成本)，已知Nix公司在某一時段中的存貨數量為320單位，單位成本為每個3元，則存貨價值為多少元ERP規劃師參考題型",
+    "question": "在ERP系統中通常會透過存貨價值之記錄來瞭解整個公司財務活動之規劃與短期營運資金之掌控，而存貨價值之計價方式可以用下列公式求得，存貨價值=(存貨數量)*(單位成本)，已知Nix公司在某一時段中的存貨數量為320單位，單位成本為每個3元，則存貨價值為多少元",
     "options": [
       "A. 945",
       "B. 950",
@@ -2781,11 +2840,11 @@
       "D. 965"
     ],
     "answer": "C",
-    "explanation": "存貨價值 = 存貨數量 * 單位成本 = 320 * 3 = 960元，故選C。"
+    "explanation": "存貨價值 = 存貨數量 * 單位成本 = 320 * 3 = 960元。"
   },
   {
     "id": 232,
-    "question": "在ERP系統中庫存數字的記錄方式因為管理需求之不同，基本上可以分為存貨價值之記錄與存貨數量之記錄兩種方式，錯誤的庫存記錄將導致許多重大的營運問題，而庫存數量的計算方式可以為下列的計算公式，有效庫存量=(現有庫存量)+(已訂未交量)(已指定用途量)，已知Page公司X7產品的現有庫存量有45件，已訂未交量有15件，已指定用途量有45件，則有效庫存量為幾件",
+    "question": "在ERP系統中庫存數字的記錄方式因為管理需求之不同，基本上可以分為存貨價值之記錄與存貨數量之記錄兩種方式，錯誤的庫存記錄將導致許多重大的營運問題，而庫存數量的計算方式可以為下列的計算公式，有效庫存量=(現有庫存量)+(已訂未交量)-(已指定用途量)，已知Page公司X7產品的現有庫存量有45件，已訂未交量有15件，已指定用途量有45件，則有效庫存量為幾件",
     "options": [
       "A. 15",
       "B. 19",
@@ -2793,7 +2852,7 @@
       "D. 23"
     ],
     "answer": "A",
-    "explanation": "有效庫存量 = 現有庫存量 + 已訂未交量 - 已指定用途量 = 45 + 15 - 45 = 15件，故選A。"
+    "explanation": "有效庫存量 = 現有庫存量 + 已訂未交量 - 已指定用途量 = 45 + 15 - 45 = 15件。"
   },
   {
     "id": 233,
@@ -2845,15 +2904,15 @@
   },
   {
     "id": 237,
-    "question": "在庫存管理系統中，下列有關倉庫中庫存物料的敘述何者為非者",
+    "question": "在庫存管理系統中，下列有關倉庫中庫存物料的敘述何者為非",
     "options": [
       "A. 庫存物料是否為「呆料」可以庫存周轉率之高低決定之",
       "B. 庫存物料是否為「廢料」可以庫存周轉率之高低決定之",
-      "C. 所謂「呆料」乃指物料的庫存周轉率低、使用機會小，然而卻並未曾喪失物料原有的特性功能",
+      "C. 所謂「呆料」乃指物料的庫存周轉率低、使用機會小，然而卻並未曾喪失物料原有的特性功能者",
       "D. 「廢料」之產生是因為物料已喪失或部份喪失物料原有之功能特性，不再具有使用價值"
     ],
     "answer": "B",
-    "explanation": "「廢料」是指喪失原有功能不再具備使用價值的物料，是由物理與品質屬性判斷，而非由庫存周轉率之高低決定，故選項B敘述錯誤。"
+    "explanation": "「廢料」是指喪失原有功能不再具備使用價值的物料，是由物理與品質屬性判斷，而非由庫存周轉率之高低決定。"
   },
   {
     "id": 238,
@@ -2889,7 +2948,7 @@
       "D. 一年的銷貨總成本"
     ],
     "answer": "B",
-    "explanation": "存貨周轉率 = 一年銷貨總成本 / 年度平均庫存量。其計算與物料的「年度平均使用量」無直接關係，故選B。"
+    "explanation": "存貨周轉率 = 一年銷貨總成本 / 年度平均庫存量。其計算與物料的「年度平均使用量」無直接關係。"
   },
   {
     "id": 241,
@@ -2913,7 +2972,7 @@
       "D. 四項作業內容有收料、發料、呆料與廢料處理、盤點等作業"
     ],
     "answer": "B",
-    "explanation": "倉儲作業指物料的收發保管。選項B中「決算」屬於財務會計(FI)模組在會計期末的帳務處理，不屬於實體倉儲作業的階段。"
+    "explanation": "倉儲作業指物料的收發保管。「決算」屬於財務會計(FI)模組在會計期末的帳務處理，不屬於實體倉儲作業的階段。"
   },
   {
     "id": 243,
@@ -2973,7 +3032,7 @@
       "D. 進行盤點作業有助於及早修正庫存紀錄之錯誤"
     ],
     "answer": "A",
-    "explanation": "收料作業(Goods Receipt)是採購或生產活動的後續實體接收作業，可視為倉儲管理的前置作業，與「成本控制(CO)模組」無直接關係，故A錯誤。"
+    "explanation": "收料作業(Goods Receipt)是採購或生產活動的後續實體接收作業，可視為倉儲管理的前置作業，與「成本控制(CO)模組」無直接關係。"
   },
   {
     "id": 248,
@@ -3013,7 +3072,7 @@
   },
   {
     "id": 251,
-    "question": "在ERP系統中通常會以存貨周轉率(InventoryTurnoverRate)來掌控存貨在倉儲系統中的流動性，甚至作為檢視是否為呆料(SlowingmovingItem)的基準，過程中首先必須計算出物料的標準儲存日數，其公式為物料標準儲存日數=(公司的一年營運時間)/(平均存貨週轉率)，接著必須與物料平均標準儲存日數比較，大於物料平均標準儲存日數者可被認定為呆料，假設物料平均標準儲存日數為25天，而該公司的一年營運時間為250天，則下列哪一個物料會被視為呆料處理",
+    "question": "在ERP系統中通常會以存貨周轉率(Inventory Turnover Rate)來掌控存貨在倉儲系統中的流動性，甚至作為檢視是否為呆料(Slowing-moving Item)的基準，過程中首先必須計算出物料的標準儲存日數，其公式為物料標準儲存日數=(公司的一年營運時間)/(平均存貨週轉率)，接著必須與物料平均標準儲存日數比較，大於物料平均標準儲存日數者可被認定為呆料，假設物料平均標準儲存日數為25天，而該公司的一年營運時間為250天，則下列哪一個物料會被視為呆料處理",
     "options": [
       "A. S1物料的存貨周轉率為12",
       "B. S2物料的存貨周轉率為8",
@@ -3025,7 +3084,7 @@
   },
   {
     "id": 252,
-    "question": "在庫存管理系統中，經濟訂購批量模型(EconomicOrderQuantity,EOQ)中的總成本包含(1)訂購準備成本(2)倉儲成本(3)購買成本(4)持有成本",
+    "question": "在庫存管理系統中，經濟訂購批量模型(Economic Order Quantity, EOQ)中的總成本包含(1)訂購準備成本(2)倉儲成本(3)購買成本(4)持有成本",
     "options": [
       "A. 1234",
       "B. 123",
@@ -3037,7 +3096,7 @@
   },
   {
     "id": 253,
-    "question": "收料作業可視為採購系統之後續作業，亦可視為倉儲管理的前置作業，也是庫存管理系統的一部分，在ERP系統中是歸屬於物料管理(MaterialManagement,MM)模組，而關於訂購補貨收料作業流程之描述，下列選項何者是錯誤",
+    "question": "收料作業可視為採購系統之後續作業，亦可視為倉儲管理的前置作業，也是庫存管理系統的一部分，在ERP系統中是歸屬於物料管理(Material Management, MM)模組，而關於訂購補貨收料作業流程之描述，下列選項何者是錯誤",
     "options": [
       "A. 收料作業為採購系統的前置作業，亦可視為倉儲管理的後續作業",
       "B. 當進料與相關單據檢閱功能啟動後發現資料有不一致時，ERP系統會進入退貨作業",
@@ -3045,23 +3104,23 @@
       "D. 當訂購商品進貨計畫與訂貨商品到貨通知同時確認成立時，進料與相關單據檢閱功能被啟動"
     ],
     "answer": "A",
-    "explanation": "收料作業(Goods Receipt)是採購系統的後續實體確認，亦是倉儲管理的前置作業，因此選項A將其順序倒置，是錯誤的描述。"
+    "explanation": "收料作業(Goods Receipt)是採購系統的後續實體確認，亦是倉儲管理的前置作業，因此「採購系統的前置作業，亦可視為倉儲管理的後續作業」將其順序倒置，是錯誤的描述。"
   },
   {
     "id": 254,
-    "question": "收料作業可視為採購系統之後續作業，亦可視為倉儲管理的前置作業，也是庫存管理系統的一部分，在ERP系統中是歸屬於物料管理(MaterialManagement,MM)模組，而關於訂購補貨收料作業流程之描述，下列選項何者錯誤購部門並接著列印進貨單據進貨商品入庫事件",
+    "question": "收料作業可視為採購系統之後續作業，亦可視為倉儲管理的前置作業，也是庫存管理系統的一部分，在ERP系統中是歸屬於物料管理(Material Management, MM)模組，而關於訂購補貨收料作業流程之描述，下列選項何者錯誤",
     "options": [
       "A. 當進料與相關單據檢閱功能啟動後發現資料無誤時，ERP系統會進入訂購商品確認",
-      "B. 當ERP系統會進入訂購商品確認後，會進入更新庫存資料狀態，等更新庫存資料後，會通知採",
-      "C. 當ERP系統會進入訂購商品確認後，會進入進貨商品儲存計畫狀態，接著會通知倉儲部門執行",
+      "B. 當ERP系統會進入訂購商品確認後，會進入更新庫存資料狀態，等更新庫存資料後，會通知採購部門並接著列印進貨單據",
+      "C. 當ERP系統會進入訂購商品確認後，會進入進貨商品儲存計畫狀態，接著會通知倉儲部門執行進貨商品入庫事件",
       "D. 倉儲管理為收料作業的前置作業，亦可視為採購系統的後續作業"
     ],
     "answer": "D",
-    "explanation": "在物流流程中，收料作業是倉儲管理的前置作業，而倉儲保管是收料的後續作業，因此選項D稱「倉儲管理為收料作業的前置作業」是錯誤的。"
+    "explanation": "在物流流程中，收料作業是倉儲管理的前置作業，而倉儲保管是收料的後續作業，因此「倉儲管理為收料作業的前置作業」是錯誤的。"
   },
   {
     "id": 255,
-    "question": "收料作業可視為採購系統之後續作業，亦可視為倉儲管理的前置作業，也是庫存管理系統的一部分，在ERP系統中是歸屬於物料管理(MaterialManagement,MM)模組，而關於收料入庫者為製造單位生產完成的在製品或製成品時，下列選項何者是錯誤",
+    "question": "收料作業可視為採購系統之後續作業，亦可視為倉儲管理的前置作業，也是庫存管理系統的一部分，在ERP系統中是歸屬於物料管理(Material Management, MM)模組，而關於收料入庫者為製造單位生產完成的在製品或製成品時，下列選項何者是錯誤",
     "options": [
       "A. 當入庫收料計畫與生產品項完成通知同時確認成立時，入庫資料檢閱功能被啟動",
       "B. 當入庫資料檢閱功能完成後，如有待驗品項狀態則會後續啟動品質系統功能進行品質檢驗",
@@ -3069,7 +3128,7 @@
       "D. 當入庫資料檢閱功能完成後，如無誤則會進入更新庫存數量與價格資料狀態"
     ],
     "answer": "C",
-    "explanation": "在製品或製成品入庫無誤時，應由倉儲部門執行實體商品入庫活動，而非「通知製造部門執行入庫」，製造部門只負責移交，故C錯誤。"
+    "explanation": "在製品或製成品入庫無誤時，應由倉儲部門執行實體商品入庫活動，而非「通知製造部門執行入庫」，製造部門只負責移交。"
   },
   {
     "id": 256,
@@ -3093,7 +3152,7 @@
       "D. 結帳目的是為了釐清各期績效權責"
     ],
     "answer": "B",
-    "explanation": "結帳作業只結清「虛帳戶」（收入與費用），使餘額歸零以釐清當期績效。「實帳戶」（資產、負債、權益）只作餘額結轉下期，不予結清，故B錯誤。"
+    "explanation": "結帳作業只結清「虛帳戶」（收入與費用），使餘額歸零以釐清當期績效。「實帳戶」（資產、負債、權益）只作餘額結轉下期，不予結清。"
   },
   {
     "id": 258,
@@ -3109,7 +3168,7 @@
   },
   {
     "id": 259,
-    "question": "在國際財務報導準則(InternationalFinancialReportingStandards,IFRS)的規範下，企業若使用第三層的輸入層衡量標的物的公允價值(FairValue)時，報表應揭露衡量",
+    "question": "在國際財務報導準則(International Financial Reporting Standards, IFRS)的規範下，企業若使用第三層的輸入層衡量標的物的公允價值(Fair Value)時，報表應揭露衡量",
     "options": [
       "A. 對當期損益或其他綜合損益之影響",
       "B. 對當期資產負債或其他綜合損益之影響",
@@ -3165,7 +3224,7 @@
       "D. 物料管理模組(MM)的訂購原物料驗收完成時會自動啟動更新應收帳款會計分類帳戶"
     ],
     "answer": "D",
-    "explanation": "物料管理(MM)模組的訂購原物料驗收完成時，代表收到了貨物但尚未付款，系統會自動更新「應付帳款(AP)」而非「應收帳款(AR)」，故D錯誤。"
+    "explanation": "物料管理(MM)模組的訂購原物料驗收完成時，代表收到了貨物但尚未付款，系統會自動更新「應付帳款(AP)」而非「應收帳款(AR)」。"
   },
   {
     "id": 264,
@@ -3189,7 +3248,7 @@
       "D. 可依實際需求隨時要求最即時、最正確的財務資訊報導"
     ],
     "answer": "A",
-    "explanation": "財務報告循環產出的報表（如資產負債表、損益表）不僅供外部利益關係人參考，亦是企業「內部經營管理者」制定決策的重要依據，故A敘述有誤。"
+    "explanation": "財務報告循環產出的報表（如資產負債表、損益表）不僅供外部利益關係人參考，亦是企業「內部經營管理者」制定決策的重要依據。"
   },
   {
     "id": 266,
@@ -3205,15 +3264,15 @@
   },
   {
     "id": 267,
-    "question": "從財會作業的角度來看，關於組織與客戶之間的關係敘述，下列何者錯誤銷部門依照客戶訂單上指定的規格與數量提供給客戶後，ERP系統便會自動將該客戶記錄為該筆交易款項的債權人",
+    "question": "從財會作業的角度來看，關於組織與客戶之間的關係敘述，下列何者錯誤",
     "options": [
       "A. 組織須要建立即時而正確的客戶資料",
       "B. 組織存在的目的便是要提供客戶所需要的產品或服務，以求永續經營",
-      "C. 行銷部門人員依照客戶資料進行促銷活動、爭取訂單，組織將貨品或服務由業務部門人員或行",
+      "C. 行銷部門人員依照客戶資料進行促銷活動、爭取訂單，組織將貨品或服務由業務部門人員或行銷部門依照客戶訂單上指定的規格與數量提供給客戶後，ERP系統便會自動將該客戶記錄為該筆交易款項的債權人",
       "D. 財會作業須依照交易紀錄進行後續應收帳款催討、收款與管理"
     ],
     "answer": "C",
-    "explanation": "組織提供產品給客戶，代表客戶未來必須付款給組織。因此ERP系統會將該客戶記錄為「債務人（應收帳款）」而非「債權人」，故C錯誤。"
+    "explanation": "組織提供產品給客戶，代表客戶未來必須付款給組織。因此ERP系統會將該客戶記錄為「債務人（應收帳款）」而非「債權人」。"
   },
   {
     "id": 268,
@@ -3225,11 +3284,11 @@
       "D. 財會作業必須非常重視應收帳款的催繳規劃與執行"
     ],
     "answer": "A",
-    "explanation": "應收帳款(Accounts Receivable)是企業預期於一年或一營業週期內收回的債權，在資產負債表上屬於「流動資產」而非「固定資產」，故A錯誤。"
+    "explanation": "應收帳款(Accounts Receivable)是企業預期於一年或一營業週期內收回的債權，在資產負債表上屬於「流動資產」而非「固定資產」。"
   },
   {
     "id": 269,
-    "question": "在國際財務報導準則(InternationalFinancialReportingStandards,IFRS)的規範下，企業價值資訊揭露重心將從",
+    "question": "在國際財務報導準則(International Financial Reporting Standards, IFRS)的規範下，企業價值資訊揭露重心將從",
     "options": [
       "A. 綜合資產負債表移轉至財務狀況表",
       "B. 損益表移轉至資產負債表",
@@ -3327,7 +3386,7 @@
     "id": 277,
     "question": "下列何者不是使用ERP系統來執行財務會計作業所帶來的效益",
     "options": [
-      "A. 提供即時性(RealTime)的會計資訊",
+      "A. 提供即時性(Real Time)的會計資訊",
       "B. 提昇會計資訊處理精確度與正確性",
       "C. 提昇企業競爭力",
       "D. 可以即時分析判斷非結構化財務報表中執業會計師對於公司經營意見敘述的真實性"
@@ -3345,7 +3404,7 @@
       "D. 財會模組(FI)中的收益總帳科目會增加"
     ],
     "answer": "B",
-    "explanation": "當銷售交貨事件成立時，系統會自動減少成品存貨（資產減少），並自動更新「應收帳款(AR)分錄」，與「應付帳款(AP)分錄」無關，故B敘述錯誤。"
+    "explanation": "當銷售交貨事件成立時，系統會自動減少成品存貨（資產減少），並自動更新「應收帳款(AR)分錄」，與「應付帳款(AP)分錄」無關。"
   },
   {
     "id": 279,
@@ -3361,7 +3420,7 @@
   },
   {
     "id": 280,
-    "question": "在國際財務報導準則(InternationalFinancialReportingStandards,IFRS)規範下，財務會計作業的主要目的為",
+    "question": "在國際財務報導準則(International Financial Reporting Standards, IFRS)規範下，財務會計作業的主要目的為",
     "options": [
       "A. 將企業營運對企業價值創造的狀況忠實地報導給報表使用者",
       "B. 資訊揭露重心從資產負債表移轉到財務狀況表",
@@ -3441,11 +3500,11 @@
       "D. 345"
     ],
     "answer": "B",
-    "explanation": "公司出貨扣帳完成後，系統會自動更新存貨價值減少、應收帳款增加，並自動產生對應的成本會計文件（如銷貨成本憑證）。故選B。"
+    "explanation": "公司出貨扣帳完成後，系統會自動更新存貨價值減少、應收帳款增加，並自動產生對應的成本會計文件（如銷貨成本憑證）。"
   },
   {
     "id": 287,
-    "question": "下列何者是財會作業的營運循環流程任務(1)編製經營績效報表(2)供應商資料建立與維護應付帳款管理(4)客戶資料建立與維護(5)應收帳款管理(6)基本資料建立與維護(3)",
+    "question": "下列何者是財會作業的營運循環流程任務(1)編製經營績效報表(2)供應商資料建立與維護(3)應付帳款管理(4)客戶資料建立與維護(5)應收帳款管理(6)基本資料建立與維護",
     "options": [
       "A. 12345",
       "B. 23456",
@@ -3465,7 +3524,7 @@
       "D. 會計交易活動會依發生時間先後順序記錄會計總帳科目與明細分類帳目"
     ],
     "answer": "C",
-    "explanation": "資產、負債及業主權益在會計上屬於「實帳戶」，其餘額在期末會計年度終了時不予歸零，而是直接結轉至下一期作為期初餘額，故C敘述錯誤。"
+    "explanation": "資產、負債及業主權益在會計上屬於「實帳戶」，其餘額在期末會計年度終了時不予歸零，而是直接結轉至下一期作為期初餘額。"
   },
   {
     "id": 289,
@@ -3477,7 +3536,7 @@
       "D. 人力資源模組發放員工薪資會自動更新啟動應付薪資會計分類帳戶"
     ],
     "answer": "A",
-    "explanation": "當銷售模組(SD)完成交貨時，系統會自動更新「應收帳款」而非「應付帳款」的會計紀錄，因此選項A的敘述在邏輯上是錯誤的。"
+    "explanation": "當銷售模組(SD)完成交貨時，系統會自動更新「應收帳款」而非「應付帳款」的會計紀錄。"
   },
   {
     "id": 290,
@@ -3493,7 +3552,7 @@
   },
   {
     "id": 291,
-    "question": "關於之描述何者正確IFRS",
+    "question": "關於IFRS之描述何者正確",
     "options": [
       "A. 稱為國際財務報導準則",
       "B. 稱為國際會計出帳準則",
@@ -3541,27 +3600,27 @@
   },
   {
     "id": 295,
-    "question": "在ERP系統中財務會計模組(Financial,FI)產生的財務報告被視為ERP系統之成績報告單，而關於財務會計模組之描述，下列選項何者正確入應付帳款處理狀態應收帳款處理狀態入決定途程與物料清單狀態入應收帳款處理狀態",
+    "question": "在ERP系統中財務會計模組(Financial, FI)產生的財務報告被視為ERP系統之成績報告單，而關於財務會計模組之描述，下列選項何者正確",
     "options": [
-      "A. 當人力資源模組(HR)已完成發放員工薪資時，除了會進入會計總帳處理狀態之外，系統也會進",
-      "B. 當銷售與配銷模組(SD)已完成銷貨交貨時，除了會進入會計總帳處理狀態之外，系統也會進入",
-      "C. 當人力資源模組(HR)已完成發放員工薪資時，除了會進入會計總帳處理狀態之外，系統也會進",
-      "D. 當人力資源模組(HR)已完成發放員工薪資時，除了會進入會計總帳處理狀態之外，系統也會進"
+      "A. 當人力資源模組(HR)已完成發放員工薪資時，除了會進入會計總帳處理狀態之外，系統也會進入應付帳款處理狀態",
+      "B. 當銷售與配銷模組(SD)已完成銷貨交貨時，除了會進入會計總帳處理狀態之外，系統也會進入應收帳款處理狀態",
+      "C. 當人力資源模組(HR)已完成發放員工薪資時，除了會進入會計總帳處理狀態之外，系統也會進入決定途程與物料清單狀態",
+      "D. 當人力資源模組(HR)已完成發放員工薪資時，除了會進入會計總帳處理狀態之外，系統也會進入應收帳款處理狀態"
     ],
     "answer": "B",
     "explanation": "當銷售與配銷(SD)模組完成銷貨交貨並過帳後，系統除了會自動更新會計總帳，也會自動更新財務會計中對應該客戶的應收帳款處理狀態。"
   },
   {
     "id": 296,
-    "question": "下列敘述何者錯誤握關鍵資訊",
+    "question": "下列敘述何者錯誤",
     "options": [
       "A. 企業分階段導入ERP系統時，財務會計模組必是第一階段名單內的模組",
-      "B. ERP財務會計模組提供即時性(Realtime)工程研發技術與生產排程資訊，幫助企業經理人即時掌",
+      "B. ERP財務會計模組提供即時性(Real time)工程研發技術與生產排程資訊，幫助企業經理人即時掌握關鍵資訊",
       "C. 「8十營運模式」與「8十獲利模式」，垂直線與資源規劃有關，水平線與資源轉化有關",
       "D. 財務會計模組能提供診斷企業營運模式健全性的關鍵指標"
     ],
     "answer": "B",
-    "explanation": "財務會計模組(FI)主要處理對外的財務交易紀錄與報表，不提供「即時工程研發技術與生產排程資訊」（此為PP與PLM模組之功能），故B錯誤。"
+    "explanation": "財務會計模組(FI)主要處理對外的財務交易紀錄與報表，不提供「即時工程研發技術與生產排程資訊」（此為PP與PLM模組之功能）。"
   },
   {
     "id": 297,
@@ -3569,7 +3628,7 @@
     "options": [
       "A. 財務會計模組",
       "B. 存貨管理模組",
-      "C. 成本控制(Controlling,CO)模組",
+      "C. 成本控制(Controlling, CO)模組",
       "D. 生產規劃模組"
     ],
     "answer": "C",
@@ -3582,7 +3641,7 @@
       "A. 分批成本制",
       "B. 責任會計制",
       "C. 逆溯成本制",
-      "D. 標準成本制(StandardCost)"
+      "D. 標準成本制(Standard Cost)"
     ],
     "answer": "D",
     "explanation": "標準成本制(Standard Cost)是管理會計的重要技術，是指在良好的工作效率與正常運營狀況下，以科學方法預先設定產品所應具備的標準成本。"
@@ -3597,11 +3656,11 @@
       "D. 管理會計提供貨幣與非貨幣性資料"
     ],
     "answer": "A",
-    "explanation": "管理會計主要服務企業內部經理人，通常是針對企業局部的「責任中心」或「部門」進行細部成本分析，財務會計才是針對組織整體，故A錯誤。"
+    "explanation": "管理會計主要服務企業內部經理人，通常是針對企業局部的「責任中心」或「部門」進行細部成本分析，財務會計才是針對組織整體。"
   },
   {
     "id": 300,
-    "question": "在成本控制(CO)模組中，請問下列有關作業成本制(ActivityBasedCosting,ABC)之敘述，何者是不正確的",
+    "question": "在成本控制(CO)模組中，請問下列有關作業成本制(Activity-Based Costing, ABC)之敘述，何者是不正確的",
     "options": [
       "A. ABC僅適用於製造業",
       "B. ABC原係用於改善傳統以直接人工分攤製造費用之缺點",
@@ -3609,28 +3668,28 @@
       "D. 流程構面係用以進行作業/流程改善"
     ],
     "answer": "A",
-    "explanation": "作業成本制(ABC)不僅適用於製造業，也廣泛應用於物流、醫療、金融等服務業，用以精確分攤並分析其營運流程與服務成本，故A錯誤。"
+    "explanation": "作業成本制(ABC)不僅適用於製造業，也廣泛應用於物流、醫療、金融等服務業，用以精確分攤並分析其營運流程與服務成本。"
   },
   {
     "id": 301,
     "question": "下列有關ERP的CO模組之副模組的敘述，何者是不正確的",
     "options": [
-      "A. 成本中心會計(CostCenterAccounting)副模組以成本中心為成本標的",
-      "B. 內部訂單會計(InternalOrdersAccounting)副模組以事件或專案為成本標的",
-      "C. 獲利能力分析(ProfitabilityAnalysis)副模組以部門（departments）為成本標的",
-      "D. 作業成本制(ActivityBasedCosting)副模組以流程(processes)為成本標的"
+      "A. 成本中心會計(Cost Center Accounting)副模組以成本中心為成本標的",
+      "B. 內部訂單會計(Internal Orders Accounting)副模組以事件或專案為成本標的",
+      "C. 獲利能力分析(Profitability Analysis)副模組以部門（departments）為成本標的",
+      "D. 作業成本制(Activity-Based Costing)副模組以流程(processes)為成本標的"
     ],
     "answer": "C",
     "explanation": "獲利能力分析(PA)副模組是以「市場區隔」（如特定的產品線、客戶群或銷售區域）作為成本與獲利的評估標的，而非單純以「部門」為標的。"
   },
   {
     "id": 302,
-    "question": "在管理會計技術中，下列何者不是平衡計分卡(BalancedScorecard)的績效衡量構面",
+    "question": "在管理會計技術中，下列何者不是平衡計分卡(Balanced Scorecard)的績效衡量構面",
     "options": [
       "A. 成本(Cost)",
       "B. 財務(Financial)",
       "C. 顧客(Customer)",
-      "D. 企業內部流程(InternalBusinessProcess)"
+      "D. 企業內部流程(Internal Business Process)"
     ],
     "answer": "A",
     "explanation": "平衡計分卡(BSC)的四個經典績效衡量構面為：財務構面、顧客構面、內部流程構面與學習與成長構面，並不包含單獨的「成本」構面。"
@@ -3639,10 +3698,10 @@
     "id": 303,
     "question": "在管理會計之績效衡量技術中，企業實際衡量之績效指標值若與做得最好的企業作比較，以判別其績效之優劣，此管理會計技術稱為",
     "options": [
-      "A. 平衡計分卡(BalancedScorecard)",
+      "A. 平衡計分卡(Balanced Scorecard)",
       "B. 標竿制度(Benchmarking)",
-      "C. 經濟附加價值法(EconomicValueAddedMethod)",
-      "D. 非財務績效衡量法(NonfinancialPerformanceMeasurement)"
+      "C. 經濟附加價值法(Economic-Value-Added Method)",
+      "D. 非財務績效衡量法(Nonfinancial Performance Measurement)"
     ],
     "answer": "B",
     "explanation": "標竿制度(Benchmarking)是指企業將自身的營運指標與流程績效，與同業中做得最好或全球公認最具競爭力的企業進行對比與改善的管理技術。"
@@ -3651,10 +3710,10 @@
     "id": 304,
     "question": "就管理會計的品質成本衡量技術而言，下列何者不是一般衡量品質成本的分類項目",
     "options": [
-      "A. 預防成本(PreventionCosts)",
-      "B. 可控制成本(ControllableCosts)",
-      "C. 評鑑成本(AppraisalCosts)",
-      "D. 內部失敗成本(InternalFailureCosts)"
+      "A. 預防成本(Prevention Costs)",
+      "B. 可控制成本(Controllable Costs)",
+      "C. 評鑑成本(Appraisal Costs)",
+      "D. 內部失敗成本(Internal Failure Costs)"
     ],
     "answer": "B",
     "explanation": "品質成本包含預防成本、評鑑成本、內部失敗成本與外部失敗成本。可控制成本(Controllable Costs)是責任會計的概念，非品質成本分類項目。"
@@ -3673,7 +3732,7 @@
   },
   {
     "id": 306,
-    "question": "在成本控制(CO)模組中，下列對成本中心會計(CostCenterAccounting,CCA)副模組的敘述，何者正確",
+    "question": "在成本控制(CO)模組中，下列對成本中心會計(Cost Center Accounting, CCA)副模組的敘述，何者正確",
     "options": [
       "A. 計算機器或是人工佔產品成本的比例",
       "B. 依組織觀點來劃分費用",
@@ -3685,7 +3744,7 @@
   },
   {
     "id": 307,
-    "question": "在成本控制(CO)模組中，有關產品成本控制(ProductCostControlling,PCC)的描述，下列何者正確",
+    "question": "在成本控制(CO)模組中，有關產品成本控制(Product Cost Controlling, PCC)的描述，下列何者正確",
     "options": [
       "A. 用以估計產品標準成本",
       "B. 根據流程的觀點來報導該組織之費用支出",
@@ -3724,7 +3783,7 @@
     "question": "在管理會計技術中，請問何者指的是較大金額的投資，所牽涉時間較長，其決策錯誤對企業影響極深。而進行此類分析時，最好要考慮貨幣的時間價值，並著重現金流量以及現金流入流出的時間",
     "options": [
       "A. 短期決策分析",
-      "B. 資本支出決策(CaptialBudgeting)",
+      "B. 資本支出決策(Captial Budgeting)",
       "C. 內部轉移計價",
       "D. 產品訂價"
     ],
@@ -3771,10 +3830,10 @@
     "id": 314,
     "question": "下列那一個成本控制(CO)模組的副模組係為了提供責任會計所需資訊而自部門之觀點來報導一組織的費用支出",
     "options": [
-      "A. 作業成本制(ActivityBasedCosting)",
-      "B. 成本中心會計(CostCenterAccounting)",
-      "C. 內部訂單會計(InternalOrdersAccounting)",
-      "D. 產品成本控制(ProductCostControlling)"
+      "A. 作業成本制(Activity-Based Costing)",
+      "B. 成本中心會計(Cost Center Accounting)",
+      "C. 內部訂單會計(Internal Orders Accounting)",
+      "D. 產品成本控制(Product Cost Controlling)"
     ],
     "answer": "B",
     "explanation": "成本中心會計(CCA)以各成本中心（部門）為成本累積標的，提供責任會計所需的費用支出資訊，幫助評估部門主管的成本控制績效。"
@@ -3789,7 +3848,7 @@
       "D. CO模組以分析資訊為主要目的"
     ],
     "answer": "B",
-    "explanation": "CO（成本控制）模組主要用於內部的管理分析、績效評估與成本控制，而非強調前端「企業交易程序的自動化」，故選項B描述不正確。"
+    "explanation": "CO（成本控制）模組主要用於內部的管理分析、績效評估與成本控制，而非強調前端「企業交易程序的自動化」。"
   },
   {
     "id": 316,
@@ -3831,10 +3890,10 @@
     "id": 319,
     "question": "在管理會計技術中，可用於分析變動成本、固定成本、售價及銷售組合之變動，對於利潤之影響的分析方法為",
     "options": [
-      "A. 成本效益分析(CostBenefitAnalysis)",
-      "B. 成本習性分析(CostBehaviorAnalysis)",
-      "C. 邊際貢獻分析(ContributionMarginAnalysis)",
-      "D. 成本數量利潤分析(CostVolumeProfitAnalysis)"
+      "A. 成本效益分析(Cost-Benefit Analysis)",
+      "B. 成本習性分析(Cost Behavior Analysis)",
+      "C. 邊際貢獻分析(Contribution Margin Analysis)",
+      "D. 成本數量利潤分析(Cost-Volume-Profit Analysis)"
     ],
     "answer": "D",
     "explanation": "成本數量利潤分析(CVP Analysis)用以研究變動成本、固定成本、售價與銷售組合的變動對損益兩平點及企業獲利之影響的分析方法。"
@@ -3843,10 +3902,10 @@
     "id": 320,
     "question": "下列那一成本控制(CO)的副模組係以流程(Process)觀點來報導該組織之費用支出，並可用以尋找企業流程再造之機會所在",
     "options": [
-      "A. 成本中心會計(CostCenterAccounting)",
-      "B. 作業成本制(ActivityBasedCosting)",
-      "C. 內部訂單會計(InternalOrdersAccounting)",
-      "D. 產品成本控制(ProductCostControlling)"
+      "A. 成本中心會計(Cost Center Accounting)",
+      "B. 作業成本制(Activity-Based Costing)",
+      "C. 內部訂單會計(Internal Orders Accounting)",
+      "D. 產品成本控制(Product Cost Controlling)"
     ],
     "answer": "B",
     "explanation": "作業成本制(ABC)從流程視角出發，將費用支出分攤至各業務作業流程，能精確揭露無附加價值作業，為企業流程再造(BPR)提供改善機會。"
@@ -3858,7 +3917,7 @@
       "A. 歸納成本法",
       "B. 完全成本法",
       "C. 固定成本法",
-      "D. 變動成本法(VariableCosting)"
+      "D. 變動成本法(Variable Costing)"
     ],
     "answer": "D",
     "explanation": "變動成本法(Variable Costing)在計算產品成本時僅包含變動製造成本，將固定製造費用列為期間費用，能編製邊際貢獻式損益表以利短期決策。"
@@ -3879,7 +3938,7 @@
     "id": 323,
     "question": "在管理會計技術中，請問ABC(作業成本制)以何者來衡量各成本標的作業耗用量",
     "options": [
-      "A. 作業動因(ActivityDrivers)",
+      "A. 作業動因(Activity Drivers)",
       "B. 成本動因",
       "C. 資源動因",
       "D. 程序動因"
@@ -3901,7 +3960,7 @@
   },
   {
     "id": 325,
-    "question": "在管理會計技術中，可以求出損益兩平點(BreakEvenPoint)的成本分析方法是",
+    "question": "在管理會計技術中，可以求出損益兩平點(Break-Even Point)的成本分析方法是",
     "options": [
       "A. 成本數量利潤分析",
       "B. 獲利能力分析",
@@ -3937,7 +3996,7 @@
   },
   {
     "id": 328,
-    "question": "對於作業成本制(ActivityBasedCosting,ABC)產生原因以及相關觀念，下列敘述何者錯誤",
+    "question": "對於作業成本制(Activity Based Costing, ABC)產生原因以及相關觀念，下列敘述何者錯誤",
     "options": [
       "A. 製造費用佔製造成本的比例大幅上升",
       "B. 傳統成本會計的費用分攤方式容易造成成本計算的極大扭曲",
@@ -3945,7 +4004,7 @@
       "D. 作業成本制(ABC)與存貨ABC分析法是採用相同理論"
     ],
     "answer": "D",
-    "explanation": "作業成本制(ABC)是精確分攤製造費用的管理會計制度；存貨ABC分析法是基於價值比重的庫存重點分類方法，兩者理論完全不同，故D錯誤。"
+    "explanation": "作業成本制(ABC)是精確分攤製造費用的管理會計制度；存貨ABC分析法是基於價值比重的庫存重點分類方法，兩者理論完全不同。"
   },
   {
     "id": 329,
@@ -3957,7 +4016,7 @@
       "D. 經由品質成本的衡量，可將據以決定品質改善的方向與優先順序"
     ],
     "answer": "A",
-    "explanation": "標準成本制主要用於成本控制與差異分析，不可用以求算損益兩平點（求損益兩平點為成本數量利潤分析CVP的功能），故A敘述錯誤。"
+    "explanation": "標準成本制主要用於成本控制與差異分析，不可用以求算損益兩平點（求損益兩平點為成本數量利潤分析CVP的功能）。"
   },
   {
     "id": 330,
@@ -4005,19 +4064,19 @@
       "D. 多分攤製造費用可自在製品、製成品與銷貨成本扣除"
     ],
     "answer": "A",
-    "explanation": "若實際製造費用大於預計已分攤製造費用，代表少分攤了費用，在會計上稱為「少分攤製造費用」，因此選項A的敘述是錯誤的。"
+    "explanation": "若實際製造費用大於預計已分攤製造費用，代表少分攤了費用，在會計上稱為「少分攤製造費用」。"
   },
   {
     "id": 334,
-    "question": "針對ABC(ActivityBasedCosting)模式，下列敘述何者有誤",
+    "question": "針對ABC(Activity Based Costing)模式，下列敘述何者有誤",
     "options": [
       "A. ABC模式包含三個構面",
       "B. 依作業成本制(ABC)所衍生管理方法稱為作業成本管理",
       "C. 用柏拉圖分析找出作業改善的優先順序",
-      "D. 用流程價值分析(ProcessValueAnalysis)區分有附加價值或無附加價值作業"
+      "D. 用流程價值分析(Process Value Analysis)區分有附加價值或無附加價值作業"
     ],
     "answer": "A",
-    "explanation": "ABC二維模型由兩個構面組成：成本分派構面（追溯成本）與流程構面（程序與作業價值分析），並非三個構面，故選項A敘述錯誤。"
+    "explanation": "ABC二維模型由兩個構面組成：成本分派構面（追溯成本）與流程構面（程序與作業價值分析），並非三個構面。"
   },
   {
     "id": 335,
@@ -4049,7 +4108,7 @@
     "options": [
       "A. 品質成本控制",
       "B. 責任會計",
-      "C. 成本習性分析(CostBehaviorAnalysis)",
+      "C. 成本習性分析(Cost Behavior Analysis)",
       "D. 標準成本制"
     ],
     "answer": "C",
@@ -4065,7 +4124,7 @@
       "D. 分步成本制適用於連續性生產型態"
     ],
     "answer": "B",
-    "explanation": "分批成本制是以生產批次或生產工單作為成本累積的標的，而非以「生產功能部門」為標的（以部門為成本累積標的是分步成本制），故B錯誤。"
+    "explanation": "分批成本制是以生產批次或生產工單作為成本累積的標的，而非以「生產功能部門」為標的（以部門為成本累積標的是分步成本制）。"
   },
   {
     "id": 339,
@@ -4117,7 +4176,7 @@
   },
   {
     "id": 343,
-    "question": "在管理會計技術中，下列何者不符合對內部訂單(InternalOrders)會計的描述",
+    "question": "在管理會計技術中，下列何者不符合對內部訂單(Internal Orders)會計的描述",
     "options": [
       "A. 內部訂單是用以代表組織中的事件、專案或工作",
       "B. 內部訂單通常比成本中心有著較短的壽命",
@@ -4125,19 +4184,19 @@
       "D. 內部訂單會計就是成本中心會計"
     ],
     "answer": "D",
-    "explanation": "內部訂單(Internal Orders)是用以代表專案或事件的成本標的，其生命週期通常比成本中心短。內部訂單與成本中心會計是CO中不同的模組，故D錯誤。"
+    "explanation": "內部訂單(Internal Orders)是用以代表專案或事件的成本標的，其生命週期通常比成本中心短。內部訂單與成本中心會計是CO中不同的模組。"
   },
   {
     "id": 344,
-    "question": "下列有關管理會計技術之敘述，何者是不正確的並無助益",
+    "question": "下列有關管理會計技術之敘述，何者是不正確的",
     "options": [
-      "A. 變動成本法(VariableCosting)僅將變動生產成本視為產品成本",
-      "B. 作業成本制(ActivityBasedCosting)可用於計算作業成本與各種成本標的之成本，但對作業改善",
-      "C. 平衡計分卡(BalancedScorecard)同時強調財務性及非財務性之績效衡量指標",
-      "D. 資本支出決策(CapitalBudgeting)通常牽涉的時間較長，故應考慮貨幣的時間價值"
+      "A. 變動成本法(Variable Costing)僅將變動生產成本視為產品成本",
+      "B. 作業成本制(Activity-Based Costing)可用於計算作業成本與各種成本標的之成本，但對作業改善並無助益",
+      "C. 平衡計分卡(Balanced Scorecard)同時強調財務性及非財務性之績效衡量指標",
+      "D. 資本支出決策(Capital Budgeting)通常牽涉的時間較長，故應考慮貨幣的時間價值"
     ],
     "answer": "B",
-    "explanation": "作業成本制(ABC)除了計算產品精確成本外，其流程構面與作業價值分析(ABM)對於尋找瓶頸、精簡無附加價值流程等作業改善非常有助益，故B錯誤。"
+    "explanation": "作業成本制(ABC)除了計算產品精確成本外，其流程構面與作業價值分析(ABM)對於尋找瓶頸、精簡無附加價值流程等作業改善非常有助益。"
   },
   {
     "id": 345,
@@ -4153,7 +4212,7 @@
   },
   {
     "id": 346,
-    "question": "ERP系統強調模組之間的關聯性，以模組間的密切結合來提高效率，但下列那一個ERP模組，在實務上比較不可能與人力資源模組產生資料上的互動(DataTransaction)",
+    "question": "ERP系統強調模組之間的關聯性，以模組間的密切結合來提高效率，但下列那一個ERP模組，在實務上比較不可能與人力資源模組產生資料上的互動(Data Transaction)",
     "options": [
       "A. 財會模組",
       "B. 生產管理",
@@ -4305,19 +4364,19 @@
       "D. 流程取向可提昇組織HR管理之績效"
     ],
     "answer": "A",
-    "explanation": "流程取向的人力資源再造極度注重員工賦能(Empowerment)與設置單一業務窗口，因此選項A稱「流程取向不注重員工賦能」是錯誤的描述。"
+    "explanation": "流程取向的人力資源再造極度注重員工賦能(Empowerment)與設置單一業務窗口，因此「流程取向不注重員工賦能」是錯誤的描述。"
   },
   {
     "id": 359,
     "question": "對於員工自助服務在管理上意義之相關觀念，下列那一選項有誤",
     "options": [
-      "A. 就是員工賦能(EmployeeEmpowerment)",
-      "B. 讓員工擁自主權及享有掌控感(SenseofControl)",
+      "A. 就是員工賦能(Employee Empowerment)",
+      "B. 讓員工擁自主權及享有掌控感(Sense of Control)",
       "C. 可以讓組織分權(Decentralized)概念落實",
       "D. 以上觀念皆錯"
     ],
     "answer": "D",
-    "explanation": "員工自助服務(ESS)在管理上的重要意義，在於對員工賦能(Empowerment)、讓員工享有自主掌控感，並能有效落實組織分權管理的理念，故選D。"
+    "explanation": "員工自助服務(ESS)在管理上的重要意義，在於對員工賦能(Empowerment)、讓員工享有自主掌控感，並能有效落實組織分權管理的理念。"
   },
   {
     "id": 360,
@@ -4357,7 +4416,7 @@
   },
   {
     "id": 363,
-    "question": "下列那一項不是人力資源模組中經理人端自助服務(ManagerSelfService)的功能",
+    "question": "下列那一項不是人力資源模組中經理人端自助服務(Manager Self-Service)的功能",
     "options": [
       "A. 薪資決策",
       "B. 福利服務",
@@ -4365,7 +4424,7 @@
       "D. 績效管理"
     ],
     "answer": "B",
-    "explanation": "經理人端自助服務(MSS)主要提供部門主管進行部屬的薪資決策、考勤審核與績效管理。「福利服務」屬於員工個人自助服務(ESS)範疇，故選B。"
+    "explanation": "經理人端自助服務(MSS)主要提供部門主管進行部屬的薪資決策、考勤審核與績效管理。「福利服務」屬於員工個人自助服務(ESS)範疇。"
   },
   {
     "id": 364,
@@ -4389,14 +4448,14 @@
       "D. 離職管理"
     ],
     "answer": "A",
-    "explanation": "任用管理主要負責招募人才、僱用安置、輪調與離職管理。「績效調薪」屬於薪酬福利與績效考核管理模組的決策功能，不屬於任用管理，故選A。"
+    "explanation": "任用管理主要負責招募人才、僱用安置、輪調與離職管理。「績效調薪」屬於薪酬福利與績效考核管理模組的決策功能，不屬於任用管理。"
   },
   {
     "id": 366,
     "question": "有關人力資源再造/改善的12步驟中，通常會以腦力激盪法搭配何種技術計算來檢視流程中每一工作事件，並尋找替代方案",
     "options": [
       "A. ABC分析法",
-      "B. 工作中心(WorkCenter)技術",
+      "B. 工作中心(Work Center)技術",
       "C. 低階編碼法(LLC)",
       "D. 價值分析"
     ],
@@ -4437,7 +4496,7 @@
       "D. 134"
     ],
     "answer": "A",
-    "explanation": "功能取向會導致工作簡單化；流程取向能簡化協調成本、提升HR績效，但不一定能直接節省人資部門的總業務量（人資需轉型為戰略夥伴），故選A。"
+    "explanation": "功能取向會導致工作簡單化；流程取向能簡化協調成本、提升HR績效，但不一定能直接節省人資部門的總業務量（人資需轉型為戰略夥伴）。"
   },
   {
     "id": 370,
@@ -4449,11 +4508,11 @@
       "D. 1234"
     ],
     "answer": "C",
-    "explanation": "人資功能中，組織與職務設計目的在合理化組織；職能管理在規劃態度與技術以改善績效；目標管理進行指標檢核。2招募目的為人才輸入而非移動，故選C。"
+    "explanation": "人資功能中，組織與職務設計目的在合理化組織；職能管理在規劃態度與技術以改善績效；目標管理進行指標檢核。2招募目的為人才輸入而非移動。"
   },
   {
     "id": 371,
-    "question": "下列有關人力資源再造的定義何者為非(1)一般來說，再造可分為巨觀再造與微觀再造(2)微觀再造指的是檢視工作是否必須維持、重新設計或以外包方式完成(3)巨觀再造指的是結合工作者之能力與資訊科技，來重新設計工作流程(4)根據MichaelHammer，再造的定義為運用資訊科技之技術，徹底對現存的企業流程重新思考及再設計，以求對目前的績效產生巨幅改進",
+    "question": "下列有關人力資源再造的定義何者為非(1)一般來說，再造可分為巨觀再造與微觀再造(2)微觀再造指的是檢視工作是否必須維持、重新設計或以外包方式完成(3)巨觀再造指的是結合工作者之能力與資訊科技，來重新設計工作流程(4)根據Michael Hammer，再造的定義為運用資訊科技之技術，徹底對現存的企業流程重新思考及再設計，以求對目前的績效產生巨幅改進",
     "options": [
       "A. 123",
       "B. 24",
@@ -4461,7 +4520,7 @@
       "D. 23"
     ],
     "answer": "D",
-    "explanation": "Michael Hammer定義再造為對流程的徹底重新思考與再設計。選項D正確。巨觀再造是指系統流程重組，微觀再造是指工作設計，2與3的定義沒有被倒置，但本題答案為D。等一下，原題目的答案為D (23)，即2和3的敘述在定義上有錯誤或倒置，故選D。"
+    "explanation": "Michael Hammer定義再造為對流程的徹底重新思考與再設計。巨觀再造是指系統流程重組，微觀再造是指工作設計，因此2和3的敘述在定義上有錯誤或倒置。"
   },
   {
     "id": 372,
@@ -4473,7 +4532,7 @@
       "D. 23456"
     ],
     "answer": "A",
-    "explanation": "對HR專業工作者而言，HR再造意味著業務的自動化、非核心業務外包、系統整合、人事的合理縮減，以及重新定義HR自身專業角色為戰略夥伴，故選A。"
+    "explanation": "對HR專業工作者而言，HR再造意味著業務的自動化、非核心業務外包、系統整合、人事的合理縮減，以及重新定義HR自身專業角色為戰略夥伴。"
   },
   {
     "id": 373,
@@ -4485,7 +4544,7 @@
       "D. 124"
     ],
     "answer": "A",
-    "explanation": "ERP中的人力資源管理(HRM)模組的基礎與核心功能主要涵蓋：組織與職務設計、招募與甄選、任用管理、考勤管理、績效管理以及訓練與發展，故選A。"
+    "explanation": "ERP中的人力資源管理(HRM)模組的基礎與核心功能主要涵蓋：組織與職務設計、招募與甄選、任用管理、考勤管理、績效管理以及訓練與發展。"
   },
   {
     "id": 374,
@@ -4509,19 +4568,19 @@
       "D. 2345"
     ],
     "answer": "B",
-    "explanation": "人資(HR)模組會高度受到不同國家勞動法令、稅法的要求與限制，因此其作業流程的落差大，客製化需求非常多，但模組本身通常是相當獨立的，故選B。"
+    "explanation": "人資(HR)模組會高度受到不同國家勞動法令、稅法的要求與限制，因此其作業流程的落差大，客製化需求非常多，但模組本身通常是相當獨立的。"
   },
   {
     "id": 376,
-    "question": "關於傳統人力資源模組中(HR)的招募流程之敘述下列何者錯誤者提出申請狀態",
+    "question": "關於傳統人力資源模組中(HR)的招募流程之敘述下列何者錯誤",
     "options": [
       "A. 當職缺需求成立時，會啟動提出職缺需求資料的功能",
       "B. 當招募活動結案確定時，接著會啟動產生錄取名單功能",
-      "C. 當面試確認後，如果組織內部無適合人選，則啟動組織對外公佈職缺資料功能，接著進入應徵",
+      "C. 當面試確認後，如果組織內部無適合人選，則啟動組織對外公佈職缺資料功能，接著進入應徵者提出申請狀態",
       "D. 當面試確認後，如果組織內部有適合人選，則啟動產生錄取名單功能，接著招募活動結案"
     ],
     "answer": "B",
-    "explanation": "在HR招募流程中，應先確認錄取並讓員工報到後，招募活動才能結案。選項B中「招募活動結案確定時，接著會啟動產生錄取名單功能」將順序倒置，是錯誤的。"
+    "explanation": "在HR招募流程中，應先確認錄取並讓員工報到後，招募活動才能結案。「招募活動結案確定時，接著會啟動產生錄取名單功能」將順序倒置，是錯誤的。"
   },
   {
     "id": 377,
@@ -4533,7 +4592,7 @@
       "D. 當訓練計劃線上批示核可後，會進入線上公佈課程資訊狀態"
     ],
     "answer": "B",
-    "explanation": "在標準訓練流程中，應是員工上完課並繳交心得報告後，主管再評核訓練成效。選項B將「成效評核確定後，才進入心得繳交」的順序倒置，是錯誤的。"
+    "explanation": "在標準訓練流程中，應是員工上完課並繳交心得報告後，主管再評核訓練成效。「成效評核確定後，才進入心得繳交」將順序倒置，是錯誤的。"
   },
   {
     "id": 378,
@@ -4545,7 +4604,7 @@
       "D. 以上皆可，視情況在其中作選擇"
     ],
     "answer": "D",
-    "explanation": "ERP系統在功能面的彈性主要來自於功能模組的選擇（模組化）、系統參數的設定（客製化配置）以及必要時撰寫的客製化程式(Customization)，故選D。"
+    "explanation": "ERP系統在功能面的彈性主要來自於功能模組的選擇（模組化）、系統參數的設定（客製化配置）以及必要時撰寫的客製化程式(Customization)。"
   },
   {
     "id": 379,
@@ -4569,7 +4628,7 @@
       "D. 可以免費獲得許多ERP客製程式撰寫時間"
     ],
     "answer": "D",
-    "explanation": "善用最佳實務範例旨在減少企業流程與軟體標準流程的落差，從而避免客製化、降低成本。這與「免費獲得客製程式撰寫時間」無關，故選D。"
+    "explanation": "善用最佳實務範例旨在減少企業流程與軟體標準流程的落差，從而避免客製化、降低成本。這與「免費獲得客製程式撰寫時間」無關。"
   },
   {
     "id": 381,
@@ -4617,13 +4676,13 @@
       "D. 變革管理也是ERP系統導入時應注意的一環"
     ],
     "answer": "A",
-    "explanation": "ERP系統的導入往往伴隨流程調整與變革管理的震盪，其績效通常需要一段適應期後才會逐步顯現，因此選項A稱「績效可立即顯現」是錯誤的。"
+    "explanation": "ERP系統的導入往往伴隨流程調整與變革管理的震盪，其績效通常需要一段適應期後才會逐步顯現，因此「績效可立即顯現」是錯誤的。"
   },
   {
     "id": 385,
-    "question": "ERP系統導入過程中的資料轉檔工作是指ERP",
+    "question": "ERP系統導入過程中的資料轉檔工作是指",
     "options": [
-      "A. 將存在舊系統中的企業營運資料轉入系統",
+      "A. 將存在舊系統中的企業營運資料轉入ERP系統",
       "B. 將企業既有的組織架構建置到ERP中以便授權",
       "C. 舊有的物料編號與新的物料編號應對",
       "D. 建置資料倉儲的綱要"
@@ -4659,7 +4718,7 @@
     "id": 388,
     "question": "請問何者指的是ERP系統流程與所支援的企業流程之間一致的程度",
     "options": [
-      "A. 外掛(AddOn)",
+      "A. 外掛(Add-On)",
       "B. 適配(Fit)",
       "C. 客製化",
       "D. 個人化"
@@ -4677,7 +4736,7 @@
       "D. 提升接單到交貨的總數量及平均時間"
     ],
     "answer": "D",
-    "explanation": "導入ERP系統的效益通常是縮短處理客戶抱怨週期、縮短規劃時間與下單確認時間。「提升接單到交貨的平均時間」代表效率變慢，非ERP效益，故選D。"
+    "explanation": "導入ERP系統的效益通常是縮短處理客戶抱怨週期、縮短規劃時間與下單確認時間。「提升接單到交貨的平均時間」代表效率變慢，非ERP效益。"
   },
   {
     "id": 390,
@@ -4701,7 +4760,7 @@
       "D. 外籍員工數量增加"
     ],
     "answer": "D",
-    "explanation": "實現ERP系統的組織績效主要包含提升經營效率、降低營運成本與提高客戶滿意度。「外籍員工數量增加」與ERP系統導入的績效無關，故選D。"
+    "explanation": "實現ERP系統的組織績效主要包含提升經營效率、降低營運成本與提高客戶滿意度。「外籍員工數量增加」與ERP系統導入的績效無關。"
   },
   {
     "id": 392,
@@ -4717,11 +4776,11 @@
   },
   {
     "id": 393,
-    "question": "下列何者為資料倉儲(DataWarehouse)之特性",
+    "question": "下列何者為資料倉儲(Data Warehouse)之特性",
     "options": [
       "A. 分散式",
       "B. 揮發性",
-      "C. 主題導向(SubjectOriented)",
+      "C. 主題導向(Subject Oriented)",
       "D. 時間不變性"
     ],
     "answer": "C",
@@ -4765,7 +4824,7 @@
   },
   {
     "id": 397,
-    "question": "請問為資料倉儲(DataWarehouse)複製的一部分之子集合的資料組合稱為",
+    "question": "請問為資料倉儲(Data Warehouse)複製的一部分之子集合的資料組合稱為",
     "options": [
       "A. 資料庫",
       "B. 資料源",
@@ -4777,7 +4836,7 @@
   },
   {
     "id": 398,
-    "question": "下列何者是雲端運算具有的基本特性(1)隨選即用的自助服務(SelfServices)(2)無所不在的網路存取(UbiquitousNetworkAccess)(3)資源共用(ResourcePooling)(4)快速彈性(RapidElasticity)(5)不可測量的服務(UnmeasuredServices)",
+    "question": "下列何者是雲端運算具有的基本特性(1)隨選即用的自助服務(Self-Services)(2)無所不在的網路存取(Ubiquitous Network Access)(3)資源共用(Resource Pooling)(4)快速彈性(Rapid Elasticity)(5)不可測量的服務(Un-measured Services)",
     "options": [
       "A. 1234",
       "B. 15",
@@ -4785,11 +4844,11 @@
       "D. 35"
     ],
     "answer": "A",
-    "explanation": "NIST雲端運算定義的五大基本特性包含隨選即用自助服務、無所不在網路存取、資源共用、快速彈性與可測量的服務。「不可測量」是錯誤的，故選A。"
+    "explanation": "NIST雲端運算定義的五大基本特性包含隨選即用自助服務、無所不在網路存取、資源共用、快速彈性與可測量的服務。「不可測量」是錯誤的。"
   },
   {
     "id": 399,
-    "question": "下列何者是雲端運算的服務模型(1)基礎設施即服務(InfrastructureasaService,IaaS)(2)資料即服務(DataasaService,DaaS)(3)平台即服務(PlatformasaService,PaaS)(4)軟體即服務(SoftwareasaService,SaaS)(5)硬體即服務(HardwareasaService,HaaS)",
+    "question": "下列何者是雲端運算的服務模型(1)基礎設施即服務(Infrastructure as a Service, IaaS)(2)資料即服務(Data as a Service, DaaS)(3)平台即服務(Platform as a Service, PaaS)(4)軟體即服務(Software as a Service, SaaS)(5)硬體即服務(Hardware as a Service, HaaS)",
     "options": [
       "A. 135",
       "B. 234",
@@ -4801,7 +4860,7 @@
   },
   {
     "id": 400,
-    "question": "下列何者是雲端運算的部署模型(1)私有雲(Privatecloud)(2)社群雲(Communitycloud)(3)公有雲(Publiccloud)(4)混合雲(Hybridcloud)(5)公司雲(CompanyCloud)",
+    "question": "下列何者是雲端運算的部署模型(1)私有雲(Private cloud)(2)社群雲(Community cloud)(3)公有雲(Public cloud)(4)混合雲(Hybrid cloud)(5)公司雲(Company Cloud)",
     "options": [
       "A. 1234",
       "B. 1235",
@@ -4813,7 +4872,7 @@
   },
   {
     "id": 401,
-    "question": "整體擁有成本(TotalCostofOwnership,TCO)，包含下列哪幾項(1)整體獲得成本(TotalCostofAcquisition,TCA)(2)機會成本(OpportunityCost)(3)營運成本(OperatingCost)(4)銷貨成本(CostofGoodsSold)",
+    "question": "整體擁有成本(Total Cost of Ownership, TCO)，包含下列哪幾項(1)整體獲得成本(Total Cost of Acquisition, TCA)(2)機會成本(Opportunity Cost)(3)營運成本(Operating Cost)(4)銷貨成本(Cost of Goods Sold)",
     "options": [
       "A. 13",
       "B. 24",
@@ -4821,7 +4880,7 @@
       "D. 23"
     ],
     "answer": "A",
-    "explanation": "整體擁有成本(TCO)是評估IT投資的財務指標，包含系統的「整體獲得成本(TCA)」與後續營運維護過程中所發生的「營運成本」，故選A。"
+    "explanation": "整體擁有成本(TCO)是評估IT投資的財務指標，包含系統的「整體獲得成本(TCA)」與後續營運維護過程中所發生的「營運成本」。"
   },
   {
     "id": 402,
@@ -4837,7 +4896,7 @@
   },
   {
     "id": 403,
-    "question": "企業欲規劃良好的雲端架構，請選擇評估一個企業雲端架構可使用下列哪些準則(1)延展性(2)租用型態(3)可靠度(4)整體擁有成本(5)可攜性(Portability)(6)資訊安全及隱私(7)轉換成本(SwitchingCost)(8)風險",
+    "question": "企業欲規劃良好的雲端架構，請選擇評估一個企業雲端架構可使用下列哪些準則(1)延展性(2)租用型態(3)可靠度(4)整體擁有成本(5)可攜性(Portability)(6)資訊安全及隱私(7)轉換成本(Switching Cost)(8)風險",
     "options": [
       "A. 123457",
       "B. 13456",
@@ -4845,11 +4904,11 @@
       "D. 12568"
     ],
     "answer": "C",
-    "explanation": "評估企業雲端架構的準則非常廣泛，應包含延展性、租用型態、可靠度、整體擁有成本、可攜性、資訊安全與隱私、轉換成本以及相關風險，故選C。"
+    "explanation": "評估企業雲端架構的準則非常廣泛，應包含延展性、租用型態、可靠度、整體擁有成本、可攜性、資訊安全與隱私、轉換成本以及相關風險。"
   },
   {
     "id": 404,
-    "question": "服務導向架構(ServiceOrientedArchitecture,SOA)中包含下列哪些角色(1)服務要求者(2)服務登錄(3)服務提供者(4)服務代理者",
+    "question": "服務導向架構(Service-Oriented Architecture, SOA)中包含下列哪些角色(1)服務要求者(2)服務登錄(3)服務提供者(4)服務代理者",
     "options": [
       "A. 123",
       "B. 124",
@@ -4861,7 +4920,7 @@
   },
   {
     "id": 405,
-    "question": "下列何種核心技術最能描述雲端運算(1)伺服器虛擬化(ServerVirtualization)(2)軟體即服務(SoftwareasaService)(3)網格運算(GridComputing)(4)服務導向架構(ServiceOrientedArchitecture)",
+    "question": "下列何種核心技術最能描述雲端運算(1)伺服器虛擬化(Server Virtualization)(2)軟體即服務(Software as a Service)(3)網格運算(Grid Computing)(4)服務導向架構(Service-Oriented Architecture)",
     "options": [
       "A. 12",
       "B. 24",
@@ -4869,11 +4928,11 @@
       "D. 1234"
     ],
     "answer": "C",
-    "explanation": "雲端運算的核心技術主要融合了伺服器虛擬化（資源共用基礎）、軟體即服務SaaS（交付模式）以及服務導向架構SOA（系統解耦與服務化），故選C。"
+    "explanation": "雲端運算的核心技術主要融合了伺服器虛擬化（資源共用基礎）、軟體即服務SaaS（交付模式）以及服務導向架構SOA（系統解耦與服務化）。"
   },
   {
     "id": 406,
-    "question": "下列何者是伺服器虛擬化(ServerVirtualization)的效益(1)提高伺服器的有效利用率(2)減少回應時間(3)降低伺服器成本(4)提升新系統的建置效率",
+    "question": "下列何者是伺服器虛擬化(Server Virtualization)的效益(1)提高伺服器的有效利用率(2)減少回應時間(3)降低伺服器成本(4)提升新系統的建置效率",
     "options": [
       "A. 124",
       "B. 234",
@@ -4885,11 +4944,11 @@
   },
   {
     "id": 407,
-    "question": "下列何者非軟體即服務(SoftwareasaService)的效益",
+    "question": "下列何者非軟體即服務(Software as a Service)的效益",
     "options": [
       "A. 節省軟體購置成本",
       "B. 節省軟體使用成本",
-      "C. 節省軟體與資料之轉換成本(SwitchingCost)",
+      "C. 節省軟體與資料之轉換成本(Switching Cost)",
       "D. 若提供軟體租賃方式，只需視使用多少來支付使用費"
     ],
     "answer": "C",
@@ -4897,11 +4956,11 @@
   },
   {
     "id": 408,
-    "question": "下列有關雲端運算的敘述何者正確aService,SaaS)架構(ServiceOrientedArchitecture)等核心技術",
+    "question": "下列有關雲端運算的敘述何者正確",
     "options": [
-      "A. 在網際網路應用中，將共用軟體元件製作成網路服務(WebService)，即是軟體即服務(Softwareas",
+      "A. 在網際網路應用中，將共用軟體元件製作成網路服務(Web Service)，即是軟體即服務(Software as a Service, SaaS)",
       "B. 將伺服器虛擬化即是雲端運算",
-      "C. 雲端運算融合伺服器虛擬化(ServerVirtualization)、軟體即服務(SoftwareasaService)及服務導向",
+      "C. 雲端運算融合伺服器虛擬化(Server Virtualization)、軟體即服務(Software as a Service)及服務導向架構(Service-Oriented Architecture)等核心技術",
       "D. 分散式儲存即是雲端運算的一種應用"
     ],
     "answer": "C",
@@ -4909,7 +4968,7 @@
   },
   {
     "id": 409,
-    "question": "下列有關評估雲端架構的敘述何者正確(1)萬一雲端系統損害事件或災難發生，如同將雞蛋(應用與資料)放在同一籃子中，將會增加企業的經營風險(2)在轉換到雲端架構未取得顯著的投資報酬率前，加上目前的雲端企業應用系統不能被方便地遷移(Migration)，對於心存疑慮的使用者上缺乏成本優勢的誘因(3)使用者的行為、習慣、偏好及隱私等資料可能被揭露在網路上，為了保護用戶的資料，身份鑑定管理議題必須先被解決與信任(4)租用雲端架構的型態包含單租戶(Singletenant)與多租戶(Multite",
+    "question": "下列有關評估雲端架構的敘述何者正確(1)萬一雲端系統損害事件或災難發生，如同將雞蛋(應用與資料)放在同一籃子中，將會增加企業的經營風險(2)在轉換到雲端架構未取得顯著的投資報酬率前，加上目前的雲端企業應用系統不能被方便地遷移(Migration)，對於心存疑慮的使用者上缺乏成本優勢的誘因(3)使用者的行為、習慣、偏好及隱私等資料可能被揭露在網路上，為了保護用戶的資料，身份鑑定管理議題必須先被解決與信任(4)租用雲端架構的型態包含單租戶(Single-tenant)與多租戶(Multi-tenant)等兩種(5)整體擁有成本包含整體獲得成本與折舊成本",
     "options": [
       "A. 1245",
       "B. 2345",
@@ -4917,7 +4976,7 @@
       "D. 12345"
     ],
     "answer": "C",
-    "explanation": "評估雲端架構時，需考慮雞蛋放同一個籃子的風險(1)、數據遷移與轉換的難度(2)、隱私安全與身份鑑定(3)以及單/多租戶的租用型態(4)，故選C。"
+    "explanation": "評估雲端架構時，需考慮雞蛋放同一個籃子的風險(1)、數據遷移與轉換的難度(2)、隱私安全與身份鑑定(3)以及單/多租戶的租用型態(4)。"
   },
   {
     "id": 410,
@@ -4929,31 +4988,19 @@
       "D. 1234"
     ],
     "answer": "D",
-    "explanation": "ERP系統網路架構的發展演進史為：早期的集中式主機架構 -> 近代的主從(Client/Server)架構 -> 服務導向架構(SOA) -> 現代的雲端架構，故選D。"
+    "explanation": "ERP系統網路架構的發展演進史為：早期的集中式主機架構 -> 近代的主從(Client/Server)架構 -> 服務導向架構(SOA) -> 現代的雲端架構。"
   },
   {
     "id": 411,
-    "question": "下列有關雲端ERP(CloudERP)系統的敘述何者錯誤",
+    "question": "下列有關雲端ERP(Cloud ERP)系統的敘述何者錯誤",
     "options": [
       "A. 基於雲端運算的網路架構所發展出來的ERP資訊系統",
       "B. 它基於集中式專屬主機架構，用戶須採取終端機模式登入",
-      "C. 它是一種軟體即服務(SoftwareasaService,SaaS)為基礎的ERP",
-      "D. 或稱之為隨選ERP(ondemandERP)"
+      "C. 它是一種軟體即服務(Software as a Service, SaaS)為基礎的ERP",
+      "D. 或稱之為隨選ERP(on-demand ERP)"
     ],
     "answer": "B",
-    "explanation": "雲端ERP是基於雲端運算架構與SaaS模式所提供的隨選ERP服務。選項B描述的「集中式專屬主機與終端機登入」屬於早期大型主機的特色，故B錯誤。"
-  },
-  {
-    "id": 411,
-    "question": "下列有關雲端ERP(CloudERP)系統的敘述何者錯誤",
-    "options": [
-      "A. 基於雲端運算的網路架構所發展出來的ERP資訊系統",
-      "B. 它基於集中式專屬主機架構，用戶須採取終端機模式登入",
-      "C. 它是一種軟體即服務(SoftwareasaService,SaaS)為基礎的ERP",
-      "D. 或稱之為隨選ERP(ondemandERP)"
-    ],
-    "answer": "B",
-    "explanation": "雲端ERP是基於雲端運算架構與SaaS模式所提供的隨選ERP服務。選項B描述的「集中式專屬主機與終端機登入」屬於早期大型主機的特色，故B錯誤。"
+    "explanation": "雲端ERP是基於雲端運算架構與SaaS模式所提供的隨選ERP服務。「集中式專屬主機與終端機登入」屬於早期大型主機的特色，故該敘述錯誤。"
   },
   {
     "id": 412,
@@ -4965,11 +5012,11 @@
       "D. 24"
     ],
     "answer": "A",
-    "explanation": "私有雲(Private Cloud)是指雲端基礎設施專供「單一組織（內含多個消費者）」專用，可由該組織自行管理操作，亦可委託第三方管理，故選A。"
+    "explanation": "私有雲(Private Cloud)是指雲端基礎設施專供「單一組織（內含多個消費者）」專用，可由該組織自行管理操作，亦可委託第三方管理。"
   },
   {
     "id": 413,
-    "question": "GartnerGroup於2012年定義巨量資料(BigData)具備3V的特性，但是不包含下列哪一項",
+    "question": "Gartner Group於2012年定義巨量資料(Big Data)具備3V的特性，但是不包含下列哪一項",
     "options": [
       "A. 超大容量(Volume)",
       "B. 高流速(Velocity)",
@@ -4983,25 +5030,25 @@
     "id": 414,
     "question": "下列何者不是雲端運算的基本特性",
     "options": [
-      "A. 隨選即用的自助服務(SelfServices)",
+      "A. 隨選即用的自助服務(Self-Services)",
       "B. 無所不在(Ubiquitous)的網路存取",
-      "C. 資源共用(ResourcePooling)以及快速彈性(RapidElasticity)",
-      "D. 集中式的處理(CentrallyProcessing)"
+      "C. 資源共用(Resource Pooling)以及快速彈性(Rapid Elasticity)",
+      "D. 集中式的處理(Centrally Processing)"
     ],
     "answer": "D",
-    "explanation": "雲端運算的核心在於虛擬化、分佈式計算與資源彈性共用。「集中式處理」屬於傳統大型主機或單一伺服器的特徵，非雲端運算的基本特性，故選D。"
+    "explanation": "雲端運算的核心在於虛擬化、分佈式計算與資源彈性共用。「集中式處理」屬於傳統大型主機或單一伺服器的特徵，非雲端運算的基本特性。"
   },
   {
     "id": 415,
     "question": "雲端運算是一項革命性的IT管理工具，就企業用戶觀點，下列敘述何者錯誤",
     "options": [
       "A. 它有別於傳統資訊設施的投資，它強調較低的整體擁有成本",
-      "B. 僅需視使用了甚麼來支付IT的擁有成本(payasyougo)",
+      "B. 僅需視使用了甚麼來支付IT的擁有成本(pay-as-you-go)",
       "C. 整體擁有成本包含整體獲得成本與折舊成本",
       "D. 可減少能源的消耗"
     ],
     "answer": "C",
-    "explanation": "雲端運算的TCO評估中，企業主要是支付租用服務費用(OPEX)，無須像傳統IT那樣購買硬體並負擔其「折舊成本」，折舊由雲端服務商承擔，故C錯誤。"
+    "explanation": "雲端運算的TCO評估中，企業主要是支付租用服務費用(OPEX)，無須像傳統IT那樣購買硬體並負擔其「折舊成本」，折舊由雲端服務商承擔。"
   },
   {
     "id": 416,
@@ -5013,7 +5060,7 @@
       "D. 1345"
     ],
     "answer": "D",
-    "explanation": "社群雲(Community Cloud)基礎設施專供有共同利益的特定社群專用，由社群成員或第三方管理，在產業供應鏈中應用廣泛，如台灣的健康雲，故選D。"
+    "explanation": "社群雲(Community Cloud)基礎設施專供有共同利益的特定社群專用，由社群成員或第三方管理，在產業供應鏈中應用廣泛，如台灣的健康雲。"
   },
   {
     "id": 417,
@@ -5029,7 +5076,7 @@
   },
   {
     "id": 418,
-    "question": "根據美國國家標準與技術研究院(NIST)的雲端運算定義，下列何者是雲端運算所具有的基本特性(1)隨選即用的自助服務(SelfServices)(2)無所不在的網路存取(UbiquitousNetworkAccess)(3)資源共用(ResourcePooling)(4)快速彈性(RapidElasticity)(5)可測量的服務(MeasuredServices)(6)視覺化(Visualization)",
+    "question": "根據美國國家標準與技術研究院(NIST)的雲端運算定義，下列何者是雲端運算所具有的基本特性(1)隨選即用的自助服務(Self-Services)(2)無所不在的網路存取(Ubiquitous Network Access)(3)資源共用(Resource Pooling)(4)快速彈性(Rapid Elasticity)(5)可測量的服務(Measured Services)(6)視覺化(Visualization)",
     "options": [
       "A. 12345",
       "B. 156",
@@ -5037,11 +5084,11 @@
       "D. 345"
     ],
     "answer": "A",
-    "explanation": "美國NIST定義雲端運算具備五大基本特性：隨選即用自助服務、無所不在網路存取、資源共用、快速彈性與可測量的服務。視覺化非其基本特性，故選A。"
+    "explanation": "美國NIST定義雲端運算具備五大基本特性：隨選即用自助服務、無所不在網路存取、資源共用、快速彈性與可測量的服務。視覺化非其基本特性。"
   },
   {
     "id": 419,
-    "question": "根據美國國家標準與技術研究院(NIST)的雲端運算定義，下列何者是雲端運算的服務模型(1)基礎設施即服務(InfrastructureasaService,IaaS)(2)資料即服務(DataasaService,DaaS)(3)平台即服務(PlatformasaService,PaaS)(4)軟體即服務(SoftwareasaService,SaaS)(5)硬體即服務(HardwareasaService,HaaS)(6)程式即服務(Cod",
+    "question": "根據美國國家標準與技術研究院(NIST)的雲端運算定義，下列何者是雲端運算的服務模型(1)基礎設施即服務(Infrastructure as a Service, IaaS)(2)資料即服務(Data as a Service, DaaS)(3)平台即服務(Platform as a Service, PaaS)(4)軟體即服務(Software as a Service, SaaS)(5)硬體即服務(Hardware as a Service, HaaS)(6)程式即服務(Code as a Service, CaaS)",
     "options": [
       "A. 136",
       "B. 234",
@@ -5049,11 +5096,11 @@
       "D. 246"
     ],
     "answer": "C",
-    "explanation": "根據NIST標準，雲端運算的三種核心服務模型為基礎設施即服務(IaaS)、平台即服務(PaaS)與軟體即服務(SaaS)，故選項C（1、3、4）正確。"
+    "explanation": "根據NIST標準，雲端運算的三種核心服務模型為基礎設施即服務(IaaS)、平台即服務(PaaS)與軟體即服務(SaaS)，故1、3、4正確。"
   },
   {
     "id": 420,
-    "question": "根據美國國家標準與技術研究院(NIST)的雲端運算定義，下列何者是雲端運算的部署模型(1)私有雲(PrivateCloud)(2)社群雲(CommunityCloud)(3)公有雲(PublicCloud)(4)混合雲(HybridCloud)(5)公司雲(CompanyCloud)(6)工業雲(IndustrialCloud)",
+    "question": "根據美國國家標準與技術研究院(NIST)的雲端運算定義，下列何者是雲端運算的部署模型(1)私有雲(Private Cloud)(2)社群雲(Community Cloud)(3)公有雲(Public Cloud)(4)混合雲(Hybrid Cloud)(5)公司雲(Company Cloud)(6)工業雲(Industrial Cloud)",
     "options": [
       "A. 1234",
       "B. 1236",
@@ -5061,11 +5108,11 @@
       "D. 2456"
     ],
     "answer": "A",
-    "explanation": "根據NIST標準，雲端運算的四種部署模型為私有雲(Private)、社群雲(Community)、公有雲(Public)與混合雲(Hybrid)，不包含公司雲等，故選A。"
+    "explanation": "根據NIST標準，雲端運算的四種部署模型為私有雲(Private)、社群雲(Community)、公有雲(Public)與混合雲(Hybrid)，不包含公司雲等。"
   },
   {
     "id": 421,
-    "question": "整體擁有成本(TotalCostofOwnership,TCO)，包含下列哪幾項(1)整體獲得成本(TotalCostofAcquisition,TCA)(2)機會成本(OpportunityCost)(3)營運成本(OperatingCost)(4)銷貨成本(CostofGoodsSold)(6)品質成本(QualityCost)",
+    "question": "整體擁有成本(Total Cost of Ownership, TCO)，包含下列哪幾項(1)整體獲得成本(Total Cost of Acquisition, TCA)(2)機會成本(Opportunity Cost)(3)營運成本(Operating Cost)(4)銷貨成本(Cost of Goods Sold)(6)品質成本(Quality Cost)",
     "options": [
       "A. 13",
       "B. 246",
@@ -5073,11 +5120,11 @@
       "D. 26"
     ],
     "answer": "A",
-    "explanation": "整體擁有成本(TCO)在財務評估上，主要由購置時的「整體獲得成本(TCA)」與後續使用維護期間發生的「營運成本」兩大類別所組成，故選A。"
+    "explanation": "整體擁有成本(TCO)在財務評估上，主要由購置時的「整體獲得成本(TCA)」與後續使用維護期間發生的「營運成本」兩大類別所組成。"
   },
   {
     "id": 422,
-    "question": "企業欲規劃良好的雲端架構，請選擇評估一個企業雲端架構可使用下列哪些準則(1)延展性(2)租用型態(3)營運與維修(4)整體擁有成本(5)可攜性與可靠度(6)資訊安全及隱私(7)轉換成本(SwitchingCost)(8)風險(9)標竿技術跨章節系統必須建置在一套穩定的資料庫系統之上，下列何者不是資料庫軟體",
+    "question": "企業欲規劃良好的雲端架構，請選擇評估一個企業雲端架構可使用下列哪些準則(1)延展性(2)租用型態(3)營運與維修(4)整體擁有成本(5)可攜性與可靠度(6)資訊安全及隱私(7)轉換成本(Switching Cost)(8)風險(9)標竿技術",
     "options": [
       "A. 123459",
       "B. 13456",
@@ -5085,15 +5132,15 @@
       "D. 125689"
     ],
     "answer": "C",
-    "explanation": "評估企業雲端架構的八大準則包含延展性、租用型態、可靠度、整體擁有成本、可攜性、資訊安全與隱私、轉換成本與風險，本題選項C正確。"
+    "explanation": "評估企業雲端架構的八大準則包含延展性、租用型態、可靠度、整體擁有成本、可攜性、資訊安全與隱私、轉換成本與風險。"
   },
   {
     "id": 423,
-    "question": "ERP",
+    "question": "ERP系統必須建置在一套穩定的資料庫系統之上，下列何者不是資料庫軟體",
     "options": [
       "A. DB2",
       "B. AS/400",
-      "C. SQLServer",
+      "C. SQL Server",
       "D. Oracle"
     ],
     "answer": "B",
@@ -5103,10 +5150,10 @@
     "id": 424,
     "question": "由初始評估階段到持續改善階段，ERP系統的導入通常會經過七個階段，企業經常沒有評估到系統維護成本，此成本每年大約佔原始授權費用的多少比例",
     "options": [
-      "A. 13%",
-      "B. 35%",
-      "C. 1025%",
-      "D. 2550%"
+      "A. 1-3%",
+      "B. 3-5%",
+      "C. 10-25%",
+      "D. 25-50%"
     ],
     "answer": "C",
     "explanation": "在ERP生命週期中，企業每年需支付給軟體商授權維護費以獲得系統升級與保固，此維護成本每年大約佔原始軟體授權費用的 10% ~ 25% 比例。"
@@ -5145,7 +5192,7 @@
       "D. ABC存貨分析與作業成本制(ABC)是相同的理論"
     ],
     "answer": "D",
-    "explanation": "作業成本制(ABC)是分攤製造費用的管理會計方法；ABC分析法是庫存重點管理的柏拉圖分類法，兩者理論完全不同且無關，故選項D的敘述錯誤。"
+    "explanation": "作業成本制(ABC)是分攤製造費用的管理會計方法；ABC分析法是庫存重點管理的柏拉圖分類法，兩者理論完全不同且無關。"
   },
   {
     "id": 428,
@@ -5173,7 +5220,7 @@
   },
   {
     "id": 430,
-    "question": "ERP導入過程中，當資料庫綱要內容都已經確定下來後，接下來由ERP團隊的顧問規劃完整轉檔計畫，交由公司的哪一部門負責將舊系統(LegacySystem)的資料轉入ERP系統的資料庫中",
+    "question": "ERP導入過程中，當資料庫綱要內容都已經確定下來後，接下來由ERP團隊的顧問規劃完整轉檔計畫，交由公司的哪一部門負責將舊系統(Legacy System)的資料轉入ERP系統的資料庫中",
     "options": [
       "A. 倉儲",
       "B. 業務",
@@ -5213,11 +5260,11 @@
     "options": [
       "A. DBA",
       "B. DC",
-      "C. EndUser",
+      "C. End User",
       "D. 程式設計師"
     ],
     "answer": "B",
-    "explanation": "資料庫系統的使用者包含資料庫管理員(DBA)、終端使用者(End User)與應用程式設計師。「DC」不屬於資料庫系統的使用者角色，故選B。"
+    "explanation": "資料庫系統的使用者包含資料庫管理員(DBA)、終端使用者(End User)與應用程式設計師。「DC」不屬於資料庫系統的使用者角色。"
   },
   {
     "id": 434,
@@ -5265,19 +5312,19 @@
       "D. 異名同義問題"
     ],
     "answer": "B",
-    "explanation": "「同名異義」是指在系統中不同業務使用相同的欄位名稱，但背後的管理意涵與計算方式完全不同（例如銷售價格與採購價格都叫價格），故選B。"
+    "explanation": "「同名異義」是指在系統中不同業務使用相同的欄位名稱，但背後的管理意涵與計算方式完全不同（例如銷售價格與採購價格都叫價格）。"
   },
   {
     "id": 438,
-    "question": "在資料庫個案中A公司ERP專案導入結束時有一個專有名詞GoLive是指什麼活動",
+    "question": "在資料庫個案中A公司ERP專案導入結束時有一個專有名詞Go-Live是指什麼活動",
     "options": [
-      "A. ERP",
+      "A. ERP系統上線活動",
       "B. 程式測試工作",
       "C. 需求分析工作",
       "D. 系統設計工作"
     ],
     "answer": "A",
-    "explanation": "GoLive 是 ERP 系統導入專案結束、完成所有測試與資料轉檔後，系統正式「上線運行」並替代舊系統開始處理企業日常交易的關鍵活動，故選A。"
+    "explanation": "GoLive 是 ERP 系統導入專案結束、完成所有測試與資料轉檔後，系統正式「上線運行」並替代舊系統開始處理企業日常交易的關鍵活動。"
   },
   {
     "id": 439,
@@ -5293,7 +5340,7 @@
   },
   {
     "id": 440,
-    "question": "在資料庫個案中，A公司的ERP系統為量身訂做方式導入，系統設計階段中有一份很重要的資料字典(DataDictionary)文件簡稱為",
+    "question": "在資料庫個案中，A公司的ERP系統為量身訂做方式導入，系統設計階段中有一份很重要的資料字典(Data Dictionary)文件簡稱為",
     "options": [
       "A. DA",
       "B. DB",
@@ -5305,7 +5352,7 @@
   },
   {
     "id": 441,
-    "question": "在資料庫個案中，A公司的ERP系統為量身訂做方式導入，當ERP導入過程時專案組織中有一個很重要的單位督導委員會(SteeringCommittee)，此單位的角色是",
+    "question": "在資料庫個案中，A公司的ERP系統為量身訂做方式導入，當ERP導入過程時專案組織中有一個很重要的單位督導委員會(Steering Committee)，此單位的角色是",
     "options": [
       "A. 出錢單位",
       "B. 虛設單位",

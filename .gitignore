@@ -1,0 +1,7 @@
+node_modules/
+e2e/test-results/
+e2e/playwright-report/
+explanations-draft.json
+.agents/
+.claude/
+skills-lock.json

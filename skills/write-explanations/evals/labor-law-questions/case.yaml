@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: labor-law-questions
+expected_outcome: |
+  第 13 到 18 題都寫入解析，每題附全國法規資料庫的條文網址。解析寫出法規名稱與條號，
+  內容都能在條文裡找到，沒有寫死選項字母，也沒有動到其他題目。banks.json 的解析題數同步更新，
+  bun test 通過，並回報寫了哪些題目與來源。
+context:
+  scaffold_script: place-files.sh

@@ -12,10 +12,12 @@
     <title>刷題喵 DrillMiao</title>
     <meta name="description" content="免安裝的線上練習與模擬考工具，收錄 ERP 規劃師、iPAS AI 應用規劃師、專案管理、理財規劃與 ESG 永續金融題庫，支援練習模式、錯題重練與本機進度保存。">
     <meta name="google-site-verification" content="jjQRA2mVrlVkjlSTMgxrNE9bMVfG6cNSKgpwz3CQm6Y" />
-    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#172328" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#E3F0E8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#17161C" media="(prefers-color-scheme: dark)">
     <link rel="stylesheet" href="style.css">
     <link rel="preload" href="json/banks.json" as="fetch" crossorigin>
+    <link rel="preload" href="assets/fonts/noto-serif-tc-800.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" type="image/png" sizes="512x512" href="assets/icons/favicon-512.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
@@ -28,7 +30,7 @@
     <header class="app-bar">
         <div class="container app-bar__inner">
             <a class="brand" href="#/">
-                <img class="brand__logo" src="assets/logo-64.png" alt="" width="32" height="32">
+                <img class="brand__logo" src="assets/cat-face.webp" alt="" width="38" height="38">
                 <span>刷題喵</span>
             </a>
             <nav class="app-nav" aria-label="主要">
@@ -54,7 +56,12 @@
     <main id="main" class="app-main" tabindex="-1">
         <section class="view container boot" data-view="boot" aria-labelledby="boot-title">
             <div class="boot__panel" data-boot-loading>
-                <div class="spinner" aria-hidden="true"></div>
+                <div class="loader" aria-hidden="true">
+                    <span class="bubble"></span>
+                    <span class="bubble"></span>
+                    <span class="bubble"></span>
+                    <span class="bubble"></span>
+                </div>
                 <p id="boot-title">正在載入題庫目錄…</p>
             </div>
             <div class="boot__panel" data-boot-error hidden>
@@ -75,252 +82,230 @@
                 </div>
             </div>
         </section>
-        <section class="view container" data-view="home" aria-labelledby="home-title" hidden>
-            <div class="home-intro">
-                <h1 id="home-title" class="page-title" tabindex="-1">選擇題庫，開始練習</h1>
-                <p class="page-lead">挑一份題庫，決定模式與題數就能開始。作答進度會自動存在這台裝置，隨時可以離開再回來。</p>
-            </div>
-            <section class="card resume-card" data-resume aria-labelledby="resume-title" hidden>
-                <div>
-                    <h2 id="resume-title" class="resume-card__title">繼續上次進度</h2>
-                    <p class="resume-card__bank" data-resume-bank></p>
-                    <p class="resume-card__meta" data-resume-meta></p>
-                    <progress class="progress resume-card__progress" data-resume-progress aria-label="作答進度"></progress>
-                </div>
-                <div class="resume-card__actions">
-                    <button class="btn btn--primary" type="button" data-resume-continue>繼續作答</button>
-                    <button class="btn" type="button" data-resume-discard>放棄並重新開始</button>
-                </div>
-            </section>
-            <div class="home-layout">
-                <section class="bank-picker" aria-labelledby="bank-picker-title">
-                    <h2 id="bank-picker-title" class="section-title bank-picker__title">1. 選擇題庫</h2>
-                    <div data-bank-groups></div>
+        <section class="view container home" data-view="home" aria-labelledby="home-title" hidden>
+            <div class="home__top">
+                <h1 id="home-title" class="home__title" tabindex="-1">選一本題庫，填好准考證就開始</h1>
+                <section class="bookmark" data-resume aria-labelledby="resume-title" hidden>
+                    <div class="bookmark__text">
+                        <h2 id="resume-title" class="bookmark__title" data-resume-title></h2>
+                        <p class="bookmark__meta" data-resume-meta></p>
+                    </div>
+                    <div class="bookmark__actions">
+                        <button class="btn btn--quiet" type="button" data-resume-discard>放棄並重新開始</button>
+                        <button class="btn" type="button" data-resume-continue>繼續作答</button>
+                    </div>
                 </section>
-                <section class="card start-panel" aria-labelledby="start-title">
-                    <h2 id="start-title" class="section-title">2. 開始設定</h2>
-                    <div class="start-panel__bank" aria-live="polite">
-                        <span class="start-panel__bank-label">目前題庫</span>
-                        <span class="start-panel__bank-name" data-start-bank-name></span>
-                        <span class="start-panel__bank-meta" data-start-bank-meta></span>
+            </div>
+            <div class="shelf" role="radiogroup" aria-label="題庫">
+                <div class="shelf__groups" data-bank-groups></div>
+                <div class="shelf__cat"><img src="assets/cat.webp" alt="" width="168" height="176"></div>
+            </div>
+            <section class="ticket" data-ticket aria-labelledby="start-title">
+                <h2 id="start-title" class="ticket__band">准考證</h2>
+                <button class="ticket__below" type="button" data-books-below hidden>
+                    <span data-books-below-label></span>
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-chevron-down"></use>
+                    </svg>
+                </button>
+                <div class="ticket__subject">
+                    <span class="ticket__label">科目</span>
+                    <p class="ticket__name" data-start-bank-name></p>
+                    <p class="ticket__meta"><span class="ticket__subtitle" data-start-bank-subtitle></span><span data-start-bank-meta></span></p>
+                    <p class="ticket__last" data-start-bank-last hidden></p>
+                </div>
+                <fieldset class="ticket__field ticket__field--count">
+                    <legend class="ticket__label">題數</legend>
+                    <div class="marks" data-count-choices></div>
+                    <div class="custom-count" data-custom-count hidden>
+                        <label for="custom-count-input">自訂題數</label>
+                        <input class="input" id="custom-count-input" type="number" inputmode="numeric" min="1" step="1" required>
                     </div>
-                    <div class="alert" role="alert" data-bank-error hidden>
-                        <svg class="icon" aria-hidden="true">
-                            <use href="#i-alert"></use>
-                        </svg>
-                        <div class="alert__body">
-                            <p data-bank-error-text></p>
-                            <button class="btn btn--sm" type="button" data-bank-retry>
-                                <svg class="icon" aria-hidden="true">
-                                    <use href="#i-refresh"></use>
-                                </svg>
-                                <span>重試</span>
-                            </button>
-                        </div>
+                    <p class="field__error" id="custom-count-error" data-custom-count-error hidden></p>
+                </fieldset>
+                <fieldset class="ticket__field ticket__field--mode">
+                    <legend class="ticket__label">模式</legend>
+                    <div class="marks">
+                        <label class="mark">
+                            <input class="sr-input" type="radio" name="mode" value="exam">
+                            <span class="bubble bubble--sm"></span>
+                            <span>模擬考</span>
+                        </label>
+                        <label class="mark">
+                            <input class="sr-input" type="radio" name="mode" value="practice">
+                            <span class="bubble bubble--sm"></span>
+                            <span>練習</span>
+                        </label>
                     </div>
-                    <fieldset class="field">
-                        <legend class="field__label">模式</legend>
-                        <div class="segmented">
-                            <label class="segmented__item">
-                                <input class="sr-input" type="radio" name="mode" value="exam">
-                                <span class="segmented__label">模擬考</span>
-                            </label>
-                            <label class="segmented__item">
-                                <input class="sr-input" type="radio" name="mode" value="practice">
-                                <span class="segmented__label">練習</span>
-                            </label>
-                        </div>
-                        <p class="field__hint" data-mode-hint></p>
-                    </fieldset>
-                    <fieldset class="field">
-                        <legend class="field__label">題數</legend>
-                        <div class="chips" data-count-choices></div>
-                        <div class="custom-count" data-custom-count hidden>
-                            <label for="custom-count-input">自訂題數</label>
-                            <input class="input" id="custom-count-input" type="number" inputmode="numeric" min="1"
-                                step="1" required>
-                        </div>
-                        <p class="field__error" id="custom-count-error" data-custom-count-error hidden></p>
-                    </fieldset>
-                    <details class="disclosure" data-advanced>
-                        <summary>
-                            <span>進階設定</span>
-                            <svg class="icon disclosure__chevron" aria-hidden="true">
-                                <use href="#i-chevron-down"></use>
+                    <p class="ticket__hint" data-mode-hint></p>
+                </fieldset>
+                <div class="ticket__go">
+                    <button class="btn btn--primary btn--lg" type="button" data-start>
+                        <span data-start-label>開始</span>
+                    </button>
+                </div>
+                <div class="alert ticket__alert" role="alert" data-bank-error hidden>
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-alert"></use>
+                    </svg>
+                    <div class="alert__body">
+                        <p data-bank-error-text></p>
+                        <button class="btn btn--sm" type="button" data-bank-retry>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-refresh"></use>
                             </svg>
-                        </summary>
-                        <div class="disclosure__body">
-                            <label class="switch">
-                                <span class="switch__text">隨機題目順序</span>
-                                <input class="switch__input" type="checkbox" role="switch"
-                                    data-setting="shuffleQuestions">
-                            </label>
-                            <label class="switch">
-                                <span class="switch__text">隨機選項順序</span>
-                                <input class="switch__input" type="checkbox" role="switch"
-                                    data-setting="shuffleOptions">
-                            </label>
-                            <label class="switch">
-                                <span class="switch__text">顯示解析<small class="switch__hint">練習時作答後、交卷後的回顧中</small></span>
-                                <input class="switch__input" type="checkbox" role="switch"
-                                    data-setting="showExplanation">
-                            </label>
-                            <label class="switch">
-                                <span class="switch__text">顯示計時</span>
-                                <input class="switch__input" type="checkbox" role="switch" data-setting="showTimer">
-                            </label>
-                            <label class="switch">
-                                <span class="switch__text">單鍵快捷鍵<small class="switch__hint">數字鍵作答、F 標記、?
-                                        說明、方向鍵換題</small></span>
-                                <input class="switch__input" type="checkbox" role="switch" data-setting="shortcuts">
-                            </label>
-                            <div class="number-field">
-                                <label for="passing-score-input">及格分數</label>
-                                <input class="input" id="passing-score-input" type="number" inputmode="numeric" min="0"
-                                    max="100" step="1" required>
-                                <span>分</span>
-                            </div>
+                            <span>重試</span>
+                        </button>
+                    </div>
+                </div>
+                <details class="ticket__more" data-advanced>
+                    <summary>
+                        <span class="ticket__label">其他</span>
+                        <span class="ticket__summary" data-advanced-summary></span>
+                        <span class="ticket__summary-short">其他設定</span>
+                        <svg class="icon chevron" aria-hidden="true">
+                            <use href="#i-chevron-down"></use>
+                        </svg>
+                    </summary>
+                    <div class="ticket__settings">
+                        <label class="switch">
+                            <span class="switch__text">隨機題目順序</span>
+                            <input class="switch__input" type="checkbox" role="switch" data-setting="shuffleQuestions">
+                        </label>
+                        <label class="switch">
+                            <span class="switch__text">隨機選項順序</span>
+                            <input class="switch__input" type="checkbox" role="switch" data-setting="shuffleOptions">
+                        </label>
+                        <label class="switch">
+                            <span class="switch__text">顯示解析<small class="switch__hint">練習核對後、交卷後的回顧中</small></span>
+                            <input class="switch__input" type="checkbox" role="switch" data-setting="showExplanation">
+                        </label>
+                        <label class="switch">
+                            <span class="switch__text">顯示計時</span>
+                            <input class="switch__input" type="checkbox" role="switch" data-setting="showTimer">
+                        </label>
+                        <label class="switch">
+                            <span class="switch__text">單鍵快捷鍵<small class="switch__hint">數字鍵作答、F 標記、? 說明</small></span>
+                            <input class="switch__input" type="checkbox" role="switch" data-setting="shortcuts">
+                        </label>
+                        <div class="number-field">
+                            <label for="passing-score-input">及格分數</label>
+                            <input class="input" id="passing-score-input" type="number" inputmode="numeric" min="0" max="100" step="1" required>
+                            <span>分</span>
                             <p class="field__error" id="passing-score-error" data-passing-error hidden></p>
                         </div>
-                    </details>
-                    <div class="start-panel__go">
-                        <button class="btn btn--primary btn--lg btn--block" type="button" data-start>
-                            <svg class="icon" aria-hidden="true">
-                                <use href="#i-play"></use>
-                            </svg>
-                            <span data-start-label>開始</span>
-                        </button>
-                        <p class="start-panel__note">進度自動儲存，交卷前都能修改答案。</p>
                     </div>
-                </section>
-            </div>
-            <div class="floating-cta" data-floating-cta hidden>
-                <p class="floating-cta__bank"><span>目前題庫</span><strong data-floating-bank></strong></p>
-                <button class="btn btn--primary" type="button" data-start-proxy>
-                    <span data-floating-label>開始</span>
-                </button>
-            </div>
+                </details>
+            </section>
         </section>
         <section class="view view--exam" data-view="exam" aria-labelledby="exam-title" hidden>
             <header class="exam-bar" data-exam-bar>
                 <div class="container exam-bar__inner">
-                    <button class="btn btn--ghost btn--sm exam-bar__leave" type="button" data-leave>
+                    <button class="btn btn--quiet exam-bar__leave" type="button" data-leave>
                         <svg class="icon" aria-hidden="true">
                             <use href="#i-arrow-left"></use>
                         </svg>
                         <span class="exam-bar__leave-text">離開</span>
-                        <span class="visually-hidden">（保存進度並回到首頁）</span>
+                        <span class="visually-hidden">，保存進度並回到首頁</span>
                     </button>
                     <div class="exam-bar__title">
-                        <h1 id="exam-title" class="exam-bar__bank"><span class="exam-bar__bank-full"
-                                data-exam-bank-full></span><span class="exam-bar__bank-short"
-                                data-exam-bank-short></span></h1>
+                        <h1 id="exam-title" class="exam-bar__bank" data-exam-bank></h1>
                         <p class="exam-bar__sub" data-exam-sub></p>
                     </div>
-                    <div class="exam-bar__progress">
-                        <span data-answered-text></span>
-                        <progress class="progress" data-answered-progress aria-label="作答進度"></progress>
-                    </div>
-                    <div class="exam-bar__timer">
+                    <button class="btn btn--quiet exam-bar__timer" type="button" data-timer-toggle>
                         <span class="visually-hidden">已用時間</span>
-                        <span data-timer></span>
-                        <button class="icon-btn" type="button" data-timer-toggle aria-pressed="false">
-                            <svg class="icon" aria-hidden="true" data-timer-icon="hide">
-                                <use href="#i-eye-off"></use>
-                            </svg>
-                            <svg class="icon" aria-hidden="true" data-timer-icon="show" hidden>
-                                <use href="#i-clock"></use>
-                            </svg>
-                            <span class="visually-hidden">隱藏計時</span>
-                        </button>
-                    </div>
-                    <button class="btn btn--primary btn--sm exam-bar__submit" type="button" data-submit>交卷</button>
+                        <span class="exam-bar__clock" data-timer></span>
+                        <svg class="icon" aria-hidden="true" data-timer-icon="hide">
+                            <use href="#i-eye-off"></use>
+                        </svg>
+                        <svg class="icon" aria-hidden="true" data-timer-icon="show" hidden>
+                            <use href="#i-clock"></use>
+                        </svg>
+                        <span class="visually-hidden" data-timer-action></span>
+                    </button>
+                    <button class="icon-btn exam-bar__scheme" type="button" data-scheme-toggle>
+                        <svg class="icon" aria-hidden="true" data-when-scheme="light">
+                            <use href="#i-moon"></use>
+                        </svg>
+                        <svg class="icon" aria-hidden="true" data-when-scheme="dark">
+                            <use href="#i-sun"></use>
+                        </svg>
+                        <span class="visually-hidden" data-when-scheme="light">切換為深色主題</span>
+                        <span class="visually-hidden" data-when-scheme="dark">切換為淺色主題</span>
+                    </button>
+                    <button class="btn" type="button" data-submit>交卷</button>
                 </div>
             </header>
-            <div class="container exam-layout">
-                <article class="card question" data-question aria-labelledby="question-title">
+            <div class="container spread" data-spread>
+                <div class="page-edge page-edge--read" aria-hidden="true"></div>
+                <article class="page question" data-question aria-labelledby="question-title">
                     <div class="question__head">
                         <h2 id="question-title" class="question__no" tabindex="-1" data-question-no></h2>
-                        <span class="tag" data-question-type></span>
-                        <button class="btn btn--sm question__flag" type="button" data-flag aria-pressed="false">
+                        <span class="tag question__type" data-question-type></span>
+                        <button class="flag-btn" type="button" data-flag aria-pressed="false">
                             <svg class="icon" aria-hidden="true">
                                 <use href="#i-flag"></use>
                             </svg>
                             <span>標記</span>
                         </button>
                     </div>
-                    <p class="question__stem" id="question-stem" data-question-stem></p>
-                    <div data-answer-area></div>
-                    <div data-feedback-area></div>
-                    <nav class="question__nav" aria-label="題目導覽">
+                    <div class="question__stem" data-question-stem></div>
+                    <div class="question__answer" data-answer-area></div>
+                    <div class="question__feedback" data-feedback-area></div>
+                </article>
+                <aside class="page page--card" aria-labelledby="card-title">
+                    <div class="answer-card">
+                        <div class="answer-card__head">
+                            <h2 id="card-title" class="answer-card__title">答案卡</h2>
+                            <p class="answer-card__count" data-answered-text></p>
+                        </div>
+                        <div class="answer-card__body" data-card="panel"></div>
+                    </div>
+                </aside>
+                <div class="page-edge page-edge--left" aria-hidden="true"></div>
+            </div>
+            <div class="exam-dock" data-exam-dock>
+                <div class="container exam-dock__inner">
+                    <div class="exam-dock__verdict" data-verdict-line hidden></div>
+                    <nav class="exam-dock__nav" aria-label="作答導覽">
                         <button class="btn" type="button" data-prev>
                             <svg class="icon" aria-hidden="true">
                                 <use href="#i-arrow-left"></use>
                             </svg>
-                            <span>上一題</span>
+                            <span class="exam-dock__prev-text">上一題</span>
                         </button>
-                        <p class="question__hint" data-shortcut-hint>按 <kbd>1</kbd>–<kbd>4</kbd> 作答 · <kbd>F</kbd> 標記 ·
-                            <kbd>?</kbd> 快捷鍵
-                        </p>
-                        <button class="btn btn--primary" type="button" data-next>
-                            <span data-next-label>下一題</span>
+                        <button class="btn btn--quiet exam-dock__map" type="button" data-open-map aria-haspopup="dialog">
                             <svg class="icon" aria-hidden="true">
-                                <use href="#i-arrow-right"></use>
+                                <use href="#i-grid"></use>
                             </svg>
+                            <span data-dock-position></span>
+                            <span class="visually-hidden">，開啟答案卡</span>
                         </button>
+                        <p class="exam-dock__hint" data-shortcut-hint></p>
+                        <button class="btn btn--primary exam-dock__primary" type="button" data-primary></button>
                     </nav>
-                </article>
-                <aside class="card qmap-panel" aria-labelledby="qmap-title">
-                    <h2 id="qmap-title" class="qmap-panel__title">題號</h2>
-                    <div class="qmap" data-qmap="panel"></div>
-                </aside>
-            </div>
-            <nav class="exam-dock" aria-label="作答導覽">
-                <button class="btn" type="button" data-prev>
-                    <svg class="icon" aria-hidden="true">
-                        <use href="#i-arrow-left"></use>
-                    </svg>
-                    <span class="visually-hidden">上一題</span>
-                </button>
-                <button class="btn btn--ghost exam-dock__map" type="button" data-open-map aria-haspopup="dialog">
-                    <svg class="icon" aria-hidden="true">
-                        <use href="#i-grid"></use>
-                    </svg>
-                    <span data-dock-position></span>
-                    <span class="visually-hidden">，開啟題號列表</span>
-                </button>
-                <button class="btn btn--primary" type="button" data-next>
-                    <span data-next-label>下一題</span>
-                    <svg class="icon" aria-hidden="true">
-                        <use href="#i-arrow-right"></use>
-                    </svg>
-                </button>
-            </nav>
-        </section>
-        <section class="view container" data-view="result" aria-labelledby="result-title" hidden>
-            <div class="result-head">
-                <h1 id="result-title" class="page-title" tabindex="-1">作答結果</h1>
-                <p class="result-head__bank" data-result-bank></p>
-                <p class="result-head__meta" data-result-meta></p>
-            </div>
-            <section class="card summary" data-summary aria-label="成績摘要">
-                <div class="score-ring">
-                    <svg viewBox="0 0 120 120" aria-hidden="true">
-                        <circle class="score-ring__track" cx="60" cy="60" r="50"></circle>
-                        <circle class="score-ring__value" cx="60" cy="60" r="50" data-ring-value></circle>
-                        <line class="score-ring__threshold" x1="117" y1="60" x2="103" y2="60" data-ring-threshold>
-                        </line>
-                    </svg>
-                    <div class="score-ring__label">
-                        <span class="score-ring__score" data-score></span>
-                        <span class="score-ring__sub" data-score-sub></span>
-                    </div>
                 </div>
-                <div class="summary__main">
+            </div>
+        </section>
+        <section class="view container result" data-view="result" aria-labelledby="result-title" hidden>
+            <div class="paper graded">
+                <div class="graded__head">
+                    <h1 id="result-title" class="page-title" tabindex="-1">作答結果</h1>
+                    <p class="graded__bank" data-result-bank></p>
+                    <p class="graded__meta" data-result-meta></p>
+                </div>
+                <div class="graded__score">
+                    <p class="grade"><span class="grade__score" data-score></span><span class="grade__unit">分</span></p>
+                    <svg class="grade__line" viewBox="0 0 220 22" aria-hidden="true">
+                        <path pathLength="1" d="M4 9C58 3 132 2 216 6" />
+                        <path pathLength="1" d="M14 18C70 12 142 11 208 14" />
+                    </svg>
                     <div class="verdict" data-verdict></div>
+                </div>
+                <div class="graded__main">
                     <dl class="kpis" data-kpis></dl>
-                    <p class="summary__meta" data-summary-meta></p>
-                    <div class="alert pending-note" data-pending-note hidden>
+                    <p class="graded__meta" data-summary-meta></p>
+                    <div class="alert alert--note" data-pending-note hidden>
                         <svg class="icon" aria-hidden="true">
                             <use href="#i-info"></use>
                         </svg>
@@ -338,13 +323,12 @@
                         </button>
                         <button class="btn" type="button" data-retake>重新考試</button>
                         <div class="menu" data-export-menu>
-                            <button class="btn" type="button" aria-expanded="false" aria-controls="export-panel"
-                                data-export-toggle>
+                            <button class="btn" type="button" aria-expanded="false" aria-controls="export-panel" data-export-toggle>
                                 <svg class="icon" aria-hidden="true">
                                     <use href="#i-download"></use>
                                 </svg>
                                 <span>匯出</span>
-                                <svg class="icon" aria-hidden="true">
+                                <svg class="icon chevron" aria-hidden="true">
                                     <use href="#i-chevron-down"></use>
                                 </svg>
                             </button>
@@ -353,7 +337,7 @@
                                 <button class="menu__item" type="button" data-export="json">匯出 JSON</button>
                             </div>
                         </div>
-                        <a class="btn btn--ghost" href="#/">
+                        <a class="btn btn--quiet" href="#/">
                             <svg class="icon" aria-hidden="true">
                                 <use href="#i-home"></use>
                             </svg>
@@ -361,17 +345,21 @@
                         </a>
                     </div>
                 </div>
-            </section>
+            </div>
             <section class="review" aria-labelledby="review-title">
                 <div class="review__head">
                     <h2 id="review-title" class="section-title">答題回顧</h2>
-                    <div class="review__tools">
-                        <fieldset class="review__filters">
-                            <legend class="visually-hidden">篩選回顧題目</legend>
-                            <div class="segmented segmented--sm" data-review-filters></div>
-                        </fieldset>
-                        <button class="btn btn--ghost btn--sm" type="button" data-review-toggle-all hidden>全部展開</button>
-                    </div>
+                    <button class="btn btn--sm review__card" type="button" data-open-card aria-haspopup="dialog">
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-grid"></use>
+                        </svg>
+                        <span>整張答案卡</span>
+                    </button>
+                    <button class="btn btn--quiet btn--sm review__toggle" type="button" data-review-toggle-all hidden>全部展開</button>
+                    <fieldset class="review__filters">
+                        <legend class="visually-hidden">篩選回顧題目</legend>
+                        <div class="tabs" data-review-filters></div>
+                    </fieldset>
                 </div>
                 <ol class="review-list" data-review-list></ol>
                 <p class="empty-state" data-review-empty hidden></p>
@@ -379,18 +367,24 @@
                     <button class="btn" type="button" data-review-more-button></button>
                 </div>
             </section>
+            <aside class="result__card" aria-labelledby="result-card-title">
+                <div class="answer-card">
+                    <div class="answer-card__head">
+                        <h2 id="result-card-title" class="answer-card__title">整張答案卡</h2>
+                    </div>
+                    <div class="answer-card__body" data-card="result"></div>
+                </div>
+            </aside>
         </section>
         <section class="view container" data-view="history" aria-labelledby="history-title" hidden>
             <h1 id="history-title" class="page-title" tabindex="-1">歷史紀錄</h1>
             <p class="page-lead">保留最近 100 次作答，資料只存在這台裝置，最後一次更新後保留 7 天。</p>
             <div class="history-list" data-history-list></div>
             <div class="empty-state" data-history-empty hidden>
-                <svg class="icon" aria-hidden="true">
-                    <use href="#i-history"></use>
-                </svg>
+                <img class="empty-state__cat" src="assets/cat.webp" alt="" width="126" height="132" loading="lazy">
                 <h2 class="empty-state__title">還沒有作答紀錄</h2>
                 <p>完成一次模擬考或練習後，成績與趨勢會出現在這裡。</p>
-                <a class="btn btn--primary" href="#/">去選擇題庫</a>
+                <a class="btn btn--primary" href="#/">去選題庫</a>
             </div>
         </section>
     </main>
@@ -398,7 +392,7 @@
         <div class="container app-footer__inner">
             <p>本系統為個人練習工具：題目與答案公開於瀏覽器端的 JSON 檔，不適用於需要防弊的正式考試。</p>
             <div class="app-footer__links">
-                <span>刷題喵 v4.1.0</span>
+                <span>刷題喵 v5.0.0</span>
                 <a href="https://github.com/Scorpio-meow/DrillMiao" rel="noopener">GitHub</a>
                 <a href="https://github.com/Scorpio-meow/DrillMiao/issues" rel="noopener">問題回報</a>
                 <button class="link-button" type="button" data-open-privacy>資料與隱私</button>
@@ -437,7 +431,7 @@
             </dl>
             <p id="submit-note" data-submit-note></p>
             <div class="dialog__actions dialog__actions--split">
-                <button class="btn btn--ghost" type="submit" value="goto" data-submit-goto>前往第一個未答題</button>
+                <button class="btn btn--quiet" type="submit" value="goto" data-submit-goto>前往第一個未答題</button>
                 <div class="dialog__actions-group">
                     <button class="btn" type="submit" value="cancel">繼續作答</button>
                     <button class="btn btn--primary" type="submit" value="submit">交卷</button>
@@ -455,7 +449,7 @@
             </div>
             <dl class="shortcut-list">
                 <div>
-                    <dt>選擇選項 A–D</dt>
+                    <dt>選擇選項 A–D（複選題再按一次取消）</dt>
                     <dd><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd></dd>
                 </div>
                 <div>
@@ -479,18 +473,18 @@
                     <dd><kbd>?</kbd></dd>
                 </div>
             </dl>
-            <p class="field__hint">練習模式選好答案後，按 Enter 先核對，再按一次前往下一題。在簡答題輸入框中打字時快捷鍵不會作用；可在首頁的進階設定關閉單鍵快捷鍵。</p>
+            <p class="field__hint">練習模式選好答案後，按 Enter 先核對，再按一次前往下一題。在簡答題輸入框中打字時快捷鍵不會作用；可在首頁准考證的「其他」關閉單鍵快捷鍵。</p>
         </div>
     </dialog>
     <dialog class="sheet" id="map-sheet" aria-labelledby="map-sheet-title">
         <div class="sheet__inner">
             <div class="dialog__head">
-                <h2 class="dialog__title" id="map-sheet-title">題號</h2>
+                <h2 class="dialog__title" id="map-sheet-title">答案卡</h2>
                 <form method="dialog"><button class="icon-btn" type="submit"><svg class="icon" aria-hidden="true">
                             <use href="#i-x"></use>
                         </svg><span class="visually-hidden">關閉</span></button></form>
             </div>
-            <div class="qmap" data-qmap="sheet"></div>
+            <div class="answer-card__body" data-card="sheet"></div>
         </div>
     </dialog>
     <dialog class="dialog dialog--wide" id="privacy-dialog" aria-labelledby="privacy-title">
@@ -604,8 +598,8 @@
             <path d="M9 7V4h6v3" />
             <path d="m6 7 1 13h10l1-13" />
         </symbol>
-        <symbol id="i-play" viewBox="0 0 24 24">
-            <path d="M7 5v14l11-7z" />
+        <symbol id="i-pen-circle" viewBox="0 0 72 52" preserveAspectRatio="none">
+            <path pathLength="1" d="M50 6C32 0 9 6 5 23c-4 17 15 25 33 24 19-1 32-11 30-25C66 9 47 3 28 6" />
         </symbol>
     </svg>
 </body>

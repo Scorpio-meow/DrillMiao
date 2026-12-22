@@ -10,8 +10,8 @@ The [live site](https://scorpio-meow.github.io/DrillMiao/) always runs the lates
 
 | Version | Security fixes |
 |---|---|
-| 4.x (latest) | ✅ |
-| Before 4.0 | ❌ |
+| 5.x (latest) | ✅ |
+| Before 5.0 | ❌ |
 
 If you host an older version yourself, please update to the latest release before reporting.
 

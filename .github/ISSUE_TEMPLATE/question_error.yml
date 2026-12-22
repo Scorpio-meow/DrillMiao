@@ -12,7 +12,7 @@ body:
     id: bank
     attributes:
       label: 題庫 / Question bank
-      description: 題庫卡片上的名稱或 `json/` 中的檔名 / The name on the bank card or the file name in `json/`
+      description: 書架上的題庫名稱或 `json/` 中的檔名 / The bank name on the shelf or the file name in `json/`
       placeholder: L12 · A 卷 / IPAS-AI-L12-A.json
     validations:
       required: true

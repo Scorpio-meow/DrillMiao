@@ -1,40 +1,53 @@
 import { $, $$, h, icon, announce, formatDateTime } from '../dom.js';
+import { TYPE_LABELS } from '../bank.js';
 import { COUNT_CHOICES } from '../storage.js';
 import { resolveCount, summarize } from '../session.js';
 import { bankStats } from '../history.js';
+import { spineClass } from '../spines.js';
+import { trackHeight } from '../ui.js';
 const MODE_LABELS = Object.freeze({ exam: '模擬考', practice: '練習' });
 const ERROR_ANNOUNCE_DELAY_MS = 500;
 const MODE_HINTS = Object.freeze({
-    exam: '交卷後才顯示對錯與解析，交卷前都能修改答案。',
-    practice: '選好答案後按「核對答案」顯示對錯與解析，核對前都能更換答案。'
+    exam: '交卷後才顯示對錯與解析',
+    practice: '每題核對後馬上看對錯與解析'
 });
 export function bankMetaText(bank) {
-    const parts = [`${bank.questionCount} 題`];
-    if (bank.typeCounts.saq === 0) {
-        parts.push('單選');
-    } else if (bank.typeCounts.single === 0) {
-        parts.push('簡答');
-    } else {
-        parts.push(`單選 ${bank.typeCounts.single}`, `簡答 ${bank.typeCounts.saq}`);
-    }
-    if (bank.explanationCount > 0) parts.push('含解析');
-    return parts.join(' · ');
+    const types = Object.entries(TYPE_LABELS).filter(([type]) => bank.typeCounts[type] > 0);
+    const typeText = types.length === 1 ? types[0][1] : types.map(([type, label]) => `${label} ${bank.typeCounts[type]}`).join('、');
+    const parts = [`${bank.questionCount} 題`, typeText];
+    if (bank.explanationCount > 0) parts.push(bank.explanationCount === bank.questionCount ? '含解析' : `${bank.explanationCount} 題含解析`);
+    return parts.join('，');
+}
+function orderText({ shuffleQuestions, shuffleOptions }) {
+    if (shuffleQuestions && shuffleOptions) return '題目與選項隨機排列';
+    if (shuffleQuestions) return '題目隨機排列';
+    if (shuffleOptions) return '選項隨機排列';
+    return '依題庫順序出題';
+}
+export function settingsText(config) {
+    return [
+        `及格 ${config.passingScore} 分`,
+        orderText(config),
+        config.showExplanation ? null : '不顯示解析',
+        config.showTimer ? null : '不顯示計時',
+        config.shortcuts ? null : '關閉單鍵快捷鍵'
+    ].filter(Boolean).join('，');
 }
 export function createHomeView(ctx) {
     const root = $('[data-view="home"]');
     const groupsHost = $('[data-bank-groups]', root);
     const startButton = $('[data-start]', root);
-    const startLabel = $('[data-start-label]', root);
-    const floating = $('[data-floating-cta]', root);
     const customWrap = $('[data-custom-count]', root);
     const customInput = $('#custom-count-input', root);
     const customError = $('[data-custom-count-error]', root);
     const passingInput = $('#passing-score-input', root);
     const passingError = $('[data-passing-error]', root);
-    const bankError = $('[data-bank-error]', root);
-    const resumeCard = $('[data-resume]', root);
+    const resumeSection = $('[data-resume]', root);
+    const ticket = $('[data-ticket]', root);
+    const ticketHeight = trackHeight(ticket, '--floor-h');
+    const belowButton = $('[data-books-below]', root);
+    const layoutObserver = new ResizeObserver(renderBelow);
     let bankState = { file: null, status: 'idle', message: '' };
-    let startVisible = true;
     const editing = new WeakSet();
     const announced = new WeakSet();
     let errorAnnounceTimer = 0;
@@ -42,25 +55,49 @@ export function createHomeView(ctx) {
     function selectedBank() {
         return ctx.catalog.byFile.get(ctx.config.bank);
     }
-    function renderBankGroups() {
+    function renderShelf() {
         groupsHost.replaceChildren(...ctx.catalog.groups.map(group => {
             const banks = ctx.catalog.banks.filter(bank => bank.group === group.id);
-            return h('fieldset', { class: 'bank-group' },
-                h('legend', { class: 'bank-group__title', text: group.title }),
-                h('div', { class: 'bank-grid' }, banks.map(bankCard)));
+            const labelId = `bank-group-${group.id}`;
+            return h('div', { class: 'shelf__group', role: 'group', 'aria-labelledby': labelId },
+                h('p', { class: 'shelf__label', id: labelId, text: group.title }),
+                h('div', { class: 'shelf__books' }, banks.map(book)));
         }));
     }
-    function bankCard(bank) {
+    function book(bank) {
         const stats = bankStats(ctx.records, bank.file);
         const input = h('input', { class: 'sr-input', type: 'radio', name: 'bank', value: bank.file });
         input.checked = bank.file === ctx.config.bank;
-        return h('label', { class: 'bank-card' },
+        const label = h('label', { class: `book ${spineClass(ctx.catalog, bank.file)}` },
             input,
-            icon('check', 'icon bank-card__check'),
-            h('span', { class: 'bank-card__title', text: bank.shortTitle }),
-            bank.subtitle ? h('span', { class: 'bank-card__subtitle', text: bank.subtitle }) : null,
-            h('span', { class: 'bank-card__meta', text: bankMetaText(bank) }),
-            stats ? h('span', { class: 'bank-card__score', text: `上次 ${stats.last.score} 分 · 最佳 ${stats.best.score} 分` }) : null);
+            h('span', { class: 'book__title', text: bank.shortTitle }),
+            bank.subtitle ? h('span', { class: 'visually-hidden', text: bank.subtitle }) : null,
+            icon('check', 'icon book__check'),
+            h('span', { class: 'book__count' }, String(bank.questionCount), h('span', { class: 'visually-hidden', text: ' 題' })),
+            stats
+                ? h('span', { class: 'book__score' }, h('span', { class: 'visually-hidden', text: '上次 ' }), String(stats.last.score), h('span', { class: 'visually-hidden', text: ' 分' }))
+                : null);
+        label.style.setProperty('--leaves', String(Math.sqrt(bank.questionCount)));
+        return label;
+    }
+    function booksBelow() {
+        const edge = ticket.getBoundingClientRect().top;
+        const books = $$('.book', groupsHost).map(book => {
+            const title = $('.book__title', book).getBoundingClientRect();
+            return { book, row: book.getBoundingClientRect().bottom, visible: title.top + title.width <= edge };
+        });
+        const visibleRows = new Set(books.filter(item => item.visible).map(item => item.row));
+        return books.filter(item => !visibleRows.has(item.row)).map(item => item.book);
+    }
+    function renderBelow() {
+        const count = booksBelow().length;
+        belowButton.hidden = count === 0;
+        $('[data-books-below-label]', belowButton).textContent = `下面還有 ${count} 本`;
+    }
+    function showBelow() {
+        const [book] = booksBelow();
+        book.closest('.shelf__group').scrollIntoView({ block: 'nearest' });
+        $('input', book).focus({ preventScroll: true });
     }
     function availableCount() {
         return selectedBank().questionCount;
@@ -69,15 +106,15 @@ export function createHomeView(ctx) {
         const total = availableCount();
         const choices = COUNT_CHOICES.filter(value => value < total);
         const checkedValue = ctx.config.count === 'custom' ? 'custom' : (ctx.config.count === 'all' || ctx.config.count >= total ? 'all' : String(ctx.config.count));
-        const chip = (value, label) => {
+        const mark = (value, label, unit) => {
             const input = h('input', { class: 'sr-input', type: 'radio', name: 'count', value });
             input.checked = value === checkedValue;
-            return h('label', { class: 'chip' }, input, h('span', { class: 'chip__label', text: label }));
+            return h('label', { class: 'mark' }, input, h('span', { class: 'bubble bubble--sm' }), h('span', {}, label, unit ? h('span', { class: 'visually-hidden', text: unit }) : null));
         };
         $('[data-count-choices]', root).replaceChildren(
-            ...choices.map(value => chip(String(value), `${value} 題`)),
-            chip('all', `全部 ${total} 題`),
-            chip('custom', '自訂'));
+            ...choices.map(value => mark(String(value), String(value), ' 題')),
+            mark('all', '全部', ` ${total} 題`),
+            mark('custom', '自訂', null));
         customInput.max = String(total);
         customInput.value = String(ctx.config.customCount);
         customWrap.hidden = ctx.config.count !== 'custom';
@@ -120,14 +157,18 @@ export function createHomeView(ctx) {
             announce(message);
         }, ERROR_ANNOUNCE_DELAY_MS);
     }
-    function questionCountForStart() {
-        return resolveCount(ctx.config, availableCount());
+    function renderSubject(bank) {
+        const stats = bankStats(ctx.records, bank.file);
+        $('[data-start-bank-name]', root).textContent = bank.shortTitle;
+        $('[data-start-bank-subtitle]', root).textContent = bank.subtitle ? `${bank.subtitle}，` : '';
+        $('[data-start-bank-meta]', root).textContent = bankMetaText(bank);
+        const last = $('[data-start-bank-last]', root);
+        last.hidden = !stats;
+        if (stats) last.replaceChildren('上次 ', h('strong', { text: String(stats.last.score) }), ' 分，最佳 ', h('strong', { text: String(stats.best.score) }), ' 分');
     }
     function renderStart() {
         const bank = selectedBank();
-        $('[data-start-bank-name]', root).textContent = bank.title;
-        $('[data-start-bank-meta]', root).textContent = bankMetaText(bank);
-        $('[data-floating-bank]', root).textContent = bank.shortTitle;
+        renderSubject(bank);
         $$('input[name="mode"]', root).forEach(input => {
             input.checked = input.value === ctx.config.mode;
         });
@@ -135,28 +176,22 @@ export function createHomeView(ctx) {
         $$('[data-setting]', root).forEach(input => {
             input.checked = ctx.config[input.dataset.setting];
         });
+        $('[data-advanced-summary]', root).textContent = settingsText(ctx.config);
         if (document.activeElement !== passingInput) passingInput.value = String(ctx.config.passingScore);
-        bankError.hidden = bankState.status !== 'error';
+        $('[data-bank-error]', root).hidden = bankState.status !== 'error';
         $('[data-bank-error-text]', root).textContent = bankState.message;
-        const label = bankState.status === 'loading' ? '題庫載入中…' : `開始 ${questionCountForStart()} 題${MODE_LABELS[ctx.config.mode]}`;
-        startLabel.textContent = label;
-        $('[data-floating-label]', root).textContent = label;
         const ready = bankState.status === 'ready' && validateCustomCount() && validatePassingScore();
+        const readyLabel = ready ? `開始 ${resolveCount(ctx.config, availableCount())} 題` : '開始';
+        $('[data-start-label]', root).textContent = bankState.status === 'loading' ? '題庫載入中…' : readyLabel;
         startButton.disabled = !ready;
-        $('[data-start-proxy]', root).disabled = !ready;
-        updateFloating();
     }
     function renderResume() {
         const progress = ctx.progress;
-        resumeCard.hidden = !progress;
+        resumeSection.hidden = !progress;
         if (!progress) return;
         const summary = summarize(progress);
-        $('[data-resume-bank]', root).textContent = `${progress.bankTitle}${progress.label ? `（${progress.label}）` : ''}`;
-        $('[data-resume-meta]', root).textContent = `${MODE_LABELS[progress.mode]} · 已答 ${summary.answered} / ${summary.total} 題 · 開始於 ${formatDateTime(progress.startedAt)}`;
-        const bar = $('[data-resume-progress]', root);
-        bar.max = summary.total;
-        bar.value = summary.answered;
-        bar.setAttribute('aria-valuetext', `已答 ${summary.answered} 題，共 ${summary.total} 題`);
+        $('[data-resume-title]', root).textContent = `${ctx.bankName(progress.bankFile, progress.bankTitle)}做到第 ${progress.currentIndex + 1} 題`;
+        $('[data-resume-meta]', root).textContent = [progress.label || MODE_LABELS[progress.mode], `已答 ${summary.answered} / ${summary.total} 題`, `${formatDateTime(progress.startedAt)} 開始`].join('，');
     }
     async function loadSelectedBank() {
         const file = ctx.config.bank;
@@ -178,16 +213,14 @@ export function createHomeView(ctx) {
         renderCountChoices();
         loadSelectedBank();
     }
-    function updateFloating() {
-        const isHome = document.body.dataset.view === 'home';
-        floating.hidden = !isHome || startVisible || matchMedia('(min-width: 1024px)').matches;
-    }
     async function start() {
         if (startButton.disabled) return;
         await ctx.startFromBank(ctx.config.bank, ctx.config.mode);
     }
     groupsHost.addEventListener('change', event => {
-        if (event.target.name === 'bank') selectBank(event.target.value);
+        if (event.target.name !== 'bank') return;
+        selectBank(event.target.value);
+        event.target.closest('.book').scrollIntoView({ block: 'nearest' });
     });
     root.addEventListener('change', event => {
         const input = event.target;
@@ -227,22 +260,22 @@ export function createHomeView(ctx) {
     });
     $('[data-bank-retry]', root).addEventListener('click', loadSelectedBank);
     startButton.addEventListener('click', start);
-    $('[data-start-proxy]', root).addEventListener('click', start);
+    belowButton.addEventListener('click', showBelow);
     $('[data-resume-continue]', root).addEventListener('click', () => ctx.resumeProgress());
     $('[data-resume-discard]', root).addEventListener('click', () => ctx.discardAndRestart());
-    new IntersectionObserver(entries => {
-        startVisible = entries.at(-1).isIntersecting;
-        updateFloating();
-    }).observe(startButton);
-    matchMedia('(min-width: 1024px)').addEventListener('change', updateFloating);
     return {
         name: 'home',
         title: '刷題喵 DrillMiao',
         focusTarget: () => $('#home-title', root),
         show() {
-            renderBankGroups();
+            renderShelf();
             renderResume();
             renderCountChoices();
+            ticketHeight.start();
+            layoutObserver.observe(ticket);
+            layoutObserver.observe(groupsHost.parentElement);
+            document.addEventListener('scroll', renderBelow, { passive: true });
+            window.addEventListener('resize', renderBelow);
             if (bankState.file !== ctx.config.bank || bankState.status === 'error') {
                 loadSelectedBank();
             } else {
@@ -250,12 +283,15 @@ export function createHomeView(ctx) {
             }
         },
         hide() {
-            floating.hidden = true;
+            ticketHeight.stop();
+            layoutObserver.disconnect();
+            document.removeEventListener('scroll', renderBelow);
+            window.removeEventListener('resize', renderBelow);
             clearTimeout(errorAnnounceTimer);
             pendingErrorInput = null;
         },
         refresh() {
-            renderBankGroups();
+            renderShelf();
             renderResume();
             renderCountChoices();
             renderStart();

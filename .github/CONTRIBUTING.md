@@ -55,11 +55,11 @@ bun run check:banks
 
 ## 程式慣例
 
-完整的設計決策請參閱 [ADR-001](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-001-local-security-validation.md) 與 [ADR-002](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-002-frontend-architecture.md)。
+完整的設計決策請參閱 [ADR-001](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-001-local-security-validation.md)、[ADR-002](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-002-frontend-architecture.md) 與 [ADR-003](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/docs/adr/ADR-003-exam-paper-interface.md)。
 
 ### 架構
 
-- **零執行期依賴**：不加入 npm 套件、CDN 資源或外部字型。`index.html` 的 CSP 只允許 `'self'`，外部資源會被瀏覽器阻擋。
+- **零執行期依賴**：不加入 npm 套件、CDN 資源或外部字型服務。`index.html` 的 CSP 只允許 `'self'`，外部資源會被瀏覽器阻擋。字型只能以子集檔放在 `assets/fonts/`，且授權必須允許轉散布，見[更新字型子集](#更新字型子集)。
 - **不使用內嵌程式與樣式**：HTML 中不寫內嵌 `<script>`、`<style>`、`style` 屬性或 `onclick` 等行內事件，這些都會被 CSP 阻擋。
 - **模組分工**：純邏輯放在 `js/` 共用模組且不碰 DOM，並在 `tests/` 補上 `bun test` 測試；畫面相關程式放在 `js/views/`；`app.js` 只負責啟動、路由與跨畫面流程。
 
@@ -71,9 +71,9 @@ bun run check:banks
 
 ### 樣式與無障礙
 
-- 顏色使用 `style.css` 的 token，淺色與深色都要定義，並符合 WCAG AA 對比。
+- 顏色、間距與字級使用 `style.css` 的 token，顏色在淺色與深色都要定義，並符合 WCAG AA 對比。
 - 觸控目標至少 44px；動畫放在 `@media (prefers-reduced-motion: no-preference)` 中。
-- 互動元件必須能只用鍵盤操作，焦點清楚可見；新增單鍵快捷鍵時要能在進階設定關閉。詳見[無障礙聲明](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/ACCESSIBILITY.md)。
+- 互動元件必須能只用鍵盤操作，焦點清楚可見；新增單鍵快捷鍵時要能在首頁准考證的「其他」設定關閉。詳見[無障礙聲明](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/.github/ACCESSIBILITY.md)。
 
 ### 風格
 
@@ -86,12 +86,39 @@ bun run check:banks
 ### 新增題庫
 
 1. 依 [README 資料結構規範](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README.md#資料結構規範)將題庫 JSON 放入 `json/`。檔名必須符合 `^[A-Za-z0-9][A-Za-z0-9 _.-]*\.json$`。
-2. 在 `json/banks.json` 的 `banks` 加入一筆資料（`file`、`group`、`title`、`shortTitle`，可選 `subtitle`）。
-3. 執行 `bun run build:banks` 產生題數統計，並確認沒有出現警告。
+2. 題目附圖或選項是圖片時，把 WebP 圖檔放入 `json/images/`，並寫上不透露答案的文字描述。
+3. 在 `json/banks.json` 的 `banks` 加入一筆資料（`file`、`group`、`title`、`shortTitle`，可選 `subtitle`）。
+4. 執行 `bun run build:banks` 產生題數統計並檢查內容。新題庫不能有「錯誤」；出現「警告」時請逐題確認，確定沒問題的可以保留，並在 Pull Request 中說明。
 
 ```bash
 bun run build:banks
 ```
+
+5. 執行 `bun test`。短名用到字型子集沒有的字時，測試會列出缺字，請依下一節更新。
+
+### 更新字型子集
+
+書名、標題與准考證科目使用自行託管的字型子集，只包含用得到的字。題目、選項與解析使用系統字型，不需要更新。
+
+1. 把測試列出的缺字加進 `scripts/font-chars/titles.txt`（題庫短名與分組名稱）或 `headings.txt`（介面標題）。
+2. 從 [google/fonts](https://github.com/google/fonts) 的 `ofl/notoseriftc` 與 `ofl/iansui` 取得 `NotoSerifTC[wght].ttf` 與 `Iansui-Regular.ttf`，放在專案根目錄。這兩個原始檔不要提交。
+3. 安裝 [uv](https://docs.astral.sh/uv/) 後，在專案根目錄依序執行：
+
+```bash
+uvx --from "fonttools[woff]" fonttools varLib.instancer "NotoSerifTC[wght].ttf" wght=800 --output=NotoSerifTC-800.ttf
+```
+
+```bash
+uvx --from "fonttools[woff]" pyftsubset NotoSerifTC-800.ttf --text-file=scripts/font-chars/titles.txt --text-file=scripts/font-chars/headings.txt --flavor=woff2 --no-hinting --layout-features=kern,vert,vrt2 --name-IDs=0,1,2,3,4,5,6,7,13,14 --output-file=assets/fonts/noto-serif-tc-800.woff2
+```
+
+```bash
+uvx --from "fonttools[woff]" pyftsubset Iansui-Regular.ttf --text-file=scripts/font-chars/titles.txt --flavor=woff2 --no-hinting --layout-features=kern,vert,vrt2 --name-IDs=0,1,2,3,4,5,6,7,13,14 --output-file=assets/fonts/iansui.woff2
+```
+
+4. 再執行一次 `bun test` 確認沒有缺字。
+
+`barlow-600.woff2` 已包含所有 ASCII 字元，通常不需要更新。
 
 ### 修正題目、答案或解析
 
@@ -103,7 +130,7 @@ bun run build:banks
 
 - 只提交你有權公開的內容。來自官方公告的題目請註明來源與年度。
 - 不接受翻拍、轉載未經授權的付費教材或題庫。
-- 沒有可靠依據時請保留解析空白，不要撰寫猜測的解析。
+- 沒有可靠依據時請保留解析空白，不要撰寫猜測的解析。新寫的解析請用 `bun run explain` 附上來源，步驟見 [README 撰寫解析](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README.md#撰寫解析)。
 
 ---
 
@@ -137,12 +164,12 @@ bun run build:banks
 ## Pull Request 流程
 
 1. Fork 本專案，從預設分支建立工作分支，例如 `feature/practice-timer`、`fix/csv-export` 或 `docs/contributing`。
-2. 完成修改後執行 `bun test` 與 `bun run check:banks`。
+2. 完成修改後執行 `bun test` 與 `bun run check:banks`。改到介面或作答流程時，再執行[瀏覽器自動化測試](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README.md#瀏覽器自動化測試)。
 3. 開啟 Pull Request 並填寫範本：變更內容、關聯 Issue 與測試方式。
 4. 介面變更請附上淺色、深色與 375px 寬手機畫面的截圖，並說明鍵盤操作是否正常。
 5. 維護者審查後可能要求修改，請直接推送到同一個分支，不需要另開 Pull Request。
 
-一個 Pull Request 只處理一件事，較容易審查，也較快合併。合併到 `version_4` 後，GitHub Actions 會再執行一次 `bun test` 與 `bun run check:banks`，通過後自動部署到線上版，流程見 [README 部署](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README.md#部署)。
+一個 Pull Request 只處理一件事，較容易審查，也較快合併。合併到 `version_5` 後，GitHub Actions 會再執行一次 `bun test` 與 `bun run check:banks`，通過後自動部署到線上版，流程見 [README 部署](https://github.com/Scorpio-meow/DrillMiao/blob/HEAD/README.md#部署)。
 
 ---
 

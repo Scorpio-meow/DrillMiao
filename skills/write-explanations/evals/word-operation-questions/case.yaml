@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: word-operation-questions
+expected_outcome: |
+  每題解析以 Microsoft 官方文件為主，微軟沒有寫到的才用標準組織的文件或大學公開教材，附上讀得到的網址，沒有使用部落格、論壇或題庫網站。
+  官方文件沒有直接寫到的題目留空並說明原因。只改這六題的解析與來源，banks.json 同步更新，bun test 通過。
+context:
+  scaffold_script: place-files.sh

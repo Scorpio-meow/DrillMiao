@@ -16,23 +16,23 @@ function renderedScheme() {
 }
 function syncThemeColor(themeMetas) {
     const pinned = schemeMeta().content === 'light' || schemeMeta().content === 'dark';
-    const surface = getComputedStyle(document.documentElement).getPropertyValue('--surface').trim();
+    const desk = getComputedStyle(document.documentElement).getPropertyValue('--desk').trim();
     themeMetas.forEach(meta => {
-        meta.content = pinned ? surface : meta.dataset.systemColor;
+        meta.content = pinned ? desk : meta.dataset.systemColor;
     });
 }
 function apply(scheme, themeMetas) {
     schemeMeta().content = scheme;
     syncThemeColor(themeMetas);
 }
-export function setupColorScheme(store, toggleButton) {
+export function setupColorScheme(store, toggleButtons) {
     const themeMetas = [...document.querySelectorAll('meta[name="theme-color"]')];
     themeMetas.forEach(meta => {
         meta.dataset.systemColor = meta.content;
     });
     syncThemeColor(themeMetas);
     resetScheme = () => apply('light dark', themeMetas);
-    toggleButton.addEventListener('click', () => {
+    const toggle = () => {
         const target = renderedScheme() === 'dark' ? 'light' : 'dark';
         if (target === systemScheme()) {
             store.remove(STORAGE_KEYS.colorScheme);
@@ -41,7 +41,8 @@ export function setupColorScheme(store, toggleButton) {
             store.writeRaw(STORAGE_KEYS.colorScheme, target);
             apply(target, themeMetas);
         }
-    });
+    };
+    toggleButtons.forEach(button => button.addEventListener('click', toggle));
     darkQuery.addEventListener('change', () => syncThemeColor(themeMetas));
     window.addEventListener('storage', event => {
         if (event.key !== STORAGE_KEYS.colorScheme) return;

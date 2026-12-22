@@ -52,8 +52,9 @@ export function validateCatalog(data) {
         }
         const typeCounts = bank.typeCounts && typeof bank.typeCounts === 'object' ? bank.typeCounts : {};
         const single = requireCount(typeCounts.single, `${where}.typeCounts.single`, questionCount);
+        const multiple = requireCount(typeCounts.multiple, `${where}.typeCounts.multiple`, questionCount);
         const saq = requireCount(typeCounts.saq, `${where}.typeCounts.saq`, questionCount);
-        if (single + saq !== questionCount) {
+        if (single + multiple + saq !== questionCount) {
             throw new Error(`題庫目錄 ${where} 的題型統計與題數不符，請執行 bun run build:banks`);
         }
         return {
@@ -63,7 +64,7 @@ export function validateCatalog(data) {
             shortTitle: requireText(bank.shortTitle, `${where}.shortTitle`),
             subtitle: requireText(bank.subtitle, `${where}.subtitle`, { optional: true }),
             questionCount,
-            typeCounts: { single, saq },
+            typeCounts: { single, multiple, saq },
             explanationCount: requireCount(bank.explanationCount, `${where}.explanationCount`, questionCount)
         };
     });

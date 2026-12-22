@@ -21,7 +21,7 @@ body:
       label: 重現步驟 / Steps to reproduce
       placeholder: |
         1. 開啟首頁並選擇題庫 / Open the home page and choose a bank
-        2. 點選「開始 N 題模擬考」 / Click the start button
+        2. 點選「開始 N 題」 / Click the start button
         3. …
     validations:
       required: true
@@ -52,7 +52,7 @@ body:
     attributes:
       label: 版本 / Version
       description: 頁尾顯示的版本號 / The version shown in the page footer
-      placeholder: 刷題喵 v4.1.0
+      placeholder: 刷題喵 v5.0.0
     validations:
       required: true
   - type: input

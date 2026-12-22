@@ -1,6 +1,8 @@
 const SAQ_TYPES = new Set(['saq', 'sqa', 'short']);
-const SINGLE_TYPE = 'single';
+const CHOICE_TYPES = new Set(['single', 'multiple']);
+export const TYPE_LABELS = Object.freeze({ single: '單選', multiple: '複選', saq: '簡答' });
 const OPTION_LETTERS = 'ABCDEFGHIJ';
+const IMAGE_FILE_PATTERN = /^[a-z0-9][a-z0-9-]*\.webp$/;
 export const MAX_OPTIONS = OPTION_LETTERS.length;
 export function optionLetter(index) {
     return OPTION_LETTERS[index];
@@ -8,10 +10,23 @@ export function optionLetter(index) {
 export function letterIndex(letter) {
     return OPTION_LETTERS.indexOf(letter);
 }
+export function isChoice(question) {
+    return CHOICE_TYPES.has(question.type);
+}
+export function isLetterSet(value, optionCount) {
+    return typeof value === 'string' && value !== '' && [...value].every((letter, position) => {
+        const index = letterIndex(letter);
+        return index >= 0 && index < optionCount && (position === 0 || letter > value[position - 1]);
+    });
+}
+export function isValidAnswerKey({ type, options, answer }) {
+    return isLetterSet(answer, options.length) && (type === 'multiple') === (answer.length > 1);
+}
 function resolveType(raw) {
     const declared = typeof raw.type === 'string' ? raw.type.trim().toLowerCase() : '';
     if (SAQ_TYPES.has(declared)) return 'saq';
-    if (declared && declared !== SINGLE_TYPE) return null;
+    if (declared && !CHOICE_TYPES.has(declared)) return null;
+    if (declared === 'multiple') return Array.isArray(raw.options) ? declared : null;
     return Array.isArray(raw.options) && raw.options.length > 0 ? 'single' : 'saq';
 }
 // 只移除與選項位置相符的字母前綴（例如第 2 個選項的「B.」），避免把以 A–D 開頭的內文誤刪。
@@ -21,6 +36,20 @@ function stripOptionPrefix(text, index) {
 }
 function asText(value) {
     return typeof value === 'string' ? value.trim() : '';
+}
+function isImageFile(file) {
+    return typeof file === 'string' && IMAGE_FILE_PATTERN.test(file);
+}
+export function questionImageUrl(file) {
+    return `json/images/${file}`;
+}
+export function hasValidImages({ image, optionImages, options }) {
+    if (image !== undefined && !(isImageFile(image?.file) && asText(image.alt))) return false;
+    return optionImages === undefined || (
+        Array.isArray(optionImages) &&
+        optionImages.length === options?.length &&
+        optionImages.every(isImageFile)
+    );
 }
 export function normalizeQuestions(rawQuestions) {
     if (!Array.isArray(rawQuestions)) {
@@ -44,12 +73,17 @@ export function normalizeQuestions(rawQuestions) {
             warnings.push(`${label}：缺少題目內容`);
             return;
         }
+        if (!hasValidImages(raw)) {
+            warnings.push(`${label}：圖片設定不正確`);
+            return;
+        }
         const base = {
             key: `q${index}`,
             id: typeof raw.id === 'number' || typeof raw.id === 'string' ? raw.id : null,
             type,
             question,
-            explanation: asText(raw.explanation)
+            explanation: asText(raw.explanation),
+            ...(raw.image && { image: { file: raw.image.file, alt: asText(raw.image.alt) } })
         };
         if (type === 'saq') {
             questions.push({ ...base, options: [], answer: asText(raw.answer) });
@@ -60,13 +94,12 @@ export function normalizeQuestions(rawQuestions) {
             return;
         }
         const options = raw.options.map((option, optionIndex) => stripOptionPrefix(option.trim(), optionIndex));
-        const answer = asText(raw.answer).toUpperCase();
-        const answerIndex = letterIndex(answer);
-        if (answer.length !== 1 || answerIndex < 0 || answerIndex >= options.length) {
-            warnings.push(`${label}：正確答案「${raw.answer}」不在選項範圍內`);
+        const answer = [...asText(raw.answer).toUpperCase()].sort().join('');
+        if (!isValidAnswerKey({ type, options, answer })) {
+            warnings.push(`${label}：正確答案「${raw.answer}」不符合${TYPE_LABELS[type]}題的格式或選項範圍`);
             return;
         }
-        questions.push({ ...base, options, answer });
+        questions.push({ ...base, options, answer, ...(raw.optionImages && { optionImages: [...raw.optionImages] }) });
     });
     return { questions, warnings };
 }
@@ -75,6 +108,7 @@ export function summarizeQuestions(questions) {
         questionCount: questions.length,
         typeCounts: {
             single: questions.filter(question => question.type === 'single').length,
+            multiple: questions.filter(question => question.type === 'multiple').length,
             saq: questions.filter(question => question.type === 'saq').length
         },
         explanationCount: questions.filter(question => question.explanation).length

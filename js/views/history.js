@@ -1,5 +1,6 @@
 import { $, h, icon, svg, formatDateTime, formatDuration, formatShortDate } from '../dom.js';
 import { bankStats, groupRecordsByBank, isFullAttempt } from '../history.js';
+import { spineClass } from '../spines.js';
 const TREND_POINTS = 12;
 const CHART_HEIGHT = 148;
 const PADDING = Object.freeze({ top: 16, right: 40, bottom: 28, left: 32 });
@@ -17,12 +18,12 @@ export function createHistoryView(ctx) {
     });
     function bankTitle(bankFile, records) {
         const bank = ctx.catalog.byFile.get(bankFile);
-        if (bank) return bank.subtitle ? `${bank.shortTitle}（${bank.subtitle}）` : bank.shortTitle;
+        if (bank) return bank.shortTitle;
         const labelled = records.find(record => record.bankLabel);
         return labelled ? labelled.bankLabel : bankFile;
     }
     function typeLabel(record) {
-        return [MODE_LABELS[record.mode], record.label].filter(Boolean).join(' · ');
+        return record.label || MODE_LABELS[record.mode];
     }
     function drawChart(host, attempts) {
         const width = host.clientWidth;
@@ -44,7 +45,7 @@ export function createHistoryView(ctx) {
         const passing = attempts.at(-1).passingScore;
         if (passing !== undefined) {
             chart.append(svg('line', { class: 'trend__pass', x1: PADDING.left, x2: width - PADDING.right, y1: y(passing), y2: y(passing) }));
-            const label = svg('text', { class: 'trend__label', x: PADDING.left + 4, y: y(passing) - 5 });
+            const label = svg('text', { class: 'trend__label trend__label--pass', x: PADDING.left + 4, y: y(passing) - 5 });
             label.textContent = `及格 ${passing}`;
             chart.append(label);
         }
@@ -74,9 +75,10 @@ export function createHistoryView(ctx) {
             focusLine.setAttribute('x1', String(x(index)));
             focusLine.setAttribute('x2', String(x(index)));
             focusLine.setAttribute('visibility', 'visible');
-            tooltip.replaceChildren(h('strong', { text: `${record.score} 分` }), ` · ${typeLabel(record)}`, h('br'), formatDateTime(record.date));
+            tooltip.replaceChildren(h('strong', { text: `${record.score} 分` }), `，${typeLabel(record)}`, h('br'), formatDateTime(record.date));
             tooltip.style.setProperty('left', `${x(index)}px`);
             tooltip.style.setProperty('top', `${y(record.score)}px`);
+            tooltip.style.setProperty('--tip-shift', `${(-100 * x(index)) / width}%`);
             tooltip.hidden = false;
         }
         function hidePoint() {
@@ -108,6 +110,7 @@ export function createHistoryView(ctx) {
             return wrap;
         }
         const host = h('div');
+        host.style.setProperty('height', `${CHART_HEIGHT}px`);
         wrap.append(h('p', { class: 'trend__caption', text: `分數趨勢（最近 ${attempts.length} 次完整作答）` }), host);
         charts.set(host, () => drawChart(host, attempts));
         resizeObserver.observe(host);
@@ -132,19 +135,20 @@ export function createHistoryView(ctx) {
     function recordsList(records) {
         return h('ol', { class: 'record-list', 'aria-label': '作答紀錄，由新到舊' }, records.map(record => h('li', { class: 'record-item' },
             h('p', { class: 'record-item__main' }, h('strong', { class: 'record-item__score', text: `${record.score} 分` }), resultTag(record)),
-            h('p', { class: 'record-item__meta', text: [formatDateTime(record.date), typeLabel(record), `正確 ${record.correctCount} / ${record.totalCount}`, `用時 ${formatDuration(record.duration)}`].join(' · ') }))));
+            h('p', { class: 'record-item__meta', text: [formatDateTime(record.date), typeLabel(record), `正確 ${record.correctCount} / ${record.totalCount}`, `用時 ${formatDuration(record.duration)}`].join('，') }))));
     }
     function bankSection({ bankFile, records }) {
+        const bank = ctx.catalog.byFile.get(bankFile);
         const stats = bankStats(ctx.records, bankFile);
         const attempts = records.filter(isFullAttempt).slice(0, TREND_POINTS).reverse();
         const statsLine = stats
-            ? h('p', { class: 'history-stats' },
+            ? h('p', { class: 'transcript__stats' },
                 h('span', {}, '最近 ', h('strong', { text: String(stats.last.score) }), ' 分'),
                 h('span', {}, '最佳 ', h('strong', { text: String(stats.best.score) }), ' 分'),
                 h('span', {}, '完整作答 ', h('strong', { text: String(stats.attempts) }), ' 次'))
-            : h('p', { class: 'history-stats', text: '目前只有錯題練習的紀錄' });
-        return h('section', { class: 'card history-bank', 'aria-label': bankTitle(bankFile, records) },
-            h('div', { class: 'history-bank__head' }, h('h2', { class: 'history-bank__title', text: bankTitle(bankFile, records) }), statsLine),
+            : h('p', { class: 'transcript__stats', text: '目前只有錯題練習的紀錄' });
+        return h('section', { class: `paper transcript ${spineClass(ctx.catalog, bankFile)}`, 'aria-label': bankTitle(bankFile, records) },
+            h('div', { class: 'transcript__head' }, h('h2', { class: 'transcript__title' }, bankTitle(bankFile, records), bank && bank.subtitle ? h('small', { class: 'transcript__subtitle', text: bank.subtitle }) : null), statsLine),
             trendBlock(attempts),
             recordsTable(records),
             recordsList(records));

@@ -1,0 +1,55 @@
+{
+  "WDA_90006_Occupational_Safety.json": {
+    "version": "V115092212",
+    "text": []
+  },
+  "WDA_90007_Work_Ethics.json": {
+    "version": "V115092211",
+    "text": []
+  },
+  "WDA_90008_Environmental_Protection.json": {
+    "version": "V115110318",
+    "text": []
+  },
+  "WDA_90009_Energy_Saving.json": {
+    "version": "V115110314",
+    "text": []
+  },
+  "WDA_90011_Information_Common.json": {
+    "version": "V115031313",
+    "text": []
+  },
+  "WDA_14900_Accounting_C.json": {
+    "version": "V115120115",
+    "text": [
+      "01-139"
+    ]
+  },
+  "WDA_14900_Accounting_B.json": {
+    "version": "V115120116",
+    "text": [
+      "02-365"
+    ]
+  },
+  "WDA_20000_International_Trade_C.json": {
+    "version": "V115120113",
+    "text": []
+  },
+  "WDA_20000_International_Trade_B.json": {
+    "version": "V115120113",
+    "text": []
+  },
+  "WDA_11800_Computer_Software_C.json": {
+    "version": "V115120114",
+    "text": [
+      "03-54",
+      "03-56",
+      "03-71",
+      "03-78"
+    ]
+  },
+  "WDA_11800_Computer_Software_B.json": {
+    "version": "V115120115",
+    "text": []
+  }
+}
