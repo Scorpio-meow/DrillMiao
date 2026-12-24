@@ -1,5 +1,5 @@
 import { readFile, writeFile } from 'node:fs/promises';
-import { getDocument } from 'pdfjs-dist@5.4.149/legacy/build/pdf.mjs';
+import { getDocument } from 'pdfjs-dist@6.5.438/legacy/build/pdf.mjs';
 import { normalizeQuestions } from '../js/bank.js';
 import { compareQuestions, newestOfficial, officialQuery, parseOfficialText } from './official-bank.js';
 const jsonDir = new URL('../json/', import.meta.url);
