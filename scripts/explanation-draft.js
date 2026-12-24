@@ -86,5 +86,5 @@ function decodeEntities(text) {
     });
 }
 export function pageHasEvidence(html, evidence) {
-    return squash(decodeEntities(html.replace(/<[^>]*>/g, ''))).includes(squash(evidence));
+    return squash(decodeEntities(html.replace(/<[^>]*>/g, ' '))).includes(squash(evidence));
 }
